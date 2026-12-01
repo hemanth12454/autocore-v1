@@ -1,0 +1,18 @@
+[PASS] Normal sensor data is processed successfully
+[PASS] UART status message is transmitted
+[PASS] Two sensor messages and two status messages are queued
+[PASS] Temperature CAN message is correct
+[PASS] Speed CAN message is correct
+[PASS] CAN message reports NORMAL ECU state
+[PASS] CAN message reports DIAG_OK
+[PASS] High temperature produces WARNING state
+[PASS] Warning condition generates four CAN messages
+[PASS] Unavailable temperature sensor produces FAULT state
+[PASS] Unavailable temperature is skipped in CAN transmission
+
+-------------------------------------
+COMMUNICATION INTERFACE - UART AND CAN ECU INTEGRATION TEST RESULTS
+-------------------------------------
+Tests Passed : 11
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

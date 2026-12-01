@@ -1,0 +1,88 @@
+# AutoCore — ARM-Based Virtual Automotive ECU
+
+## 1. Project objective
+
+Develop and test an educational automotive ECU simulation using ARM Cortex-M3 firmware, QEMU emulation, and GDB debugging.
+
+## 2. Development environment
+
+- Target CPU: ARM Cortex-M3
+- Emulator: QEMU `mps2-an385`
+- Cross-compiler: `arm-none-eabi-gcc`
+- Debugger: `gdb-multiarch`
+- Host-side compiler: GCC
+
+## 3. Implemented modules
+
+### ECU logic
+- Engine-temperature and vehicle-speed validation
+- Normal, warning, and fault states
+- Invalid sensor-value detection
+
+### Diagnostic module
+- Normal-operation diagnostic code
+- High-temperature warning
+- High-speed warning
+- Invalid-temperature detection
+- Invalid-speed detection
+- Diagnostic message lookup
+
+### Fault-history module
+- Circular buffer with a capacity of five events
+- Event recording and retrieval
+- Oldest-event overwrite when the buffer is full
+- Chronological retrieval of retained events
+- Retrieval reports success or failure separately from the diagnostic code
+- Invalid indices and null output pointers are rejected
+- A valid `DIAG_OK` event is distinguishable from retrieval failure
+
+## 4. Verification results
+
+| Test suite | Result |
+|---|---:|
+| ECU logic | 25/25 passed |
+| Diagnostics | 16/16 passed |
+| Fault history | 9/9 passed |
+| ECU state machine | 7/7 passed |
+| Fault manager | 13/13 passed |
+|  Fault integration| 12/12 passed |
+| **Total host-side tests** | **82/82 passed** |
+
+### ARM runtime verification
+
+The firmware was built for ARM Cortex-M3 and executed in QEMU. GDB verified the following state-machine behavior:
+
+1. Normal inputs (85°C, 60 km/h) produce `DIAG_OK`.
+2. High temperature (105°C, 60 km/h) produces `DIAG_TEMP_HIGH`.
+3. High speed (85°C, 130 km/h) produces `DIAG_SPEED_HIGH`.
+4. Invalid temperature (200°C, 60 km/h) produces `DIAG_TEMP_INVALID` and transitions the ECU to `ECU_STATE_FAULT`.
+
+GDB also verified that the fault-history buffer recorded four events in the correct order:
+
+1. `DIAG_OK`
+2. `DIAG_TEMP_HIGH`
+3. `DIAG_SPEED_HIGH`
+4. `DIAG_TEMP_INVALID`
+
+The observed stored-event count was four. The next write index was four, and the fifth buffer slot remained unused.
+
+### Automated ARM runtime verification
+
+A separate ARM Cortex-M3 runtime test firmware was built and executed in QEMU. GDB confirmed that the test harness completed all 18 checks with zero failures. The runtime tests covered diagnostic classification, ECU state transitions, fault-history recording and retrieval, fault severity, occurrence counting, fault clearing, and invalid diagnostic-code rejection.
+
+| Runtime test metric | Result |
+|---|---:|
+| Completion flag | 1 |
+| Passed checks | 18 |
+| Failed checks | 0 |
+
+The checks covered diagnostic classification, ECU state transitions, fault-history count, and chronological retrieval of four recorded diagnostic events.
+
+## 5. Conclusion
+
+The educational ECU firmware builds successfully for ARM Cortex-M3. All 57 host-side regression tests passed across the ECU logic, diagnostic, fault-history, and state-machine modules. Fault-history verification covers basic recording, oldest-event overwrite, repeated circular-buffer wraparounds, empty and full buffers, invalid indices, reinitialization, and null output pointers. The updated retrieval API separates operation status from the returned diagnostic code. QEMU/GDB verification confirmed 13 ARM runtime checks passed with zero failures. This is an educational simulation, not a production-certified automotive ECU.
+
+## 6. Limitations
+
+This is a learning simulation, not a production-certified automotive ECU. Thresholds are illustrative. Real automotive systems require hardware validation, safety analysis, and applicable standards compliance.
+

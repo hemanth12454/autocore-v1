@@ -1,0 +1,9 @@
+                      |Lines       |Functions  |Branches    
+Filename              |Rate     Num|Rate    Num|Rate     Num
+============================================================
+[/home/kakaraparthi/autocore/lab01/startup_lifecycle/]
+ecu_lifecycle.c       | 100%     47| 100%     9| 100%     26
+============================================================
+                Total:| 100%     47| 100%     9| 100%     26
+Message summary:
+  no messages were reported

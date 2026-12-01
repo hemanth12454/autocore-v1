@@ -1,0 +1,16 @@
+[PASS] Communication error manager initializes correctly
+[PASS] Normal sensor data produces DIAG_OK
+[PASS] ECU status message is transmitted successfully
+[PASS] High temperature produces WARNING state
+[PASS] UART transmission failure is recorded
+[PASS] Three RX overflow events are recorded
+[PASS] Previously recorded RX overflows are not counted again
+[PASS] Only two additional RX overflows are recorded
+[PASS] RX overflow counter reset is handled correctly
+
+-----------------------------
+COMMUNICATION INTERFACE - ECU COMMUNICATION TEST RESULTS
+-----------------------------
+Tests Passed : 9
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

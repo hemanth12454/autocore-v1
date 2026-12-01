@@ -1,0 +1,13 @@
+===== TOOLCHAIN =====
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+gcov (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+===== SHA256 EVIDENCE MANIFEST =====
+cf381b74aee4b13f20fc3986747b014c1c6bc3b1e2b0458953259c6dead751c0  boundary_tests/test_diagnostic_boundaries.c
+1c6617af45304d0e1062d30fd983ae58fc956e695b04c14cb4811f9f1cbeb2c2  combined_plus_warning/ecu_application.c.gcov
+2c47ed2ed3fea279c82b0178dc0090b79e563f3c0e9b0ee4d37096bc81cdbe6e  evidence_logs/test_diagnostic_boundaries.log
+8bc7bbf1ff0f13353ff2317a1be9cf8efa52918af3db7b8689eaae7e2a9f8481  evidence_logs/test_ecu_application.log
+58c4b58112d00aabc9a3221d2f20d024bc8758453b54628e458314b49d173bdb  evidence_logs/test_ecu_application_mode_coverage.log
+7fb050e169d875e2eb37932c4edfd4eb538b2c686b2dceec76545f55c51172e6  evidence_logs/test_ecu_sensor_application.log
+4060bae9f27f77dd9e5cb84f733befdb5e552e30b04e230c2e44af8b8257c271  evidence_logs/test_sensor_fault_injection.log
+766dae997d4e3e7571bd910e600b2920efed8ac2c3c9d209cffd406c376382c7  evidence_logs/test_warning_recovery.log
+1df1a89c1aed6d262b45035c2b298bb82af5fda803dd3f5acba2264782f902e8  fault_injection/test_sensor_fault_injection.c

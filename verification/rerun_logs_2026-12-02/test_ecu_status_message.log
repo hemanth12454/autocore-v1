@@ -1,0 +1,10 @@
+[PASS] Normal ECU status message transmitted
+[PASS] Complete message length is correct
+[PASS] Complete ECU status message matches expected output
+[PASS] High temperature WARNING message transmitted correctly
+[PASS] Temperature sensor FAULT message transmitted correctly
+[PASS] NULL message rejected
+[PASS] NULL ECU state rejected
+[PASS] NULL diagnostic rejected
+[PASS] Unavailable temperature is reported correctly
+[PASS] Unavailable speed is reported correctly

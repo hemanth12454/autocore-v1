@@ -1,0 +1,91 @@
+        -:    0:Source:../../../watchdog_health_monitoring/system_health_ecu.c
+        -:    0:Graph:test_system_health_ecu-system_health_ecu.gcno
+        -:    0:Data:test_system_health_ecu-system_health_ecu.gcda
+        -:    0:Runs:1
+        -:    1:#include "system_health_ecu.h"
+        -:    2:
+        -:    3:#include "../ecu_application.h"
+        -:    4:#include "../ecu_mode.h"
+        -:    5:#include "../fault_manager.h"
+        -:    6:
+function system_health_ecu_init called 6 returned 100% blocks executed 100%
+        6:    7:void system_health_ecu_init(void)
+        -:    8:{
+        -:    9:    /*
+        -:   10:     * Initialize the ECU application first because it initializes
+        -:   11:     * the operating mode and fault manager.
+        -:   12:     */
+        6:   13:    ecu_application_init();
+call    0 returned 6
+        -:   14:
+        -:   15:    /* Initialize the software watchdog and health monitor. */
+        6:   16:    system_health_init();
+call    0 returned 6
+        6:   17:}
+        -:   18:
+function system_health_ecu_register_module called 7 returned 100% blocks executed 100%
+        7:   19:bool system_health_ecu_register_module(
+        -:   20:    watchdog_module_id_t module,
+        -:   21:    uint32_t timeout_ms,
+        -:   22:    uint32_t current_time_ms
+        -:   23:)
+        -:   24:{
+        7:   25:    return system_health_register_module(
+call    0 returned 7
+        -:   26:        module,
+        -:   27:        timeout_ms,
+        -:   28:        current_time_ms
+        -:   29:    );
+        -:   30:}
+        -:   31:
+function system_health_ecu_heartbeat called 1 returned 100% blocks executed 100%
+        1:   32:bool system_health_ecu_heartbeat(
+        -:   33:    watchdog_module_id_t module,
+        -:   34:    uint32_t current_time_ms
+        -:   35:)
+        -:   36:{
+        1:   37:    return system_health_heartbeat(module, current_time_ms);
+call    0 returned 1
+        -:   38:}
+        -:   39:
+function system_health_ecu_evaluate called 7 returned 100% blocks executed 100%
+        7:   40:system_health_report_t system_health_ecu_evaluate(
+        -:   41:    uint32_t current_time_ms
+        -:   42:)
+        -:   43:{
+        -:   44:    system_health_report_t report;
+        -:   45:    fault_record_t watchdog_fault;
+        -:   46:
+        7:   47:    report = system_health_evaluate(current_time_ms);
+call    0 returned 7
+        -:   48:
+        -:   49:    /*
+        -:   50:     * Any module timeout is treated as a critical ECU condition.
+        -:   51:     * Check the active fault before reporting to avoid increasing
+        -:   52:     * its occurrence count on every health evaluation.
+        -:   53:     */
+        7:   54:    if (report.timed_out_modules > 0U) {
+branch  0 taken 5 (fallthrough)
+branch  1 taken 2
+        -:   55:
+        5:   56:        if (!fault_manager_get(
+call    0 returned 5
+branch  1 taken 5 (fallthrough)
+branch  2 taken 0
+        -:   57:                DIAG_WATCHDOG_TIMEOUT,
+        -:   58:                &watchdog_fault
+        5:   59:            ) || !watchdog_fault.active) {
+branch  0 taken 4 (fallthrough)
+branch  1 taken 1
+        -:   60:
+        4:   61:            (void)fault_manager_report(DIAG_WATCHDOG_TIMEOUT);
+call    0 returned 4
+        -:   62:        }
+        -:   63:
+        -:   64:        /* A watchdog timeout must place the ECU into SAFE mode. */
+        5:   65:        ecu_mode_update(DIAG_WATCHDOG_TIMEOUT);
+call    0 returned 5
+        -:   66:    }
+        -:   67:
+        7:   68:    return report;
+        -:   69:}

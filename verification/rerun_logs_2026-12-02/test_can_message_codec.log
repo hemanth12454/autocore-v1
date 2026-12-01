@@ -1,0 +1,23 @@
+[PASS] Standard CAN message encodes successfully
+[PASS] Standard CAN encoded length is correct
+[PASS] Standard CAN identifier is encoded correctly
+[PASS] Standard CAN DLC is encoded correctly
+[PASS] Standard CAN payload is encoded correctly
+[PASS] Extended CAN message encodes successfully
+[PASS] Extended CAN identifier is encoded correctly
+[PASS] Extended CAN DLC is encoded correctly
+[PASS] Extended CAN payload is encoded correctly
+[PASS] Insufficient output buffer is rejected
+[PASS] Failed encoding resets bytes_written
+[PASS] NULL message is rejected
+[PASS] NULL output buffer is rejected
+[PASS] NULL bytes_written pointer is rejected
+[PASS] Invalid DLC is rejected
+[PASS] Maximum extended CAN payload fits in the encoded buffer
+
+-----------------------------
+COMMUNICATION INTERFACE - CAN ENCODER TEST RESULTS
+-----------------------------
+Tests Passed : 16
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

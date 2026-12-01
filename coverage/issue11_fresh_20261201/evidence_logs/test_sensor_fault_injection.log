@@ -1,0 +1,22 @@
+PASS: Temperature dropout campaign starts normally
+PASS: Temperature dropout is detected
+PASS: Temperature sensor recovery restores normal operation
+PASS: Second temperature dropout is detected
+PASS: Second temperature recovery restores normal operation
+PASS: Third temperature dropout is detected
+PASS: Temperature fault occurrence count records three injections
+PASS: Speed dropout is detected
+PASS: Speed sensor recovery restores normal operation
+PASS: Second speed dropout is detected
+PASS: Second speed recovery restores normal operation
+PASS: Speed fault occurrence count records two injections
+PASS: Simultaneous sensor dropout is detected
+PASS: Simultaneous dropout increments temperature fault count
+PASS: Simultaneous dropout increments speed fault count
+PASS: Both sensors recover after simultaneous dropout
+PASS: Temperature fault remains latched after sensor recovery
+PASS: Speed fault remains latched after sensor recovery
+PASS: Temperature fault can be explicitly cleared
+PASS: Speed fault can be explicitly cleared
+
+Sensor fault-injection campaign: 20 passed, 0 failed

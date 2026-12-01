@@ -1,0 +1,9 @@
+                     |Lines       |Functions  |Branches    
+Filename             |Rate     Num|Rate    Num|Rate     Num
+===========================================================
+[/home/kakaraparthi/autocore/lab01/sensor_acquisition/]
+speed_sensor.c       | 100%     13| 100%     3| 100%      4
+===========================================================
+               Total:| 100%     13| 100%     3| 100%      4
+Message summary:
+  no messages were reported

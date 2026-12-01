@@ -1,0 +1,24 @@
+AUTOCORE - MILESTONE 5
+LAB 05.01 - UART FUNDAMENTALS
+
+Communication Protocol: UART
+
+Configuration:
+Baud Rate: 115200
+Data Bits: 8
+Parity: None
+Stop Bits: 1
+
+Communication Signals:
+TX - Transmit
+RX - Receive
+GND - Common Ground
+
+Communication Direction:
+ECU TX -> Diagnostic Tool RX
+ECU RX -> Diagnostic Tool TX
+ECU GND -> Diagnostic Tool GND
+
+Initial Objective:
+Develop a UART communication interface for AutoCore.
+

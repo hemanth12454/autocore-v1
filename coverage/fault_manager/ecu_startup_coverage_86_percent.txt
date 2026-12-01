@@ -1,0 +1,38 @@
+AUTOCORE — M9 ECU STARTUP COVERAGE REPORT
+
+Production file:
+startup_lifecycle/ecu_startup.c
+
+Test results:
+Passed: 13
+Failed: 0
+Total: 13
+
+GCOV RESULTS:
+Lines executed: 86.27% (44/51)
+Branches executed: 100% (42/42 branch locations)
+Taken at least once: 59.52% (branch outcomes)
+Calls executed: 100% (18/18)
+
+Uncovered failure exits:
+Line 57  - UART transmit failure
+Line 62  - UART readback failure or byte mismatch
+Line 69  - Sensor acquisition failure or unavailable sensor
+Line 79  - Watchdog health validation failure
+Line 96  - Watchdog registration failure
+Line 134 - Lifecycle self-test completion rejection
+Line 143 - Startup failure return
+
+Assessment:
+These failure exits are not reachable through the current
+normal startup integration flow with the existing public
+interfaces and validated configuration.
+
+Recommendation:
+Retain production code unchanged. Consider isolated
+fault-injection tests with controlled dependency mocks
+if additional defensive-path coverage is required.
+
+Status:
+M9 ECU startup integration tests completed.
+Coverage measurement completed.

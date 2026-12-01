@@ -1,0 +1,15 @@
+[PASS] Invalid transmission is recorded
+[PASS] CAN queue accepts messages up to capacity
+[PASS] Queue overflow is recorded
+[PASS] Transmission failure is recorded
+[PASS] All queued messages can be received
+[PASS] Empty queue reception failure is recorded
+[PASS] NULL receive pointer failure is recorded
+[PASS] Latest CAN error is tracked
+
+-----------------------------
+COMMUNICATION INTERFACE - CAN BUS ERROR INTEGRATION RESULTS
+-----------------------------
+Tests Passed : 8
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

@@ -1,0 +1,77 @@
+        -:    0:Source:../../fault_management/ecu_diagnostics.c
+        -:    0:Graph:test_fault_integration_coverage-ecu_diagnostics.gcno
+        -:    0:Data:test_fault_integration_coverage-ecu_diagnostics.gcda
+        -:    0:Runs:1
+        -:    1:#include "ecu_diagnostics.h"
+        -:    2:
+        -:    3:#define TEMP_LIMIT_C 100
+        -:    4:#define SPEED_LIMIT 120
+        -:    5:
+function diagnose_vehicle called 5 returned 100% blocks executed 92%
+        5:    6:diagnostic_code_t diagnose_vehicle(int32_t temperature_c,
+        -:    7:                                   int32_t speed_kmh)
+        -:    8:{
+        5:    9:    if (temperature_c < -40 || temperature_c > 150) {
+branch  0 taken 5 (fallthrough)
+branch  1 taken 0
+branch  2 taken 1 (fallthrough)
+branch  3 taken 4
+        1:   10:        return DIAG_TEMP_INVALID;
+        -:   11:    }
+        -:   12:
+        4:   13:    if (speed_kmh < 0 || speed_kmh > 300) {
+branch  0 taken 4 (fallthrough)
+branch  1 taken 0
+branch  2 taken 0 (fallthrough)
+branch  3 taken 4
+    #####:   14:        return DIAG_SPEED_INVALID;
+        -:   15:    }
+        -:   16:
+        4:   17:    if (temperature_c >= TEMP_LIMIT_C) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 3
+        1:   18:        return DIAG_TEMP_HIGH;
+        -:   19:    }
+        -:   20:
+        3:   21:    if (speed_kmh > SPEED_LIMIT) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 2
+        1:   22:        return DIAG_SPEED_HIGH;
+        -:   23:    }
+        -:   24:
+        2:   25:    return DIAG_OK;
+        -:   26:}
+        -:   27:
+function diagnostic_message called 0 returned 0% blocks executed 0%
+    #####:   28:const char *diagnostic_message(diagnostic_code_t code)
+        -:   29:{
+    #####:   30:    switch (code) {
+branch  0 never executed
+branch  1 never executed
+branch  2 never executed
+branch  3 never executed
+branch  4 never executed
+branch  5 never executed
+branch  6 never executed
+branch  7 never executed
+branch  8 never executed
+    #####:   31:        case DIAG_OK:
+    #####:   32:            return "Normal operation";
+    #####:   33:        case DIAG_TEMP_HIGH:
+    #####:   34:            return "Engine temperature warning";
+    #####:   35:        case DIAG_SPEED_HIGH:
+    #####:   36:            return "Vehicle speed warning";
+    #####:   37:        case DIAG_TEMP_INVALID:
+    #####:   38:            return "Invalid temperature reading";
+    #####:   39:        case DIAG_SPEED_INVALID:
+    #####:   40:            return "Invalid speed reading";
+    #####:   41:        case DIAG_TEMP_SENSOR_FAILURE:
+    #####:   42:            return "Temperature sensor unavailable";
+    #####:   43:        case DIAG_SPEED_SENSOR_FAILURE:
+    #####:   44:            return "Speed sensor unavailable";
+    #####:   45:        case DIAG_WATCHDOG_TIMEOUT:
+    #####:   46:            return "Watchdog timeout detected";
+    #####:   47:        default:
+    #####:   48:            return "Unknown diagnostic code";
+        -:   49:    }
+        -:   50:}

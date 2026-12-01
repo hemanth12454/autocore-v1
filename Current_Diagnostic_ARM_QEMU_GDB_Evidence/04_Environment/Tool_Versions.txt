@@ -1,0 +1,6 @@
+AutoCore V1 - Diagnostic ARM/QEMU Environment
+Date: 2026-11-30
+
+arm-none-eabi-gcc (15:14.2.rel1-1) 14.2.1 20241119
+QEMU emulator version 10.2.1 (Debian 1:10.2.1+ds-1ubuntu3.3)
+GNU gdb (Ubuntu 17.1-2ubuntu1) 17.1

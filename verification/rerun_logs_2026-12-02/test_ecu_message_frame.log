@@ -1,0 +1,19 @@
+
+-----------------------------
+ECU MESSAGE FRAME ENCODER TESTS
+-----------------------------
+[PASS] Normal ECU frame encoded correctly
+[PASS] Negative temperature encoded correctly
+[PASS] WARNING state encoded correctly
+[PASS] FAULT state encoded correctly
+[PASS] NULL frame pointer rejected
+[PASS] NULL output pointer rejected
+[PASS] Zero-sized output buffer rejected
+[PASS] Insufficient output buffer rejected
+[PASS] Empty ECU state rejected
+[PASS] Non-terminated ECU state rejected
+
+-----------------------------
+Tests Passed : 10
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

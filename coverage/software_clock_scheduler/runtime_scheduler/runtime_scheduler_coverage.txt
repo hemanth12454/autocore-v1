@@ -1,0 +1,13 @@
+AutoCore - Runtime Scheduler Coverage
+
+Production file: runtime_scheduler.c
+
+Tests passed: 28
+Tests failed: 0
+
+Line coverage: 100% (29/29)
+Branch locations executed: 100% (18/18)
+Branch outcomes taken at least once: 100% (18/18)
+Function calls executed: 100% (6/6)
+
+Assessment: Complete.

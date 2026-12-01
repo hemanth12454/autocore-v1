@@ -1,0 +1,9 @@
+                         |Lines       |Functions  |Branches    
+Filename                 |Rate     Num|Rate    Num|Rate     Num
+===============================================================
+[/home/kakaraparthi/autocore/lab01/fault_management/]
+ecu_diagnostics.c        | 100%     30| 100%     2| 100%     21
+===============================================================
+                   Total:| 100%     30| 100%     2| 100%     21
+Message summary:
+  no messages were reported

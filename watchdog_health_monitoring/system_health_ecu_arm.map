@@ -1,0 +1,221 @@
+
+There are no discarded input sections
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+CODE             0x00000000         0x00040000         xr
+RAM              0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /tmp/ccGCXTJT.o
+LOAD /tmp/ccQlSzHh.o
+LOAD /tmp/ccD2J1ZQ.o
+LOAD /tmp/ccSpQWWX.o
+LOAD /tmp/ccGe4RwM.o
+LOAD /tmp/ccmktjWe.o
+LOAD /tmp/ccGd2b1t.o
+LOAD /tmp/ccqbnhUy.o
+LOAD /tmp/cccGjoyO.o
+LOAD /tmp/ccg7Y8YG.o
+LOAD /tmp/cc1zyo5k.o
+LOAD /tmp/ccgCWJW7.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+                0x20010000                        __StackTop = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x00000000       0x40
+ *(.isr_vector)
+ .isr_vector    0x00000000       0x40 /tmp/ccGCXTJT.o
+                0x00000000                vector_table
+
+.text           0x00000040     0x10a0
+ *(.text.Reset_Handler)
+ .text.Reset_Handler
+                0x00000040       0x40 /tmp/ccGCXTJT.o
+                0x00000040                Reset_Handler
+ *(.text*)
+ .text          0x00000080        0x0 /tmp/ccGCXTJT.o
+ .text          0x00000080      0x2e4 /tmp/ccQlSzHh.o
+                0x000000b8                m8_test_halt
+                0x000000c0                main
+ .text          0x00000364       0xb6 /tmp/ccD2J1ZQ.o
+                0x00000364                system_health_ecu_init
+                0x00000374                system_health_ecu_register_module
+                0x00000398                system_health_ecu_heartbeat
+                0x000003b8                system_health_ecu_evaluate
+ .text          0x0000041a       0xf6 /tmp/ccSpQWWX.o
+                0x0000041a                system_health_init
+                0x00000426                system_health_register_module
+                0x0000044a                system_health_heartbeat
+                0x0000046a                system_health_evaluate
+ .text          0x00000510      0x234 /tmp/ccGe4RwM.o
+                0x00000530                watchdog_init
+                0x000005a8                watchdog_register
+                0x0000060c                watchdog_heartbeat
+                0x0000066c                watchdog_check
+                0x000006dc                watchdog_get_status
+                0x0000071c                watchdog_is_healthy
+ .text          0x00000744      0x1aa /tmp/ccmktjWe.o
+                0x00000788                ecu_application_init
+                0x000007a0                ecu_application_process
+                0x000007de                ecu_application_process_sensor_data
+                0x000008a2                ecu_application_clear_fault
+                0x000008be                ecu_application_get_mode
+                0x000008cc                ecu_application_request_recovery
+                0x000008e2                ecu_application_request_shutdown
+ *fill*         0x000008ee        0x2 
+ .text          0x000008f0       0xec /tmp/ccGd2b1t.o
+                0x000008f0                ecu_mode_init
+                0x00000908                ecu_mode_update
+                0x00000974                ecu_mode_request_recovery
+                0x000009b0                ecu_mode_request_shutdown
+                0x000009c8                ecu_mode_get
+ .text          0x000009dc       0x94 /tmp/ccqbnhUy.o
+                0x000009dc                ecu_state_init
+                0x000009f4                ecu_state_set_fault
+                0x00000a0c                ecu_state_update
+                0x00000a5c                ecu_state_get
+ .text          0x00000a70       0xd4 /tmp/cccGjoyO.o
+                0x00000a70                diagnose_vehicle
+                0x00000abe                diagnostic_message
+ .text          0x00000b44      0x10c /tmp/ccg7Y8YG.o
+                0x00000b44                fault_history_init
+                0x00000b64                fault_history_record
+                0x00000bc0                fault_history_count
+                0x00000bd4                fault_history_get
+ .text          0x00000c50      0x20c /tmp/cc1zyo5k.o
+                0x00000cae                fault_manager_init
+                0x00000d38                fault_manager_report
+                0x00000dac                fault_manager_clear
+                0x00000e0c                fault_manager_get
+ .text          0x00000e5c      0x198 /tmp/ccgCWJW7.o
+                0x00000ea8                fault_event_logger_init
+                0x00000ed4                fault_event_logger_record
+                0x00000f78                fault_event_logger_count
+                0x00000f8c                fault_event_logger_get
+ *(.rodata*)
+ .rodata        0x00000ff4       0xec /tmp/cccGjoyO.o
+                0x000010e0                        . = ALIGN (0x4)
+
+.glue_7         0x000010e0        0x0
+ .glue_7        0x000010e0        0x0 linker stubs
+
+.glue_7t        0x000010e0        0x0
+ .glue_7t       0x000010e0        0x0 linker stubs
+
+.vfp11_veneer   0x000010e0        0x0
+ .vfp11_veneer  0x000010e0        0x0 linker stubs
+
+.v4_bx          0x000010e0        0x0
+ .v4_bx         0x000010e0        0x0 linker stubs
+
+.iplt           0x000010e0        0x0
+ .iplt          0x000010e0        0x0 /tmp/ccGCXTJT.o
+
+.rel.dyn        0x000010e0        0x0
+ .rel.iplt      0x000010e0        0x0 /tmp/ccGCXTJT.o
+
+.data           0x20000000        0x0 load address 0x000010e0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data          0x20000000        0x0 /tmp/ccGCXTJT.o
+ .data          0x20000000        0x0 /tmp/ccQlSzHh.o
+ .data          0x20000000        0x0 /tmp/ccD2J1ZQ.o
+ .data          0x20000000        0x0 /tmp/ccSpQWWX.o
+ .data          0x20000000        0x0 /tmp/ccGe4RwM.o
+ .data          0x20000000        0x0 /tmp/ccmktjWe.o
+ .data          0x20000000        0x0 /tmp/ccGd2b1t.o
+ .data          0x20000000        0x0 /tmp/ccqbnhUy.o
+ .data          0x20000000        0x0 /tmp/cccGjoyO.o
+ .data          0x20000000        0x0 /tmp/ccg7Y8YG.o
+ .data          0x20000000        0x0 /tmp/cc1zyo5k.o
+ .data          0x20000000        0x0 /tmp/ccgCWJW7.o
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _edata = .
+                0x000010e0                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000000        0x0 load address 0x000010e0
+ .igot.plt      0x20000000        0x0 /tmp/ccGCXTJT.o
+
+.bss            0x20000000      0x138 load address 0x000010e0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sbss = .
+ *(.bss*)
+ .bss           0x20000000        0x0 /tmp/ccGCXTJT.o
+ .bss           0x20000000       0x18 /tmp/ccQlSzHh.o
+                0x20000000                m8_test_passed
+                0x20000004                m8_test_failed
+                0x20000008                m8_test_complete
+                0x2000000c                m8_final_mode
+                0x20000010                m8_final_health
+                0x20000014                m8_final_fault_count
+ .bss           0x20000018        0x0 /tmp/ccD2J1ZQ.o
+ .bss           0x20000018        0x0 /tmp/ccSpQWWX.o
+ .bss           0x20000018       0x60 /tmp/ccGe4RwM.o
+ .bss           0x20000078        0x0 /tmp/ccmktjWe.o
+ .bss           0x20000078        0x1 /tmp/ccGd2b1t.o
+ .bss           0x20000079        0x1 /tmp/ccqbnhUy.o
+ .bss           0x2000007a        0x0 /tmp/cccGjoyO.o
+ *fill*         0x2000007a        0x2 
+ .bss           0x2000007c       0x10 /tmp/ccg7Y8YG.o
+ .bss           0x2000008c       0x60 /tmp/cc1zyo5k.o
+ .bss           0x200000ec       0x4c /tmp/ccgCWJW7.o
+ *(COMMON)
+                0x20000138                        . = ALIGN (0x4)
+                0x20000138                        _ebss = .
+OUTPUT(milestone8/system_health_ecu_arm.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 /tmp/ccGCXTJT.o
+ .ARM.attributes
+                0x00000021       0x2d /tmp/ccQlSzHh.o
+ .ARM.attributes
+                0x0000004e       0x2d /tmp/ccD2J1ZQ.o
+ .ARM.attributes
+                0x0000007b       0x2d /tmp/ccSpQWWX.o
+ .ARM.attributes
+                0x000000a8       0x2d /tmp/ccGe4RwM.o
+ .ARM.attributes
+                0x000000d5       0x2d /tmp/ccmktjWe.o
+ .ARM.attributes
+                0x00000102       0x2d /tmp/ccGd2b1t.o
+ .ARM.attributes
+                0x0000012f       0x2d /tmp/ccqbnhUy.o
+ .ARM.attributes
+                0x0000015c       0x2d /tmp/cccGjoyO.o
+ .ARM.attributes
+                0x00000189       0x2d /tmp/ccg7Y8YG.o
+ .ARM.attributes
+                0x000001b6       0x2d /tmp/cc1zyo5k.o
+ .ARM.attributes
+                0x000001e3       0x2d /tmp/ccgCWJW7.o
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /tmp/ccQlSzHh.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccD2J1ZQ.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccSpQWWX.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccGe4RwM.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccmktjWe.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccGd2b1t.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccqbnhUy.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cccGjoyO.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccg7Y8YG.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc1zyo5k.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccgCWJW7.o
+                                 0x27 (size before relaxing)

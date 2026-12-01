@@ -1,0 +1,2 @@
+[PASS] CAN error counter saturates at UINT32_MAX
+RESULT: CAN SATURATION TEST PASSED

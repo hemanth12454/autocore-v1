@@ -1,0 +1,61 @@
+        -:    0:Source:../../../software_clock_scheduler/runtime_clock.c
+        -:    0:Graph:test_runtime_clock-runtime_clock.gcno
+        -:    0:Data:test_runtime_clock-runtime_clock.gcda
+        -:    0:Runs:1
+        -:    1:#include "runtime_clock.h"
+        -:    2:
+        -:    3:static uint32_t runtime_clock_time_ms = 0U;
+        -:    4:static bool runtime_clock_initialized = false;
+        -:    5:
+function runtime_clock_init called 2 returned 100% blocks executed 100%
+        2:    6:void runtime_clock_init(uint32_t initial_time_ms)
+        -:    7:{
+        2:    8:    runtime_clock_time_ms = initial_time_ms;
+        2:    9:    runtime_clock_initialized = true;
+        2:   10:}
+        -:   11:
+function runtime_clock_get_ms called 11 returned 100% blocks executed 100%
+       11:   12:uint32_t runtime_clock_get_ms(void)
+        -:   13:{
+       11:   14:    if (!runtime_clock_initialized) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 10
+        1:   15:        return 0U;
+        -:   16:    }
+        -:   17:
+       10:   18:    return runtime_clock_time_ms;
+        -:   19:}
+        -:   20:
+function runtime_clock_set_ms called 3 returned 100% blocks executed 100%
+        3:   21:bool runtime_clock_set_ms(uint32_t time_ms)
+        -:   22:{
+        3:   23:    if (!runtime_clock_initialized) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 2
+        1:   24:        return false;
+        -:   25:    }
+        -:   26:
+        2:   27:    runtime_clock_time_ms = time_ms;
+        -:   28:
+        2:   29:    return true;
+        -:   30:}
+        -:   31:
+function runtime_clock_advance_ms called 7 returned 100% blocks executed 100%
+        7:   32:bool runtime_clock_advance_ms(uint32_t elapsed_ms)
+        -:   33:{
+        7:   34:    if (!runtime_clock_initialized) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 6
+        1:   35:        return false;
+        -:   36:    }
+        -:   37:
+        6:   38:    runtime_clock_time_ms += elapsed_ms;
+        -:   39:
+        6:   40:    return true;
+        -:   41:}
+        -:   42:
+function runtime_clock_is_initialized called 2 returned 100% blocks executed 100%
+        2:   43:bool runtime_clock_is_initialized(void)
+        -:   44:{
+        2:   45:    return runtime_clock_initialized;
+        -:   46:}

@@ -1,0 +1,108 @@
+        -:    0:Source:../../../software_clock_scheduler/runtime_scheduler.c
+        -:    0:Graph:test_runtime_scheduler-runtime_scheduler.gcno
+        -:    0:Data:test_runtime_scheduler-runtime_scheduler.gcda
+        -:    0:Runs:1
+        -:    1:#include <stddef.h>
+        -:    2:
+        -:    3:#include "runtime_scheduler.h"
+        -:    4:#include "runtime_clock.h"
+        -:    5:#include "runtime_supervisor.h"
+        -:    6:
+        -:    7:static bool scheduler_initialized = false;
+        -:    8:static uint32_t last_evaluation_time_ms = 0U;
+        -:    9:static uint32_t evaluation_count = 0U;
+        -:   10:static uint32_t evaluation_interval_ms = 0U;
+        -:   11:
+function runtime_scheduler_init called 7 returned 100% blocks executed 100%
+        7:   12:bool runtime_scheduler_init(
+        -:   13:    const runtime_scheduler_config_t *config
+        -:   14:)
+        -:   15:{
+        7:   16:    if (scheduler_initialized || config == NULL) {
+branch  0 taken 6 (fallthrough)
+branch  1 taken 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 5
+        2:   17:        return false;
+        -:   18:    }
+        -:   19:
+        5:   20:    if (!runtime_clock_is_initialized()) {
+call    0 returned 5
+branch  1 taken 1 (fallthrough)
+branch  2 taken 4
+        1:   21:        return false;
+        -:   22:    }
+        -:   23:
+        4:   24:    if (config->evaluation_interval_ms == 0U ||
+branch  0 taken 3 (fallthrough)
+branch  1 taken 1
+        3:   25:        config->evaluation_interval_ms >= 0x80000000U) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 2
+        2:   26:        return false;
+        -:   27:    }
+        -:   28:
+        2:   29:    if (!runtime_supervisor_init(
+call    0 returned 2
+call    1 returned 2
+branch  2 taken 1 (fallthrough)
+branch  3 taken 1
+        -:   30:            &config->supervisor,
+        -:   31:            runtime_clock_get_ms())) {
+        1:   32:        return false;
+        -:   33:    }
+        -:   34:
+        1:   35:    evaluation_interval_ms = config->evaluation_interval_ms;
+        1:   36:    last_evaluation_time_ms = runtime_clock_get_ms();
+call    0 returned 1
+        1:   37:    evaluation_count = 0U;
+        1:   38:    scheduler_initialized = true;
+        -:   39:
+        1:   40:    return true;
+        -:   41:}
+        -:   42:
+function runtime_scheduler_run called 8 returned 100% blocks executed 100%
+        8:   43:bool runtime_scheduler_run(
+        -:   44:    system_health_report_t *report
+        -:   45:)
+        -:   46:{
+        -:   47:    uint32_t current_time_ms;
+        -:   48:
+        8:   49:    if (!scheduler_initialized || report == NULL) {
+branch  0 taken 7 (fallthrough)
+branch  1 taken 1
+branch  2 taken 1 (fallthrough)
+branch  3 taken 6
+        2:   50:        return false;
+        -:   51:    }
+        -:   52:
+        6:   53:    current_time_ms = runtime_clock_get_ms();
+call    0 returned 6
+        -:   54:
+        6:   55:    if ((uint32_t)(current_time_ms - last_evaluation_time_ms) <
+branch  0 taken 3 (fallthrough)
+branch  1 taken 3
+        -:   56:        evaluation_interval_ms) {
+        3:   57:        return false;
+        -:   58:    }
+        -:   59:
+        3:   60:    *report = runtime_supervisor_evaluate(current_time_ms);
+call    0 returned 3
+        -:   61:
+        3:   62:    last_evaluation_time_ms = current_time_ms;
+        3:   63:    evaluation_count++;
+        -:   64:
+        3:   65:    return true;
+        -:   66:}
+        -:   67:
+function runtime_scheduler_get_evaluation_count called 5 returned 100% blocks executed 100%
+        5:   68:uint32_t runtime_scheduler_get_evaluation_count(void)
+        -:   69:{
+        5:   70:    return evaluation_count;
+        -:   71:}
+        -:   72:
+function runtime_scheduler_is_initialized called 3 returned 100% blocks executed 100%
+        3:   73:bool runtime_scheduler_is_initialized(void)
+        -:   74:{
+        3:   75:    return scheduler_initialized;
+        -:   76:}

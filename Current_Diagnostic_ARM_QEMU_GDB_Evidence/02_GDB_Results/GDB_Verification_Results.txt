@@ -1,0 +1,42 @@
+PROJECT: AutoCore V1
+EXPERIMENT: Current Diagnostic Application ARM/QEMU Verification
+DATE: 2026-11-30
+
+TARGET: ARM Cortex-M3
+EMULATOR: QEMU
+MACHINE: mps2-an385
+DEBUGGER: GDB Multiarch
+
+FIRMWARE: autocore_current_diag.elf
+EXECUTION: Completed
+COMPLETION FLAG: 1
+
+ARM APPLICATION TEST RESULTS:
+Tests passed: 17
+Tests failed: 0
+
+DTC CLEAR VERIFICATION:
+Active fault after clear: 0
+Occurrence count before clear: 1
+Occurrence count after clear: 1
+History count before clear: 2
+History count after clear: 2
+Final ECU state: 1 (ECU_STATE_NORMAL)
+
+NEGATIVE RESPONSE VERIFICATION:
+Response SID: 0x7F
+Original service ID: 0x99
+Negative response code: 0x11
+Response DLC: 3
+Response bytes: 7F 99 11
+
+RESULT:
+Current diagnostic application compiled successfully for ARM Cortex-M3.
+Firmware executed on QEMU mps2-an385.
+GDB verified 17 passed tests and 0 failed tests.
+DTC clearing preserved occurrence count and fault history.
+Negative response handling produced the expected 7F 99 11 response.
+
+NOTE:
+This experiment is separate from the historical M12 integration
+experiment (73 passed, 0 failed, November 23, 2026).

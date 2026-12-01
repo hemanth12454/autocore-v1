@@ -1,0 +1,4 @@
+steps=20000 hash=0x5BF0D273
+mode_visits N=1663 D=1598 S=15677 R=1062 SD=0 changes=3320
+codes 6174 4121 2614 1361 1223 195 221 0
+recovery acc=1000 rej=1811 clears=6749 shutdowns=40

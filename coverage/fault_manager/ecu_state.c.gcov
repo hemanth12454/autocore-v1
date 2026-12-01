@@ -1,0 +1,56 @@
+        -:    0:Source:../../ecu_core/ecu_state.c
+        -:    0:Graph:test_ecu_state_coverage-ecu_state.gcno
+        -:    0:Data:test_ecu_state_coverage-ecu_state.gcda
+        -:    0:Runs:2
+        -:    1: 
+        -:    2:#include "ecu_state.h"
+        -:    3:
+        -:    4:static ecu_state_t current_state = ECU_STATE_INIT;
+        -:    5:
+function ecu_state_init called 2 returned 100% blocks executed 100%
+        2:    6:void ecu_state_init(void)
+        -:    7:{
+        2:    8:    current_state = ECU_STATE_INIT;
+        2:    9:}
+function ecu_state_set_fault called 1 returned 100% blocks executed 100%
+        1:   10:void ecu_state_set_fault(void)
+        -:   11:{
+        1:   12:    current_state = ECU_STATE_FAULT;
+        1:   13:}
+function ecu_state_update called 12 returned 100% blocks executed 100%
+       12:   14:diagnostic_code_t ecu_state_update(int32_t temperature_c,
+        -:   15:                                   int32_t speed_kmh)
+        -:   16:{
+        -:   17:    diagnostic_code_t diagnostic =
+       12:   18:        diagnose_vehicle(temperature_c, speed_kmh);
+call    0 returned 12
+        -:   19:
+       12:   20:    switch (diagnostic) {
+branch  0 taken 4
+branch  1 taken 4
+branch  2 taken 4
+        4:   21:        case DIAG_OK:
+        4:   22:            current_state = ECU_STATE_NORMAL;
+        4:   23:            break;
+        -:   24:
+        4:   25:        case DIAG_TEMP_HIGH:
+        -:   26:        case DIAG_SPEED_HIGH:
+        4:   27:            current_state = ECU_STATE_WARNING;
+        4:   28:            break;
+        -:   29:
+        4:   30:        case DIAG_TEMP_INVALID:
+        -:   31:        case DIAG_SPEED_INVALID:
+        -:   32:        default:
+        4:   33:            current_state = ECU_STATE_FAULT;
+        4:   34:            break;
+        -:   35:    }
+        -:   36:
+       12:   37:    return diagnostic;
+        -:   38:}
+        -:   39:
+function ecu_state_get called 15 returned 100% blocks executed 100%
+       15:   40:ecu_state_t ecu_state_get(void)
+        -:   41:{
+       15:   42:    return current_state;
+        -:   43:}
+        -:   44:

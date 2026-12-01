@@ -1,0 +1,29 @@
+PASS: Application initializes ECU state
+PASS: Application initializes diagnostic history
+PASS: Application initializes event logger
+PASS: Normal input produces NORMAL state
+PASS: First high-temperature sample produces immediate WARNING state
+PASS: First warning sample does not activate fault
+PASS: Second warning sample does not activate fault
+PASS: Third consecutive warning sample activates fault
+PASS: Continued warning increments occurrence count
+PASS: Activation and repetition events are recorded
+PASS: Normal recovery restores NORMAL state
+PASS: Previous fault remains active after recovery
+PASS: Explicit clearing deactivates fault and preserves count
+PASS: Fault clearing event is recorded
+PASS: First high-speed sample produces immediate WARNING state
+PASS: First speed warning sample does not activate fault
+PASS: Second speed warning sample does not activate fault
+PASS: Third consecutive speed warning sample activates fault
+PASS: Continued speed warning increments occurrence count
+PASS: Invalid temperature produces FAULT state
+PASS: Invalid temperature activates critical fault
+PASS: History retains the five newest diagnostic samples
+PASS: History entry 0 contains speed warning
+PASS: History entry 1 contains speed warning
+PASS: History entry 2 contains speed warning
+PASS: History entry 3 contains repeated speed warning
+PASS: History entry 4 contains invalid temperature
+
+Application integration results: 27 passed, 0 failed

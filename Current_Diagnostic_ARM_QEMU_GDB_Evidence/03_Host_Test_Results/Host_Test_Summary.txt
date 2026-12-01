@@ -1,0 +1,53 @@
+PROJECT: AutoCore V1
+EXPERIMENT: Diagnostic Services Host-Side Verification
+DATE: 2026-11-30
+
+COMPILER: GCC
+COMPILER FLAGS: -Wall -Wextra -Werror -g
+
+TEST RESULTS:
+
+1. Diagnostic Data
+   Passed: 12
+   Failed: 0
+
+2. Diagnostic Service
+   Passed: 24
+   Failed: 0
+
+3. DTC Mapping
+   Passed: 10
+   Failed: 0
+
+4. Active DTC
+   Passed: 12
+   Failed: 0
+
+5. DTC Encoder
+   Passed: 11
+   Failed: 0
+
+6. Negative Responses
+   Passed: 10
+   Failed: 0
+
+7. Clear DTC
+   Passed: 19
+   Failed: 0
+
+8. Diagnostic Integration
+   Passed: 25
+   Failed: 0
+
+9. Diagnostic Request Parser
+   Passed: 22
+   Failed: 0
+
+TOTAL VERIFIED HOST ASSERTIONS:
+Passed: 145
+Failed: 0
+
+NOTE:
+These are current-source host-side test results.
+They are separate from the ARM/QEMU application result
+of 17 passed and 0 failed.

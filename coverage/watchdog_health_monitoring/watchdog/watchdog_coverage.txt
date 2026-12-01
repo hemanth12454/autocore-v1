@@ -1,0 +1,13 @@
+AutoCore - Watchdog Module Coverage
+
+Production file: watchdog.c
+
+Tests passed: 17
+Tests failed: 0
+
+Line coverage: 100% (44/44)
+Branch locations executed: 100% (18/18)
+Branch outcomes taken at least once: 100% (18/18)
+Function calls executed: 100% (4/4)
+
+Assessment: Complete.

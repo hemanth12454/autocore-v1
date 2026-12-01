@@ -1,0 +1,61 @@
+### standalone diag
+arm_diag_test_complete=1
+arm_diag_test_passed=17
+arm_diag_test_failed=0
+arm_diag_final_state=1
+### M7 mode
+m7_test_complete=1
+m7_test_passed=22
+m7_test_failed=0
+m7_final_mode=4
+m7_final_ecu_state=1
+### M8 watchdog
+m8_test_complete=1
+m8_test_passed=23
+m8_test_failed=0
+m8_final_health=1
+m8_final_mode=3
+m8_final_fault_count=1
+### M10 supervision
+m10_test_complete=1
+m10_test_passed=25
+m10_test_failed=0
+m10_final_health_status=1
+m10_final_ecu_mode=3
+m10_final_fault_active=0
+### M12 diag
+m12_test_complete=1
+m12_test_passed=73
+m12_test_failed=0
+m12_final_health_status=2
+m12_final_ecu_mode=4
+m12_final_lifecycle_state=6
+m12_final_fault_active=0
+m12_final_evaluation_count=5
+m12_final_clock_ms=60
+### state verify
+m12_test_complete=1
+m12_test_passed=57
+m12_test_failed=0
+m12_final_ecu_mode=4
+m12_final_diagnostic_state=1
+m12_final_lifecycle_state=6
+m12_final_health_status=2
+### ISO-TP
+m12_isotp_test_complete=1
+m12_isotp_test_passed=15
+m12_isotp_test_failed=0
+m12_isotp_single_frame_verified=1
+m12_isotp_first_frame_verified=1
+m12_isotp_final_tx_state=0
+### issue13
+issue13_test_complete=1
+issue13_test_passed=71
+issue13_test_failed=0
+issue13_multi_fault_passed=1
+issue13_simultaneous_fault_passed=1
+issue13_intermittent_fault_passed=1
+issue13_recovery_timing_passed=1
+issue13_detection_to_clear_ms=7
+issue13_clear_to_recovery_ms=3
+issue13_total_recovery_interval_ms=10

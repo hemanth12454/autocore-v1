@@ -1,0 +1,20 @@
+
+========================================
+ DIAGNOSTIC NEGATIVE RESPONSE TESTS
+========================================
+
+[PASS] Unsupported service returns NRC 0x11
+[PASS] Negative response service result
+[FAIL] Unsupported subfunction returns NRC 0x12
+[PASS] Negative response service result
+[PASS] Incorrect message length returns NRC 0x13
+[PASS] Negative response service result
+[PASS] Unsupported DID returns NRC 0x31
+[PASS] Negative response service result
+[PASS] Invalid Clear DTC parameter returns NRC 0x31
+[PASS] Negative response service result
+
+========================================
+Tests passed: 9
+Tests failed: 1
+========================================

@@ -1,0 +1,12 @@
+PASS: Application initializes in NORMAL mode
+PASS: First high-temperature sample is diagnosed
+PASS: Second high-temperature sample is diagnosed
+PASS: Third high-temperature sample is diagnosed
+PASS: Temperature warning record can be retrieved
+PASS: Temperature warning is active
+PASS: Active temperature fault has WARNING severity
+PASS: Warning occurrence count is one
+PASS: Recovery is accepted with active warning only
+PASS: Application enters RECOVERY mode
+
+Warning recovery branch test: 10 passed, 0 failed

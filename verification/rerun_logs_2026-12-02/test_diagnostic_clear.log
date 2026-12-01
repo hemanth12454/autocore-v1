@@ -1,0 +1,29 @@
+
+========================================
+ CLEAR DIAGNOSTIC INFORMATION TESTS
+========================================
+
+[PASS] Clear DTC service result
+[PASS] Clear response CAN identifier
+[PASS] Clear response is standard CAN
+[PASS] Clear response DLC
+[PASS] Clear response positive SID
+[PASS] Clear response is valid CAN message
+[PASS] Temperature fault cleared
+[PASS] Speed fault cleared
+[PASS] Invalid temperature fault cleared
+[PASS] Temperature occurrence count preserved
+[PASS] Speed occurrence count preserved
+[PASS] Watchdog clear service succeeds
+[PASS] Watchdog fault becomes inactive
+[PASS] Watchdog occurrence count preserved after clear
+[PASS] Cleared watchdog no longer appears as active DTC
+[PASS] Historical record count preserved
+[PASS] First historical record preserved
+[PASS] Second historical record preserved
+[PASS] Third historical record preserved
+
+========================================
+Tests passed: 19
+Tests failed: 0
+========================================

@@ -1,0 +1,9 @@
+                            |Lines       |Functions  |Branches    
+Filename                    |Rate     Num|Rate    Num|Rate     Num
+==================================================================
+[/home/kakaraparthi/autocore/lab01/fault_management/]
+fault_event_logger.c        | 100%     28| 100%     6| 100%     14
+==================================================================
+                      Total:| 100%     28| 100%     6| 100%     14
+Message summary:
+  no messages were reported

@@ -1,0 +1,1598 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+                              /tmp/ccJ6G4lc.o (snprintf)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o) (_impure_ptr)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+                              /tmp/ccJ6G4lc.o (memcpy)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+                              /tmp/ccJ6G4lc.o (strtoul)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o) (_svfprintf_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o) (memmove)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+                              /tmp/ccJ6G4lc.o (strcmp)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o) (_malloc_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o) (_free_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+                              /tmp/ccJ6G4lc.o (strtol)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o) (_ctype_)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+                              /tmp/ccJ6G4lc.o (strncmp)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o) (_realloc_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+                              /tmp/ccJ6G4lc.o (strlen)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o) (__malloc_lock)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o) (__errno)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+                              /tmp/ccJ6G4lc.o (strcpy)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+                              /tmp/ccJ6G4lc.o (memchr)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o) (_printf_i)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o) (_malloc_usable_size_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o) (_sbrk_r)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o) (errno)
+/usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+                              /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o) (_sbrk)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 milestone9/startup_m9.o
+ .data          0x00000000        0x0 milestone9/startup_m9.o
+ .bss           0x00000000        0x0 milestone9/startup_m9.o
+ .text          0x00000000        0x0 /tmp/ccF8VwhQ.o
+ .data          0x00000000        0x0 /tmp/ccF8VwhQ.o
+ .bss           0x00000000        0x0 /tmp/ccF8VwhQ.o
+ .text          0x00000000        0x0 /tmp/ccXXIoG3.o
+ .data          0x00000000        0x0 /tmp/ccXXIoG3.o
+ .bss           0x00000000        0x0 /tmp/ccXXIoG3.o
+ .text          0x00000000        0x0 /tmp/ccCCGJcV.o
+ .data          0x00000000        0x0 /tmp/ccCCGJcV.o
+ .bss           0x00000000        0x0 /tmp/ccCCGJcV.o
+ .rodata        0x00000000       0xec /tmp/ccCCGJcV.o
+ .text.diagnostic_message
+                0x00000000       0x88 /tmp/ccCCGJcV.o
+ .text          0x00000000        0x0 /tmp/ccJ2tdJ7.o
+ .data          0x00000000        0x0 /tmp/ccJ2tdJ7.o
+ .bss           0x00000000        0x0 /tmp/ccJ2tdJ7.o
+ .text          0x00000000        0x0 /tmp/ccBCu6PP.o
+ .data          0x00000000        0x0 /tmp/ccBCu6PP.o
+ .bss           0x00000000        0x0 /tmp/ccBCu6PP.o
+ .text.ecu_state_get
+                0x00000000       0x14 /tmp/ccBCu6PP.o
+ .text          0x00000000        0x0 /tmp/cc4uGvbi.o
+ .data          0x00000000        0x0 /tmp/cc4uGvbi.o
+ .bss           0x00000000        0x0 /tmp/cc4uGvbi.o
+ .text.fault_history_count
+                0x00000000       0x14 /tmp/cc4uGvbi.o
+ .text.fault_history_get
+                0x00000000       0x7c /tmp/cc4uGvbi.o
+ .text          0x00000000        0x0 /tmp/ccPbfKWW.o
+ .data          0x00000000        0x0 /tmp/ccPbfKWW.o
+ .bss           0x00000000        0x0 /tmp/ccPbfKWW.o
+ .text          0x00000000        0x0 /tmp/ccOSW4e1.o
+ .data          0x00000000        0x0 /tmp/ccOSW4e1.o
+ .bss           0x00000000        0x0 /tmp/ccOSW4e1.o
+ .text.fault_event_logger_count
+                0x00000000       0x14 /tmp/ccOSW4e1.o
+ .text.fault_event_logger_get
+                0x00000000       0x68 /tmp/ccOSW4e1.o
+ .text          0x00000000        0x0 /tmp/ccMUPgPr.o
+ .data          0x00000000        0x0 /tmp/ccMUPgPr.o
+ .bss           0x00000000        0x0 /tmp/ccMUPgPr.o
+ .text          0x00000000        0x0 /tmp/ccJTgbXu.o
+ .data          0x00000000        0x0 /tmp/ccJTgbXu.o
+ .bss           0x00000000        0x0 /tmp/ccJTgbXu.o
+ .text.temperature_sensor_set_sample
+                0x00000000       0x2c /tmp/ccJTgbXu.o
+ .text          0x00000000        0x0 /tmp/cch9O8aE.o
+ .data          0x00000000        0x0 /tmp/cch9O8aE.o
+ .bss           0x00000000        0x0 /tmp/cch9O8aE.o
+ .text.speed_sensor_set_sample
+                0x00000000       0x2c /tmp/cch9O8aE.o
+ .text          0x00000000        0x0 /tmp/cc1JHzM6.o
+ .data          0x00000000        0x0 /tmp/cc1JHzM6.o
+ .bss           0x00000000        0x0 /tmp/cc1JHzM6.o
+ .bss.message_queue
+                0x00000000      0x100 /tmp/cc1JHzM6.o
+ .text.can_bus_transmit
+                0x00000000       0x98 /tmp/cc1JHzM6.o
+ .text.can_bus_receive
+                0x00000000       0x6c /tmp/cc1JHzM6.o
+ .text.can_bus_get_message_count
+                0x00000000       0x14 /tmp/cc1JHzM6.o
+ .text.can_bus_get_drop_count
+                0x00000000       0x14 /tmp/cc1JHzM6.o
+ .text          0x00000000        0x0 /tmp/ccL7L6SL.o
+ .data          0x00000000        0x0 /tmp/ccL7L6SL.o
+ .bss           0x00000000        0x0 /tmp/ccL7L6SL.o
+ .text.can_error_record
+                0x00000000       0x50 /tmp/ccL7L6SL.o
+ .text.can_error_get_count
+                0x00000000       0x30 /tmp/ccL7L6SL.o
+ .text.can_error_get_last
+                0x00000000       0x14 /tmp/ccL7L6SL.o
+ .text.can_error_clear
+                0x00000000       0x3c /tmp/ccL7L6SL.o
+ .text          0x00000000        0x0 /tmp/cceni5Tk.o
+ .data          0x00000000        0x0 /tmp/cceni5Tk.o
+ .bss           0x00000000        0x0 /tmp/cceni5Tk.o
+ .text.can_message_is_valid
+                0x00000000       0x4e /tmp/cceni5Tk.o
+ .debug_info    0x00000000      0x118 /tmp/cceni5Tk.o
+ .debug_abbrev  0x00000000       0xbb /tmp/cceni5Tk.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cceni5Tk.o
+ .debug_rnglists
+                0x00000000       0x13 /tmp/cceni5Tk.o
+ .debug_line    0x00000000       0xb6 /tmp/cceni5Tk.o
+ .debug_str     0x00000000      0x1bd /tmp/cceni5Tk.o
+ .comment       0x00000000       0x27 /tmp/cceni5Tk.o
+ .debug_frame   0x00000000       0x38 /tmp/cceni5Tk.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/cceni5Tk.o
+ .text          0x00000000        0x0 /tmp/cczujePe.o
+ .data          0x00000000        0x0 /tmp/cczujePe.o
+ .bss           0x00000000        0x0 /tmp/cczujePe.o
+ .text.can_message_encode
+                0x00000000      0x122 /tmp/cczujePe.o
+ .text.can_message_decode
+                0x00000000      0x148 /tmp/cczujePe.o
+ .debug_info    0x00000000      0x246 /tmp/cczujePe.o
+ .debug_abbrev  0x00000000      0x10a /tmp/cczujePe.o
+ .debug_aranges
+                0x00000000       0x28 /tmp/cczujePe.o
+ .debug_rnglists
+                0x00000000       0x1b /tmp/cczujePe.o
+ .debug_line    0x00000000      0x281 /tmp/cczujePe.o
+ .debug_str     0x00000000      0x254 /tmp/cczujePe.o
+ .comment       0x00000000       0x27 /tmp/cczujePe.o
+ .debug_frame   0x00000000       0x5c /tmp/cczujePe.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/cczujePe.o
+ .text          0x00000000        0x0 /tmp/cca3Jsv7.o
+ .data          0x00000000        0x0 /tmp/cca3Jsv7.o
+ .bss           0x00000000        0x0 /tmp/cca3Jsv7.o
+ .text.communication_error_record
+                0x00000000       0x40 /tmp/cca3Jsv7.o
+ .text.communication_error_get_count
+                0x00000000       0x30 /tmp/cca3Jsv7.o
+ .text.communication_error_get_last
+                0x00000000       0x14 /tmp/cca3Jsv7.o
+ .text.communication_error_clear
+                0x00000000       0x3c /tmp/cca3Jsv7.o
+ .text          0x00000000        0x0 /tmp/ccXdkMJr.o
+ .data          0x00000000        0x0 /tmp/ccXdkMJr.o
+ .bss           0x00000000        0x0 /tmp/ccXdkMJr.o
+ .text.transmit_int32_message
+                0x00000000       0x56 /tmp/ccXdkMJr.o
+ .text.ecu_can_transmit_sensor_data
+                0x00000000       0x6c /tmp/ccXdkMJr.o
+ .text.ecu_can_transmit_status
+                0x00000000       0x90 /tmp/ccXdkMJr.o
+ .debug_info    0x00000000      0x2e9 /tmp/ccXdkMJr.o
+ .debug_abbrev  0x00000000      0x127 /tmp/ccXdkMJr.o
+ .debug_aranges
+                0x00000000       0x30 /tmp/ccXdkMJr.o
+ .debug_rnglists
+                0x00000000       0x20 /tmp/ccXdkMJr.o
+ .debug_line    0x00000000      0x19e /tmp/ccXdkMJr.o
+ .debug_str     0x00000000      0x3c3 /tmp/ccXdkMJr.o
+ .comment       0x00000000       0x27 /tmp/ccXdkMJr.o
+ .debug_frame   0x00000000       0x7c /tmp/ccXdkMJr.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/ccXdkMJr.o
+ .text          0x00000000        0x0 /tmp/ccQzVcUJ.o
+ .data          0x00000000        0x0 /tmp/ccQzVcUJ.o
+ .bss           0x00000000        0x0 /tmp/ccQzVcUJ.o
+ .rodata        0x00000000       0x28 /tmp/ccQzVcUJ.o
+ .text.ecu_state_to_string
+                0x00000000       0x58 /tmp/ccQzVcUJ.o
+ .text.ecu_communication_process
+                0x00000000       0xec /tmp/ccQzVcUJ.o
+ .text          0x00000000        0x0 /tmp/ccJ6G4lc.o
+ .data          0x00000000        0x0 /tmp/ccJ6G4lc.o
+ .bss           0x00000000        0x0 /tmp/ccJ6G4lc.o
+ .text.valid_integer_text
+                0x00000000       0x62 /tmp/ccJ6G4lc.o
+ .rodata        0x00000000       0x8b /tmp/ccJ6G4lc.o
+ .text.ecu_message_frame_encode
+                0x00000000       0x8c /tmp/ccJ6G4lc.o
+ .text.ecu_message_frame_decode
+                0x00000000      0x3c8 /tmp/ccJ6G4lc.o
+ .debug_info    0x00000000      0x416 /tmp/ccJ6G4lc.o
+ .debug_abbrev  0x00000000      0x140 /tmp/ccJ6G4lc.o
+ .debug_aranges
+                0x00000000       0x30 /tmp/ccJ6G4lc.o
+ .debug_rnglists
+                0x00000000       0x21 /tmp/ccJ6G4lc.o
+ .debug_line    0x00000000      0x3d5 /tmp/ccJ6G4lc.o
+ .debug_str     0x00000000      0x333 /tmp/ccJ6G4lc.o
+ .comment       0x00000000       0x27 /tmp/ccJ6G4lc.o
+ .debug_frame   0x00000000       0x88 /tmp/ccJ6G4lc.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/ccJ6G4lc.o
+ .text          0x00000000        0x0 /tmp/ccyktj5d.o
+ .data          0x00000000        0x0 /tmp/ccyktj5d.o
+ .bss           0x00000000        0x0 /tmp/ccyktj5d.o
+ .rodata        0x00000000       0x4c /tmp/ccyktj5d.o
+ .text.ecu_status_message_transmit
+                0x00000000      0x108 /tmp/ccyktj5d.o
+ .debug_info    0x00000000      0x1f8 /tmp/ccyktj5d.o
+ .debug_abbrev  0x00000000      0x11f /tmp/ccyktj5d.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/ccyktj5d.o
+ .debug_rnglists
+                0x00000000       0x14 /tmp/ccyktj5d.o
+ .debug_line    0x00000000      0x157 /tmp/ccyktj5d.o
+ .debug_str     0x00000000      0x262 /tmp/ccyktj5d.o
+ .comment       0x00000000       0x27 /tmp/ccyktj5d.o
+ .debug_frame   0x00000000       0x38 /tmp/ccyktj5d.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/ccyktj5d.o
+ .text          0x00000000        0x0 /tmp/ccu9BgQv.o
+ .data          0x00000000        0x0 /tmp/ccu9BgQv.o
+ .bss           0x00000000        0x0 /tmp/ccu9BgQv.o
+ .bss.rx_buffer
+                0x00000000       0x10 /tmp/ccu9BgQv.o
+ .text.uart_receive_byte
+                0x00000000       0x68 /tmp/ccu9BgQv.o
+ .text.uart_simulate_receive
+                0x00000000       0x7c /tmp/ccu9BgQv.o
+ .text.uart_get_rx_overflow_count
+                0x00000000       0x14 /tmp/ccu9BgQv.o
+ .text          0x00000000        0x0 /tmp/ccqC8XPu.o
+ .data          0x00000000        0x0 /tmp/ccqC8XPu.o
+ .bss           0x00000000        0x0 /tmp/ccqC8XPu.o
+ .text.encode_int32_big_endian
+                0x00000000       0x44 /tmp/ccqC8XPu.o
+ .text.diagnostic_data_read
+                0x00000000      0x16c /tmp/ccqC8XPu.o
+ .debug_info    0x00000000      0x2f3 /tmp/ccqC8XPu.o
+ .debug_abbrev  0x00000000      0x143 /tmp/ccqC8XPu.o
+ .debug_aranges
+                0x00000000       0x28 /tmp/ccqC8XPu.o
+ .debug_rnglists
+                0x00000000       0x1a /tmp/ccqC8XPu.o
+ .debug_line    0x00000000      0x1e2 /tmp/ccqC8XPu.o
+ .debug_str     0x00000000      0x430 /tmp/ccqC8XPu.o
+ .comment       0x00000000       0x27 /tmp/ccqC8XPu.o
+ .debug_frame   0x00000000       0x60 /tmp/ccqC8XPu.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/ccqC8XPu.o
+ .text          0x00000000        0x0 /tmp/ccTlyGY9.o
+ .data          0x00000000        0x0 /tmp/ccTlyGY9.o
+ .bss           0x00000000        0x0 /tmp/ccTlyGY9.o
+ .rodata.dtc_mapping
+                0x00000000       0x38 /tmp/ccTlyGY9.o
+ .text.diagnostic_dtc_get_code
+                0x00000000       0x58 /tmp/ccTlyGY9.o
+ .text.diagnostic_dtc_read_active
+                0x00000000       0xde /tmp/ccTlyGY9.o
+ .text.diagnostic_dtc_encode_response
+                0x00000000       0xac /tmp/ccTlyGY9.o
+ .debug_info    0x00000000      0x40b /tmp/ccTlyGY9.o
+ .debug_abbrev  0x00000000      0x149 /tmp/ccTlyGY9.o
+ .debug_aranges
+                0x00000000       0x30 /tmp/ccTlyGY9.o
+ .debug_rnglists
+                0x00000000       0x2d /tmp/ccTlyGY9.o
+ .debug_line    0x00000000      0x257 /tmp/ccTlyGY9.o
+ .debug_str     0x00000000      0x45a /tmp/ccTlyGY9.o
+ .comment       0x00000000       0x27 /tmp/ccTlyGY9.o
+ .debug_frame   0x00000000       0x88 /tmp/ccTlyGY9.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/ccTlyGY9.o
+ .text          0x00000000        0x0 /tmp/cc6Q08KN.o
+ .data          0x00000000        0x0 /tmp/cc6Q08KN.o
+ .bss           0x00000000        0x0 /tmp/cc6Q08KN.o
+ .text.diagnostic_request_parse
+                0x00000000      0x13c /tmp/cc6Q08KN.o
+ .debug_info    0x00000000      0x24f /tmp/cc6Q08KN.o
+ .debug_abbrev  0x00000000      0x113 /tmp/cc6Q08KN.o
+ .debug_aranges
+                0x00000000       0x20 /tmp/cc6Q08KN.o
+ .debug_rnglists
+                0x00000000       0x14 /tmp/cc6Q08KN.o
+ .debug_line    0x00000000      0x1ab /tmp/cc6Q08KN.o
+ .debug_str     0x00000000      0x424 /tmp/cc6Q08KN.o
+ .comment       0x00000000       0x27 /tmp/cc6Q08KN.o
+ .debug_frame   0x00000000       0x34 /tmp/cc6Q08KN.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/cc6Q08KN.o
+ .text          0x00000000        0x0 /tmp/ccgTGJMY.o
+ .data          0x00000000        0x0 /tmp/ccgTGJMY.o
+ .bss           0x00000000        0x0 /tmp/ccgTGJMY.o
+ .text.diagnostic_service_build_negative_response
+                0x00000000       0x74 /tmp/ccgTGJMY.o
+ .text.diagnostic_service_get_nrc
+                0x00000000       0x6c /tmp/ccgTGJMY.o
+ .text.process_clear_dtc
+                0x00000000       0xae /tmp/ccgTGJMY.o
+ .text.diagnostic_service_process
+                0x00000000      0x19e /tmp/ccgTGJMY.o
+ .debug_info    0x00000000      0x637 /tmp/ccgTGJMY.o
+ .debug_abbrev  0x00000000      0x193 /tmp/ccgTGJMY.o
+ .debug_aranges
+                0x00000000       0x38 /tmp/ccgTGJMY.o
+ .debug_rnglists
+                0x00000000       0x27 /tmp/ccgTGJMY.o
+ .debug_line    0x00000000      0x30e /tmp/ccgTGJMY.o
+ .debug_str     0x00000000      0x8ea /tmp/ccgTGJMY.o
+ .comment       0x00000000       0x27 /tmp/ccgTGJMY.o
+ .debug_frame   0x00000000       0xb0 /tmp/ccgTGJMY.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/ccgTGJMY.o
+ .text          0x00000000        0x0 /tmp/ccpf5fWx.o
+ .data          0x00000000        0x0 /tmp/ccpf5fWx.o
+ .bss           0x00000000        0x0 /tmp/ccpf5fWx.o
+ .text.watchdog_is_healthy
+                0x00000000       0x26 /tmp/ccpf5fWx.o
+ .text          0x00000000        0x0 /tmp/ccJlZQwy.o
+ .data          0x00000000        0x0 /tmp/ccJlZQwy.o
+ .bss           0x00000000        0x0 /tmp/ccJlZQwy.o
+ .text          0x00000000        0x0 /tmp/ccTW5FjY.o
+ .data          0x00000000        0x0 /tmp/ccTW5FjY.o
+ .bss           0x00000000        0x0 /tmp/ccTW5FjY.o
+ .text.system_health_ecu_init
+                0x00000000       0x10 /tmp/ccTW5FjY.o
+ .text          0x00000000        0x0 /tmp/ccUlnp6O.o
+ .data          0x00000000        0x0 /tmp/ccUlnp6O.o
+ .bss           0x00000000        0x0 /tmp/ccUlnp6O.o
+ .text          0x00000000        0x0 /tmp/ccssR33w.o
+ .data          0x00000000        0x0 /tmp/ccssR33w.o
+ .bss           0x00000000        0x0 /tmp/ccssR33w.o
+ .text          0x00000000        0x0 /tmp/ccIZUK9P.o
+ .data          0x00000000        0x0 /tmp/ccIZUK9P.o
+ .bss           0x00000000        0x0 /tmp/ccIZUK9P.o
+ .text.critical_fault_active
+                0x00000000       0x44 /tmp/ccIZUK9P.o
+ .text.ecu_recovery_begin
+                0x00000000       0x7c /tmp/ccIZUK9P.o
+ .text.ecu_recovery_complete
+                0x00000000       0x1c /tmp/ccIZUK9P.o
+ .debug_info    0x00000000      0x2d0 /tmp/ccIZUK9P.o
+ .debug_abbrev  0x00000000      0x11b /tmp/ccIZUK9P.o
+ .debug_aranges
+                0x00000000       0x30 /tmp/ccIZUK9P.o
+ .debug_rnglists
+                0x00000000       0x1f /tmp/ccIZUK9P.o
+ .debug_line    0x00000000      0x18a /tmp/ccIZUK9P.o
+ .debug_str     0x00000000      0x4f6 /tmp/ccIZUK9P.o
+ .comment       0x00000000       0x27 /tmp/ccIZUK9P.o
+ .debug_frame   0x00000000       0x7c /tmp/ccIZUK9P.o
+ .ARM.attributes
+                0x00000000       0x2d /tmp/ccIZUK9P.o
+ .text          0x00000000        0x0 /tmp/ccPdNeWU.o
+ .data          0x00000000        0x0 /tmp/ccPdNeWU.o
+ .bss           0x00000000        0x0 /tmp/ccPdNeWU.o
+ .text          0x00000000        0x0 /tmp/ccn0W2S2.o
+ .data          0x00000000        0x0 /tmp/ccn0W2S2.o
+ .bss           0x00000000        0x0 /tmp/ccn0W2S2.o
+ .text          0x00000000        0x0 /tmp/ccvB5TMM.o
+ .data          0x00000000        0x0 /tmp/ccvB5TMM.o
+ .bss           0x00000000        0x0 /tmp/ccvB5TMM.o
+ .text.runtime_clock_set_ms
+                0x00000000       0x34 /tmp/ccvB5TMM.o
+ .text          0x00000000        0x0 /tmp/cc6ll6qN.o
+ .data          0x00000000        0x0 /tmp/cc6ll6qN.o
+ .bss           0x00000000        0x0 /tmp/cc6ll6qN.o
+ .text          0x00000000      0x10c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .debug_info    0x00000000      0x8ff /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .debug_abbrev  0x00000000      0x23c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .debug_loclists
+                0x00000000      0x214 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .debug_line    0x00000000      0x356 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .debug_str     0x00000000      0x502 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .debug_frame   0x00000000       0x94 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-snprintf.o)
+ .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .data          0x00000000       0x50 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .debug_info    0x00000000      0x70b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .debug_abbrev  0x00000000      0x149 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .debug_aranges
+                0x00000000       0x18 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .debug_line    0x00000000       0xe7 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .debug_str     0x00000000      0x4b4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-impure.o)
+ .text          0x00000000       0xec /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .ARM.extab     0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .ARM.exidx     0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .debug_line    0x00000000       0xbd /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .debug_line_str
+                0x00000000       0x95 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .debug_info    0x00000000       0x33 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .debug_str     0x00000000       0xab /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .debug_frame   0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .ARM.attributes
+                0x00000000       0x1b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memcpy.o)
+ .text          0x00000000      0x170 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .debug_info    0x00000000      0xcd9 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .debug_abbrev  0x00000000      0x2b7 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .debug_loclists
+                0x00000000      0x3c6 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .debug_line    0x00000000      0x3e0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .debug_str     0x00000000      0x732 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .debug_frame   0x00000000       0x7c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtoul.o)
+ .text          0x00000000      0x3fc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .rodata.str1.4
+                0x00000000       0x13 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_info    0x00000000     0x1097 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_abbrev  0x00000000      0x32f /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_loclists
+                0x00000000      0x4e8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_rnglists
+                0x00000000       0x42 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_line    0x00000000      0x85e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_str     0x00000000      0x7fd /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .debug_frame   0x00000000       0x98 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-svfprintf.o)
+ .text          0x00000000      0x130 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .debug_info    0x00000000      0x148 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .debug_abbrev  0x00000000       0xc3 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .debug_loclists
+                0x00000000      0x37b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .debug_line    0x00000000      0x269 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .debug_str     0x00000000      0x1c4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .debug_frame   0x00000000       0x30 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memmove.o)
+ .text          0x00000000      0x1bc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .ARM.extab     0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .ARM.exidx     0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .debug_line    0x00000000       0xdd /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .debug_line_str
+                0x00000000       0x95 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .debug_info    0x00000000       0x33 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .debug_str     0x00000000       0xab /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .debug_frame   0x00000000       0x3c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .ARM.attributes
+                0x00000000       0x1b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcmp.o)
+ .text          0x00000000      0x14c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_info    0x00000000      0x9b6 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_abbrev  0x00000000      0x24a /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_loclists
+                0x00000000      0x273 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_rnglists
+                0x00000000       0x1f /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_line    0x00000000      0x45c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_str     0x00000000      0x595 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .debug_frame   0x00000000       0x50 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mallocr.o)
+ .text          0x00000000       0xbc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_info    0x00000000      0x87f /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_abbrev  0x00000000      0x249 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_loclists
+                0x00000000      0x164 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_rnglists
+                0x00000000       0x13 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_line    0x00000000      0x2c8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_str     0x00000000      0x534 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .debug_frame   0x00000000       0x58 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-freer.o)
+ .text          0x00000000      0x174 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_info    0x00000000      0xd77 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_abbrev  0x00000000      0x2ea /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_loclists
+                0x00000000      0x595 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_rnglists
+                0x00000000       0x1b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_line    0x00000000      0x429 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_str     0x00000000      0x735 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .debug_frame   0x00000000       0x80 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strtol.o)
+ .text          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .rodata        0x00000000      0x101 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .debug_info    0x00000000       0xb9 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .debug_abbrev  0x00000000       0x62 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .debug_aranges
+                0x00000000       0x18 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .debug_line    0x00000000       0x97 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .debug_str     0x00000000      0x18a /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-ctype_.o)
+ .text          0x00000000       0x78 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .debug_info    0x00000000      0x108 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .debug_abbrev  0x00000000       0x92 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .debug_loclists
+                0x00000000      0x126 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .debug_line    0x00000000      0x1c1 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .debug_str     0x00000000      0x193 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .debug_frame   0x00000000       0x38 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strncmp.o)
+ .text          0x00000000       0x64 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .debug_info    0x00000000      0x8cd /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .debug_abbrev  0x00000000      0x20c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .debug_loclists
+                0x00000000      0x102 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .debug_line    0x00000000      0x1fa /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .debug_str     0x00000000      0x52a /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .debug_frame   0x00000000       0x38 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reallocr.o)
+ .text          0x00000000       0x5c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_info    0x00000000       0xbd /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_abbrev  0x00000000       0x78 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_loclists
+                0x00000000       0x29 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_rnglists
+                0x00000000       0x13 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_line    0x00000000       0xf4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_str     0x00000000      0x19b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strlen-stub.o)
+ .text          0x00000000        0x8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .debug_info    0x00000000      0x71c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .debug_abbrev  0x00000000      0x192 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .debug_line    0x00000000      0x153 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .debug_str     0x00000000      0x4d2 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .debug_frame   0x00000000       0x30 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-mlock.o)
+ .text          0x00000000        0xc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .debug_info    0x00000000      0x6f1 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .debug_abbrev  0x00000000      0x15e /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .debug_line    0x00000000      0x10c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .debug_str     0x00000000      0x4ae /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-errno.o)
+ .text          0x00000000       0xbc /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_info    0x00000000       0xc3 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_abbrev  0x00000000       0x7b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_loclists
+                0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_rnglists
+                0x00000000       0x14 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_line    0x00000000       0xb9 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_str     0x00000000      0x18f /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-strcpy.o)
+ .text          0x00000000       0x80 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .debug_info    0x00000000      0x144 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .debug_abbrev  0x00000000       0xd8 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .debug_loclists
+                0x00000000       0xfe /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .debug_line    0x00000000      0x1c6 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .debug_str     0x00000000      0x1b5 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-memchr-stub.o)
+ .text          0x00000000      0x3b0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .rodata.str1.4
+                0x00000000       0x25 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_info    0x00000000      0xdd7 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_abbrev  0x00000000      0x284 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_loclists
+                0x00000000      0x442 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_rnglists
+                0x00000000       0x6b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_line    0x00000000      0x782 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_str     0x00000000      0x793 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .debug_frame   0x00000000       0x6c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-nano-vfprintf_i.o)
+ .text          0x00000000       0x10 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .debug_info    0x00000000      0x78a /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .debug_abbrev  0x00000000      0x196 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .debug_loclists
+                0x00000000       0x59 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .debug_line    0x00000000      0x176 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .debug_str     0x00000000      0x4fd /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-msizer.o)
+ .text          0x00000000       0x24 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_info    0x00000000      0x778 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_abbrev  0x00000000      0x1da /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_loclists
+                0x00000000       0x4b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_line    0x00000000      0x196 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_str     0x00000000      0x4bd /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .debug_frame   0x00000000       0x2c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-sbrkr.o)
+ .text          0x00000000       0xd4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .bss           0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_info    0x00000000      0x89f /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_abbrev  0x00000000      0x1ee /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_loclists
+                0x00000000       0x80 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_line    0x00000000      0x27b /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_str     0x00000000      0x4d3 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .debug_frame   0x00000000       0x40 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a(libc_a-reent.o)
+ .text          0x00000000       0x1c /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .bss           0x00000000        0x4 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .debug_info    0x00000000       0xac /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .debug_abbrev  0x00000000       0xa3 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .debug_loclists
+                0x00000000       0x30 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .debug_line    0x00000000       0x76 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .debug_str     0x00000000      0x115 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .comment       0x00000000       0x27 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+ .ARM.attributes
+                0x00000000       0x2d /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a(sbrk.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+CODE             0x00000000         0x00040000         xr
+RAM              0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD milestone9/startup_m9.o
+LOAD /tmp/ccF8VwhQ.o
+LOAD /tmp/ccXXIoG3.o
+LOAD /tmp/ccCCGJcV.o
+LOAD /tmp/ccJ2tdJ7.o
+LOAD /tmp/ccBCu6PP.o
+LOAD /tmp/cc4uGvbi.o
+LOAD /tmp/ccPbfKWW.o
+LOAD /tmp/ccOSW4e1.o
+LOAD /tmp/ccMUPgPr.o
+LOAD /tmp/ccJTgbXu.o
+LOAD /tmp/cch9O8aE.o
+LOAD /tmp/cc1JHzM6.o
+LOAD /tmp/ccL7L6SL.o
+LOAD /tmp/cceni5Tk.o
+LOAD /tmp/cczujePe.o
+LOAD /tmp/cca3Jsv7.o
+LOAD /tmp/ccXdkMJr.o
+LOAD /tmp/ccQzVcUJ.o
+LOAD /tmp/ccJ6G4lc.o
+LOAD /tmp/ccyktj5d.o
+LOAD /tmp/ccu9BgQv.o
+LOAD /tmp/ccqC8XPu.o
+LOAD /tmp/ccTlyGY9.o
+LOAD /tmp/cc6Q08KN.o
+LOAD /tmp/ccgTGJMY.o
+LOAD /tmp/ccpf5fWx.o
+LOAD /tmp/ccJlZQwy.o
+LOAD /tmp/ccTW5FjY.o
+LOAD /tmp/ccUlnp6O.o
+LOAD /tmp/ccssR33w.o
+LOAD /tmp/ccIZUK9P.o
+LOAD /tmp/ccPdNeWU.o
+LOAD /tmp/ccn0W2S2.o
+LOAD /tmp/ccvB5TMM.o
+LOAD /tmp/cc6ll6qN.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+                0x20010000                        __StackTop = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x00000000       0x40
+ *(.isr_vector)
+ .isr_vector    0x00000000       0x40 milestone9/startup_m9.o
+                0x00000000                vector_table
+
+.text           0x00000040     0x1860
+ *(.text.Reset_Handler)
+ .text.Reset_Handler
+                0x00000040       0x40 milestone9/startup_m9.o
+                0x00000040                Reset_Handler
+ *(.text*)
+ .text.check_result
+                0x00000080       0x38 /tmp/ccF8VwhQ.o
+ .text.main     0x000000b8      0x398 /tmp/ccF8VwhQ.o
+                0x000000b8                main
+ .text.critical_fault_active
+                0x00000450       0x44 /tmp/ccXXIoG3.o
+ .text.ecu_application_init
+                0x00000494       0x18 /tmp/ccXXIoG3.o
+                0x00000494                ecu_application_init
+ .text.ecu_application_process
+                0x000004ac       0x3e /tmp/ccXXIoG3.o
+                0x000004ac                ecu_application_process
+ .text.ecu_application_process_sensor_data
+                0x000004ea       0xc4 /tmp/ccXXIoG3.o
+                0x000004ea                ecu_application_process_sensor_data
+ .text.ecu_application_clear_fault
+                0x000005ae       0x1c /tmp/ccXXIoG3.o
+                0x000005ae                ecu_application_clear_fault
+ .text.ecu_application_get_mode
+                0x000005ca        0xe /tmp/ccXXIoG3.o
+                0x000005ca                ecu_application_get_mode
+ .text.ecu_application_request_recovery
+                0x000005d8       0x16 /tmp/ccXXIoG3.o
+                0x000005d8                ecu_application_request_recovery
+ .text.ecu_application_request_shutdown
+                0x000005ee        0xc /tmp/ccXXIoG3.o
+                0x000005ee                ecu_application_request_shutdown
+ .text.diagnose_vehicle
+                0x000005fa       0x4e /tmp/ccCCGJcV.o
+                0x000005fa                diagnose_vehicle
+ .text.ecu_mode_init
+                0x00000648       0x18 /tmp/ccJ2tdJ7.o
+                0x00000648                ecu_mode_init
+ .text.ecu_mode_update
+                0x00000660       0x6c /tmp/ccJ2tdJ7.o
+                0x00000660                ecu_mode_update
+ .text.ecu_mode_request_recovery
+                0x000006cc       0x3c /tmp/ccJ2tdJ7.o
+                0x000006cc                ecu_mode_request_recovery
+ .text.ecu_mode_request_shutdown
+                0x00000708       0x18 /tmp/ccJ2tdJ7.o
+                0x00000708                ecu_mode_request_shutdown
+ .text.ecu_mode_get
+                0x00000720       0x14 /tmp/ccJ2tdJ7.o
+                0x00000720                ecu_mode_get
+ .text.ecu_state_init
+                0x00000734       0x18 /tmp/ccBCu6PP.o
+                0x00000734                ecu_state_init
+ .text.ecu_state_set_fault
+                0x0000074c       0x18 /tmp/ccBCu6PP.o
+                0x0000074c                ecu_state_set_fault
+ .text.ecu_state_update
+                0x00000764       0x50 /tmp/ccBCu6PP.o
+                0x00000764                ecu_state_update
+ .text.fault_history_init
+                0x000007b4       0x20 /tmp/cc4uGvbi.o
+                0x000007b4                fault_history_init
+ .text.fault_history_record
+                0x000007d4       0x5c /tmp/cc4uGvbi.o
+                0x000007d4                fault_history_record
+ .text.valid_fault_code
+                0x00000830       0x2c /tmp/ccPbfKWW.o
+ .text.get_severity
+                0x0000085c       0x32 /tmp/ccPbfKWW.o
+ *fill*         0x0000088e        0x2 
+ .text.fault_manager_init
+                0x00000890       0x88 /tmp/ccPbfKWW.o
+                0x00000890                fault_manager_init
+ .text.fault_manager_report
+                0x00000918       0x74 /tmp/ccPbfKWW.o
+                0x00000918                fault_manager_report
+ .text.fault_manager_clear
+                0x0000098c       0x60 /tmp/ccPbfKWW.o
+                0x0000098c                fault_manager_clear
+ .text.fault_manager_get
+                0x000009ec       0x50 /tmp/ccPbfKWW.o
+                0x000009ec                fault_manager_get
+ .text.valid_event_type
+                0x00000a3c       0x20 /tmp/ccOSW4e1.o
+ .text.valid_fault_code
+                0x00000a5c       0x2c /tmp/ccOSW4e1.o
+ .text.fault_event_logger_init
+                0x00000a88       0x2c /tmp/ccOSW4e1.o
+                0x00000a88                fault_event_logger_init
+ .text.fault_event_logger_record
+                0x00000ab4       0xa4 /tmp/ccOSW4e1.o
+                0x00000ab4                fault_event_logger_record
+ .text.sensor_acquisition_init
+                0x00000b58       0x10 /tmp/ccMUPgPr.o
+                0x00000b58                sensor_acquisition_init
+ .text.sensor_acquisition_read
+                0x00000b68       0x58 /tmp/ccMUPgPr.o
+                0x00000b68                sensor_acquisition_read
+ .text.temperature_sensor_init
+                0x00000bc0       0x20 /tmp/ccJTgbXu.o
+                0x00000bc0                temperature_sensor_init
+ .text.temperature_sensor_read
+                0x00000be0       0x3c /tmp/ccJTgbXu.o
+                0x00000be0                temperature_sensor_read
+ .text.speed_sensor_init
+                0x00000c1c       0x20 /tmp/cch9O8aE.o
+                0x00000c1c                speed_sensor_init
+ .text.speed_sensor_read
+                0x00000c3c       0x3c /tmp/cch9O8aE.o
+                0x00000c3c                speed_sensor_read
+ .text.can_bus_init
+                0x00000c78       0x34 /tmp/cc1JHzM6.o
+                0x00000c78                can_bus_init
+ .text.can_error_init
+                0x00000cac       0x3c /tmp/ccL7L6SL.o
+                0x00000cac                can_error_init
+ .text.communication_error_init
+                0x00000ce8       0x3c /tmp/cca3Jsv7.o
+                0x00000ce8                communication_error_init
+ .text.ecu_communication_init
+                0x00000d24       0x24 /tmp/ccQzVcUJ.o
+                0x00000d24                ecu_communication_init
+ .text.uart_init
+                0x00000d48       0x48 /tmp/ccu9BgQv.o
+                0x00000d48                uart_init
+ .text.uart_transmit_byte
+                0x00000d90       0x38 /tmp/ccu9BgQv.o
+                0x00000d90                uart_transmit_byte
+ .text.uart_simulate_get_transmitted_byte
+                0x00000dc8       0x3c /tmp/ccu9BgQv.o
+                0x00000dc8                uart_simulate_get_transmitted_byte
+ .text.valid_module
+                0x00000e04       0x20 /tmp/ccpf5fWx.o
+ .text.watchdog_init
+                0x00000e24       0x78 /tmp/ccpf5fWx.o
+                0x00000e24                watchdog_init
+ .text.watchdog_register
+                0x00000e9c       0x64 /tmp/ccpf5fWx.o
+                0x00000e9c                watchdog_register
+ .text.watchdog_heartbeat
+                0x00000f00       0x60 /tmp/ccpf5fWx.o
+                0x00000f00                watchdog_heartbeat
+ .text.watchdog_check
+                0x00000f60       0x70 /tmp/ccpf5fWx.o
+                0x00000f60                watchdog_check
+ .text.watchdog_get_status
+                0x00000fd0       0x40 /tmp/ccpf5fWx.o
+                0x00000fd0                watchdog_get_status
+ .text.system_health_init
+                0x00001010        0xc /tmp/ccJlZQwy.o
+                0x00001010                system_health_init
+ .text.system_health_register_module
+                0x0000101c       0x24 /tmp/ccJlZQwy.o
+                0x0000101c                system_health_register_module
+ .text.system_health_heartbeat
+                0x00001040       0x20 /tmp/ccJlZQwy.o
+                0x00001040                system_health_heartbeat
+ .text.system_health_evaluate
+                0x00001060       0xa6 /tmp/ccJlZQwy.o
+                0x00001060                system_health_evaluate
+ .text.system_health_ecu_register_module
+                0x00001106       0x24 /tmp/ccTW5FjY.o
+                0x00001106                system_health_ecu_register_module
+ .text.system_health_ecu_heartbeat
+                0x0000112a       0x20 /tmp/ccTW5FjY.o
+                0x0000112a                system_health_ecu_heartbeat
+ .text.system_health_ecu_evaluate
+                0x0000114a       0x62 /tmp/ccTW5FjY.o
+                0x0000114a                system_health_ecu_evaluate
+ .text.ecu_lifecycle_init
+                0x000011ac       0x18 /tmp/ccUlnp6O.o
+                0x000011ac                ecu_lifecycle_init
+ .text.ecu_lifecycle_begin_startup
+                0x000011c4       0x24 /tmp/ccUlnp6O.o
+                0x000011c4                ecu_lifecycle_begin_startup
+ .text.ecu_lifecycle_begin_self_test
+                0x000011e8       0x24 /tmp/ccUlnp6O.o
+                0x000011e8                ecu_lifecycle_begin_self_test
+ .text.ecu_lifecycle_complete_self_test
+                0x0000120c       0x38 /tmp/ccUlnp6O.o
+                0x0000120c                ecu_lifecycle_complete_self_test
+ .text.ecu_lifecycle_begin_recovery
+                0x00001244       0x44 /tmp/ccUlnp6O.o
+                0x00001244                ecu_lifecycle_begin_recovery
+ .text.ecu_lifecycle_complete_recovery
+                0x00001288       0x3c /tmp/ccUlnp6O.o
+                0x00001288                ecu_lifecycle_complete_recovery
+ .text.ecu_lifecycle_request_shutdown
+                0x000012c4       0x34 /tmp/ccUlnp6O.o
+                0x000012c4                ecu_lifecycle_request_shutdown
+ .text.ecu_lifecycle_complete_shutdown
+                0x000012f8       0x24 /tmp/ccUlnp6O.o
+                0x000012f8                ecu_lifecycle_complete_shutdown
+ .text.ecu_lifecycle_get_state
+                0x0000131c       0x14 /tmp/ccUlnp6O.o
+                0x0000131c                ecu_lifecycle_get_state
+ .text.register_watchdog_modules
+                0x00001330       0x66 /tmp/ccssR33w.o
+ .text.perform_startup_self_test
+                0x00001396       0xca /tmp/ccssR33w.o
+ .text.ecu_startup_run
+                0x00001460       0xac /tmp/ccssR33w.o
+                0x00001460                ecu_startup_run
+ .text.ecu_shutdown_request
+                0x0000150c        0xe /tmp/ccPdNeWU.o
+                0x0000150c                ecu_shutdown_request
+ .text.ecu_shutdown_complete
+                0x0000151a        0xe /tmp/ccPdNeWU.o
+                0x0000151a                ecu_shutdown_complete
+ .text.runtime_supervisor_valid_module
+                0x00001528       0x32 /tmp/ccn0W2S2.o
+ *fill*         0x0000155a        0x2 
+ .text.runtime_supervisor_init
+                0x0000155c       0xac /tmp/ccn0W2S2.o
+                0x0000155c                runtime_supervisor_init
+ .text.runtime_supervisor_report_heartbeat
+                0x00001608       0x50 /tmp/ccn0W2S2.o
+                0x00001608                runtime_supervisor_report_heartbeat
+ .text.runtime_supervisor_evaluate
+                0x00001658       0x4c /tmp/ccn0W2S2.o
+                0x00001658                runtime_supervisor_evaluate
+ .text.runtime_clock_init
+                0x000016a4       0x28 /tmp/ccvB5TMM.o
+                0x000016a4                runtime_clock_init
+ .text.runtime_clock_get_ms
+                0x000016cc       0x2c /tmp/ccvB5TMM.o
+                0x000016cc                runtime_clock_get_ms
+ .text.runtime_clock_advance_ms
+                0x000016f8       0x3c /tmp/ccvB5TMM.o
+                0x000016f8                runtime_clock_advance_ms
+ .text.runtime_clock_is_initialized
+                0x00001734       0x14 /tmp/ccvB5TMM.o
+                0x00001734                runtime_clock_is_initialized
+ .text.runtime_scheduler_init
+                0x00001748       0x9c /tmp/cc6ll6qN.o
+                0x00001748                runtime_scheduler_init
+ .text.runtime_scheduler_run
+                0x000017e4       0x78 /tmp/cc6ll6qN.o
+                0x000017e4                runtime_scheduler_run
+ .text.runtime_scheduler_get_evaluation_count
+                0x0000185c       0x14 /tmp/cc6ll6qN.o
+                0x0000185c                runtime_scheduler_get_evaluation_count
+ .text.runtime_scheduler_is_initialized
+                0x00001870       0x14 /tmp/cc6ll6qN.o
+                0x00001870                runtime_scheduler_is_initialized
+ *(.rodata*)
+ .rodata        0x00001884       0x1c /tmp/ccF8VwhQ.o
+                0x000018a0                        . = ALIGN (0x4)
+
+.glue_7         0x000018a0        0x0
+ .glue_7        0x000018a0        0x0 linker stubs
+
+.glue_7t        0x000018a0        0x0
+ .glue_7t       0x000018a0        0x0 linker stubs
+
+.vfp11_veneer   0x000018a0        0x0
+ .vfp11_veneer  0x000018a0        0x0 linker stubs
+
+.v4_bx          0x000018a0        0x0
+ .v4_bx         0x000018a0        0x0 linker stubs
+
+.iplt           0x000018a0        0x0
+ .iplt          0x000018a0        0x0 milestone9/startup_m9.o
+
+.rel.dyn        0x000018a0        0x0
+ .rel.iplt      0x000018a0        0x0 milestone9/startup_m9.o
+
+.data           0x20000000        0x8 load address 0x000018a0
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data.simulated_temperature_c
+                0x20000000        0x4 /tmp/ccJTgbXu.o
+ .data.sensor_available
+                0x20000004        0x1 /tmp/ccJTgbXu.o
+ .data.sensor_available
+                0x20000005        0x1 /tmp/cch9O8aE.o
+                0x20000008                        . = ALIGN (0x4)
+ *fill*         0x20000006        0x2 
+                0x20000008                        _edata = .
+                0x000018a0                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000008        0x0 load address 0x000018a8
+ .igot.plt      0x20000008        0x0 milestone9/startup_m9.o
+
+.bss            0x20000008      0x1bc load address 0x000018a8
+                0x20000008                        . = ALIGN (0x4)
+                0x20000008                        _sbss = .
+ *(.bss*)
+ .bss.m12_test_passed
+                0x20000008        0x4 /tmp/ccF8VwhQ.o
+                0x20000008                m12_test_passed
+ .bss.m12_test_failed
+                0x2000000c        0x4 /tmp/ccF8VwhQ.o
+                0x2000000c                m12_test_failed
+ .bss.m12_test_complete
+                0x20000010        0x4 /tmp/ccF8VwhQ.o
+                0x20000010                m12_test_complete
+ .bss.m12_final_health_status
+                0x20000014        0x4 /tmp/ccF8VwhQ.o
+                0x20000014                m12_final_health_status
+ .bss.m12_final_ecu_mode
+                0x20000018        0x4 /tmp/ccF8VwhQ.o
+                0x20000018                m12_final_ecu_mode
+ .bss.m12_final_lifecycle_state
+                0x2000001c        0x4 /tmp/ccF8VwhQ.o
+                0x2000001c                m12_final_lifecycle_state
+ .bss.m12_final_fault_active
+                0x20000020        0x4 /tmp/ccF8VwhQ.o
+                0x20000020                m12_final_fault_active
+ .bss.m12_final_evaluation_count
+                0x20000024        0x4 /tmp/ccF8VwhQ.o
+                0x20000024                m12_final_evaluation_count
+ .bss.m12_final_clock_ms
+                0x20000028        0x4 /tmp/ccF8VwhQ.o
+                0x20000028                m12_final_clock_ms
+ .bss.current_mode
+                0x2000002c        0x1 /tmp/ccJ2tdJ7.o
+ .bss.current_state
+                0x2000002d        0x1 /tmp/ccBCu6PP.o
+ *fill*         0x2000002e        0x2 
+ .bss.history   0x20000030        0x5 /tmp/cc4uGvbi.o
+ *fill*         0x20000035        0x3 
+ .bss.next_index
+                0x20000038        0x4 /tmp/cc4uGvbi.o
+ .bss.stored_count
+                0x2000003c        0x4 /tmp/cc4uGvbi.o
+ .bss.fault_records
+                0x20000040       0x60 /tmp/ccPbfKWW.o
+ .bss.events    0x200000a0       0x40 /tmp/ccOSW4e1.o
+ .bss.event_count
+                0x200000e0        0x4 /tmp/ccOSW4e1.o
+ .bss.next_write
+                0x200000e4        0x4 /tmp/ccOSW4e1.o
+ .bss.next_sequence
+                0x200000e8        0x4 /tmp/ccOSW4e1.o
+ .bss.simulated_speed_kmh
+                0x200000ec        0x4 /tmp/cch9O8aE.o
+ .bss.queue_head
+                0x200000f0        0x4 /tmp/cc1JHzM6.o
+ .bss.queue_tail
+                0x200000f4        0x4 /tmp/cc1JHzM6.o
+ .bss.queue_count
+                0x200000f8        0x4 /tmp/cc1JHzM6.o
+ .bss.dropped_messages
+                0x200000fc        0x4 /tmp/cc1JHzM6.o
+ .bss.error_counters
+                0x20000100       0x14 /tmp/ccL7L6SL.o
+ .bss.last_error
+                0x20000114        0x1 /tmp/ccL7L6SL.o
+ *fill*         0x20000115        0x3 
+ .bss.error_counters
+                0x20000118       0x14 /tmp/cca3Jsv7.o
+ .bss.last_error
+                0x2000012c        0x1 /tmp/cca3Jsv7.o
+ *fill*         0x2000012d        0x3 
+ .bss.previous_rx_overflow_count
+                0x20000130        0x4 /tmp/ccQzVcUJ.o
+ .bss.tx_last_byte
+                0x20000134        0x1 /tmp/ccu9BgQv.o
+ *fill*         0x20000135        0x3 
+ .bss.rx_head   0x20000138        0x4 /tmp/ccu9BgQv.o
+ .bss.rx_tail   0x2000013c        0x4 /tmp/ccu9BgQv.o
+ .bss.rx_count  0x20000140        0x4 /tmp/ccu9BgQv.o
+ .bss.rx_overflow_count
+                0x20000144        0x4 /tmp/ccu9BgQv.o
+ .bss.uart_initialized
+                0x20000148        0x1 /tmp/ccu9BgQv.o
+ *fill*         0x20000149        0x3 
+ .bss.monitors  0x2000014c       0x60 /tmp/ccpf5fWx.o
+ .bss.current_lifecycle_state
+                0x200001ac        0x1 /tmp/ccUlnp6O.o
+ .bss.supervisor_initialized
+                0x200001ad        0x1 /tmp/ccn0W2S2.o
+ *fill*         0x200001ae        0x2 
+ .bss.runtime_clock_time_ms
+                0x200001b0        0x4 /tmp/ccvB5TMM.o
+ .bss.runtime_clock_initialized
+                0x200001b4        0x1 /tmp/ccvB5TMM.o
+ .bss.scheduler_initialized
+                0x200001b5        0x1 /tmp/cc6ll6qN.o
+ *fill*         0x200001b6        0x2 
+ .bss.last_evaluation_time_ms
+                0x200001b8        0x4 /tmp/cc6ll6qN.o
+ .bss.evaluation_count
+                0x200001bc        0x4 /tmp/cc6ll6qN.o
+ .bss.evaluation_interval_ms
+                0x200001c0        0x4 /tmp/cc6ll6qN.o
+ *(COMMON)
+                0x200001c4                        . = ALIGN (0x4)
+                0x200001c4                        _ebss = .
+                0x200001c8                        . = ALIGN (0x8)
+                0x200001c8                        end = .
+                0x200001c8                        _end = .
+                0x200001c8                        __HeapBase = .
+OUTPUT(milestone12/autocore_final_arm.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 milestone9/startup_m9.o
+ .ARM.attributes
+                0x00000021       0x2d /tmp/ccF8VwhQ.o
+ .ARM.attributes
+                0x0000004e       0x2d /tmp/ccXXIoG3.o
+ .ARM.attributes
+                0x0000007b       0x2d /tmp/ccCCGJcV.o
+ .ARM.attributes
+                0x000000a8       0x2d /tmp/ccJ2tdJ7.o
+ .ARM.attributes
+                0x000000d5       0x2d /tmp/ccBCu6PP.o
+ .ARM.attributes
+                0x00000102       0x2d /tmp/cc4uGvbi.o
+ .ARM.attributes
+                0x0000012f       0x2d /tmp/ccPbfKWW.o
+ .ARM.attributes
+                0x0000015c       0x2d /tmp/ccOSW4e1.o
+ .ARM.attributes
+                0x00000189       0x2d /tmp/ccMUPgPr.o
+ .ARM.attributes
+                0x000001b6       0x2d /tmp/ccJTgbXu.o
+ .ARM.attributes
+                0x000001e3       0x2d /tmp/cch9O8aE.o
+ .ARM.attributes
+                0x00000210       0x2d /tmp/cc1JHzM6.o
+ .ARM.attributes
+                0x0000023d       0x2d /tmp/ccL7L6SL.o
+ .ARM.attributes
+                0x0000026a       0x2d /tmp/cca3Jsv7.o
+ .ARM.attributes
+                0x00000297       0x2d /tmp/ccQzVcUJ.o
+ .ARM.attributes
+                0x000002c4       0x2d /tmp/ccu9BgQv.o
+ .ARM.attributes
+                0x000002f1       0x2d /tmp/ccpf5fWx.o
+ .ARM.attributes
+                0x0000031e       0x2d /tmp/ccJlZQwy.o
+ .ARM.attributes
+                0x0000034b       0x2d /tmp/ccTW5FjY.o
+ .ARM.attributes
+                0x00000378       0x2d /tmp/ccUlnp6O.o
+ .ARM.attributes
+                0x000003a5       0x2d /tmp/ccssR33w.o
+ .ARM.attributes
+                0x000003d2       0x2d /tmp/ccPdNeWU.o
+ .ARM.attributes
+                0x000003ff       0x2d /tmp/ccn0W2S2.o
+ .ARM.attributes
+                0x0000042c       0x2d /tmp/ccvB5TMM.o
+ .ARM.attributes
+                0x00000459       0x2d /tmp/cc6ll6qN.o
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /tmp/ccF8VwhQ.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccXXIoG3.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccCCGJcV.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccJ2tdJ7.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccBCu6PP.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc4uGvbi.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccPbfKWW.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccOSW4e1.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccMUPgPr.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccJTgbXu.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cch9O8aE.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc1JHzM6.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccL7L6SL.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cca3Jsv7.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccQzVcUJ.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccu9BgQv.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccpf5fWx.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccJlZQwy.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccTW5FjY.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccUlnp6O.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccssR33w.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccPdNeWU.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccn0W2S2.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccvB5TMM.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc6ll6qN.o
+                                 0x27 (size before relaxing)
+
+.debug_line     0x00000000     0x26db
+ .debug_line    0x00000000       0x62 milestone9/startup_m9.o
+ .debug_line    0x00000062      0x41e /tmp/ccF8VwhQ.o
+ .debug_line    0x00000480      0x221 /tmp/ccXXIoG3.o
+ .debug_line    0x000006a1       0xdb /tmp/ccCCGJcV.o
+ .debug_line    0x0000077c      0x113 /tmp/ccJ2tdJ7.o
+ .debug_line    0x0000088f       0xf8 /tmp/ccBCu6PP.o
+ .debug_line    0x00000987      0x115 /tmp/cc4uGvbi.o
+ .debug_line    0x00000a9c      0x1fb /tmp/ccPbfKWW.o
+ .debug_line    0x00000c97      0x1b3 /tmp/ccOSW4e1.o
+ .debug_line    0x00000e4a      0x105 /tmp/ccMUPgPr.o
+ .debug_line    0x00000f4f       0xcb /tmp/ccJTgbXu.o
+ .debug_line    0x0000101a       0xc3 /tmp/cch9O8aE.o
+ .debug_line    0x000010dd      0x16c /tmp/cc1JHzM6.o
+ .debug_line    0x00001249      0x145 /tmp/ccL7L6SL.o
+ .debug_line    0x0000138e      0x151 /tmp/cca3Jsv7.o
+ .debug_line    0x000014df      0x209 /tmp/ccQzVcUJ.o
+ .debug_line    0x000016e8      0x180 /tmp/ccu9BgQv.o
+ .debug_line    0x00001868      0x1e4 /tmp/ccpf5fWx.o
+ .debug_line    0x00001a4c      0x145 /tmp/ccJlZQwy.o
+ .debug_line    0x00001b91      0x173 /tmp/ccTW5FjY.o
+ .debug_line    0x00001d04      0x1a7 /tmp/ccUlnp6O.o
+ .debug_line    0x00001eab      0x2ac /tmp/ccssR33w.o
+ .debug_line    0x00002157       0x79 /tmp/ccPdNeWU.o
+ .debug_line    0x000021d0      0x1ff /tmp/ccn0W2S2.o
+ .debug_line    0x000023cf      0x107 /tmp/ccvB5TMM.o
+ .debug_line    0x000024d6      0x205 /tmp/cc6ll6qN.o
+
+.debug_line_str
+                0x00000000       0x38
+ .debug_line_str
+                0x00000000       0x38 milestone9/startup_m9.o
+
+.debug_info     0x00000000     0x39da
+ .debug_info    0x00000000       0x24 milestone9/startup_m9.o
+ .debug_info    0x00000024      0x688 /tmp/ccF8VwhQ.o
+ .debug_info    0x000006ac      0x3ea /tmp/ccXXIoG3.o
+ .debug_info    0x00000a96      0x132 /tmp/ccCCGJcV.o
+ .debug_info    0x00000bc8      0x186 /tmp/ccJ2tdJ7.o
+ .debug_info    0x00000d4e      0x196 /tmp/ccBCu6PP.o
+ .debug_info    0x00000ee4      0x1bb /tmp/cc4uGvbi.o
+ .debug_info    0x0000109f      0x2d8 /tmp/ccPbfKWW.o
+ .debug_info    0x00001377      0x289 /tmp/ccOSW4e1.o
+ .debug_info    0x00001600      0x159 /tmp/ccMUPgPr.o
+ .debug_info    0x00001759      0x11d /tmp/ccJTgbXu.o
+ .debug_info    0x00001876      0x11d /tmp/cch9O8aE.o
+ .debug_info    0x00001993      0x255 /tmp/cc1JHzM6.o
+ .debug_info    0x00001be8      0x19e /tmp/ccL7L6SL.o
+ .debug_info    0x00001d86      0x19e /tmp/cca3Jsv7.o
+ .debug_info    0x00001f24      0x3d3 /tmp/ccQzVcUJ.o
+ .debug_info    0x000022f7      0x1e0 /tmp/ccu9BgQv.o
+ .debug_info    0x000024d7      0x2ca /tmp/ccpf5fWx.o
+ .debug_info    0x000027a1      0x2a5 /tmp/ccJlZQwy.o
+ .debug_info    0x00002a46      0x362 /tmp/ccTW5FjY.o
+ .debug_info    0x00002da8      0x18e /tmp/ccUlnp6O.o
+ .debug_info    0x00002f36      0x3bb /tmp/ccssR33w.o
+ .debug_info    0x000032f1       0x6f /tmp/ccPdNeWU.o
+ .debug_info    0x00003360      0x2a9 /tmp/ccn0W2S2.o
+ .debug_info    0x00003609      0x13b /tmp/ccvB5TMM.o
+ .debug_info    0x00003744      0x296 /tmp/cc6ll6qN.o
+
+.debug_abbrev   0x00000000     0x1a53
+ .debug_abbrev  0x00000000       0x14 milestone9/startup_m9.o
+ .debug_abbrev  0x00000014      0x160 /tmp/ccF8VwhQ.o
+ .debug_abbrev  0x00000174      0x182 /tmp/ccXXIoG3.o
+ .debug_abbrev  0x000002f6       0xaf /tmp/ccCCGJcV.o
+ .debug_abbrev  0x000003a5       0xea /tmp/ccJ2tdJ7.o
+ .debug_abbrev  0x0000048f       0xee /tmp/ccBCu6PP.o
+ .debug_abbrev  0x0000057d      0x100 /tmp/cc4uGvbi.o
+ .debug_abbrev  0x0000067d      0x16f /tmp/ccPbfKWW.o
+ .debug_abbrev  0x000007ec      0x158 /tmp/ccOSW4e1.o
+ .debug_abbrev  0x00000944       0xe2 /tmp/ccMUPgPr.o
+ .debug_abbrev  0x00000a26       0xb7 /tmp/ccJTgbXu.o
+ .debug_abbrev  0x00000add       0xb7 /tmp/cch9O8aE.o
+ .debug_abbrev  0x00000b94      0x169 /tmp/cc1JHzM6.o
+ .debug_abbrev  0x00000cfd      0x115 /tmp/ccL7L6SL.o
+ .debug_abbrev  0x00000e12      0x115 /tmp/cca3Jsv7.o
+ .debug_abbrev  0x00000f27      0x181 /tmp/ccQzVcUJ.o
+ .debug_abbrev  0x000010a8       0xe7 /tmp/ccu9BgQv.o
+ .debug_abbrev  0x0000118f      0x129 /tmp/ccpf5fWx.o
+ .debug_abbrev  0x000012b8      0x135 /tmp/ccJlZQwy.o
+ .debug_abbrev  0x000013ed      0x124 /tmp/ccTW5FjY.o
+ .debug_abbrev  0x00001511       0xc2 /tmp/ccUlnp6O.o
+ .debug_abbrev  0x000015d3      0x149 /tmp/ccssR33w.o
+ .debug_abbrev  0x0000171c       0x54 /tmp/ccPdNeWU.o
+ .debug_abbrev  0x00001770      0x117 /tmp/ccn0W2S2.o
+ .debug_abbrev  0x00001887       0xb1 /tmp/ccvB5TMM.o
+ .debug_abbrev  0x00001938      0x11b /tmp/cc6ll6qN.o
+
+.debug_aranges  0x00000000      0x5f0
+ .debug_aranges
+                0x00000000       0x20 milestone9/startup_m9.o
+ .debug_aranges
+                0x00000020       0x28 /tmp/ccF8VwhQ.o
+ .debug_aranges
+                0x00000048       0x58 /tmp/ccXXIoG3.o
+ .debug_aranges
+                0x000000a0       0x28 /tmp/ccCCGJcV.o
+ .debug_aranges
+                0x000000c8       0x40 /tmp/ccJ2tdJ7.o
+ .debug_aranges
+                0x00000108       0x38 /tmp/ccBCu6PP.o
+ .debug_aranges
+                0x00000140       0x38 /tmp/cc4uGvbi.o
+ .debug_aranges
+                0x00000178       0x48 /tmp/ccPbfKWW.o
+ .debug_aranges
+                0x000001c0       0x48 /tmp/ccOSW4e1.o
+ .debug_aranges
+                0x00000208       0x28 /tmp/ccMUPgPr.o
+ .debug_aranges
+                0x00000230       0x30 /tmp/ccJTgbXu.o
+ .debug_aranges
+                0x00000260       0x30 /tmp/cch9O8aE.o
+ .debug_aranges
+                0x00000290       0x40 /tmp/cc1JHzM6.o
+ .debug_aranges
+                0x000002d0       0x40 /tmp/ccL7L6SL.o
+ .debug_aranges
+                0x00000310       0x40 /tmp/cca3Jsv7.o
+ .debug_aranges
+                0x00000350       0x30 /tmp/ccQzVcUJ.o
+ .debug_aranges
+                0x00000380       0x48 /tmp/ccu9BgQv.o
+ .debug_aranges
+                0x000003c8       0x50 /tmp/ccpf5fWx.o
+ .debug_aranges
+                0x00000418       0x38 /tmp/ccJlZQwy.o
+ .debug_aranges
+                0x00000450       0x38 /tmp/ccTW5FjY.o
+ .debug_aranges
+                0x00000488       0x60 /tmp/ccUlnp6O.o
+ .debug_aranges
+                0x000004e8       0x30 /tmp/ccssR33w.o
+ .debug_aranges
+                0x00000518       0x28 /tmp/ccPdNeWU.o
+ .debug_aranges
+                0x00000540       0x38 /tmp/ccn0W2S2.o
+ .debug_aranges
+                0x00000578       0x40 /tmp/ccvB5TMM.o
+ .debug_aranges
+                0x000005b8       0x38 /tmp/cc6ll6qN.o
+
+.debug_str      0x00000000     0x18e0
+ .debug_str     0x00000000     0x18e0 milestone9/startup_m9.o
+                                 0x47 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccF8VwhQ.o
+                                0x9d0 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccXXIoG3.o
+                                0x55d (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccCCGJcV.o
+                                0x24d (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccJ2tdJ7.o
+                                0x2e4 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccBCu6PP.o
+                                0x2d3 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/cc4uGvbi.o
+                                0x2b6 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccPbfKWW.o
+                                0x3bc (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccOSW4e1.o
+                                0x35c (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccMUPgPr.o
+                                0x246 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccJTgbXu.o
+                                0x204 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/cch9O8aE.o
+                                0x1e4 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/cc1JHzM6.o
+                                0x30d (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccL7L6SL.o
+                                0x265 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/cca3Jsv7.o
+                                0x2a9 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccQzVcUJ.o
+                                0x561 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccu9BgQv.o
+                                0x25d (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccpf5fWx.o
+                                0x347 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccJlZQwy.o
+                                0x40d (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccTW5FjY.o
+                                0x550 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccUlnp6O.o
+                                0x304 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccssR33w.o
+                                0x577 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccPdNeWU.o
+                                0x15a (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccn0W2S2.o
+                                0x450 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/ccvB5TMM.o
+                                0x237 (size before relaxing)
+ .debug_str     0x000018e0        0x0 /tmp/cc6ll6qN.o
+                                0x413 (size before relaxing)
+
+.debug_rnglists
+                0x00000000      0x3eb
+ .debug_rnglists
+                0x00000000       0x1a /tmp/ccF8VwhQ.o
+ .debug_rnglists
+                0x0000001a       0x3e /tmp/ccXXIoG3.o
+ .debug_rnglists
+                0x00000058       0x1a /tmp/ccCCGJcV.o
+ .debug_rnglists
+                0x00000072       0x2b /tmp/ccJ2tdJ7.o
+ .debug_rnglists
+                0x0000009d       0x25 /tmp/ccBCu6PP.o
+ .debug_rnglists
+                0x000000c2       0x25 /tmp/cc4uGvbi.o
+ .debug_rnglists
+                0x000000e7       0x32 /tmp/ccPbfKWW.o
+ .debug_rnglists
+                0x00000119       0x32 /tmp/ccOSW4e1.o
+ .debug_rnglists
+                0x0000014b       0x19 /tmp/ccMUPgPr.o
+ .debug_rnglists
+                0x00000164       0x1f /tmp/ccJTgbXu.o
+ .debug_rnglists
+                0x00000183       0x1f /tmp/cch9O8aE.o
+ .debug_rnglists
+                0x000001a2       0x2c /tmp/cc1JHzM6.o
+ .debug_rnglists
+                0x000001ce       0x2b /tmp/ccL7L6SL.o
+ .debug_rnglists
+                0x000001f9       0x2b /tmp/cca3Jsv7.o
+ .debug_rnglists
+                0x00000224       0x20 /tmp/ccQzVcUJ.o
+ .debug_rnglists
+                0x00000244       0x31 /tmp/ccu9BgQv.o
+ .debug_rnglists
+                0x00000275       0x37 /tmp/ccpf5fWx.o
+ .debug_rnglists
+                0x000002ac       0x26 /tmp/ccJlZQwy.o
+ .debug_rnglists
+                0x000002d2       0x25 /tmp/ccTW5FjY.o
+ .debug_rnglists
+                0x000002f7       0x43 /tmp/ccUlnp6O.o
+ .debug_rnglists
+                0x0000033a       0x21 /tmp/ccssR33w.o
+ .debug_rnglists
+                0x0000035b       0x19 /tmp/ccPdNeWU.o
+ .debug_rnglists
+                0x00000374       0x26 /tmp/ccn0W2S2.o
+ .debug_rnglists
+                0x0000039a       0x2b /tmp/ccvB5TMM.o
+ .debug_rnglists
+                0x000003c5       0x26 /tmp/cc6ll6qN.o
+
+.debug_frame    0x00000000     0x1118
+ .debug_frame   0x00000000       0x58 /tmp/ccF8VwhQ.o
+ .debug_frame   0x00000058      0x110 /tmp/ccXXIoG3.o
+ .debug_frame   0x00000168       0x60 /tmp/ccCCGJcV.o
+ .debug_frame   0x000001c8       0xc0 /tmp/ccJ2tdJ7.o
+ .debug_frame   0x00000288       0x94 /tmp/ccBCu6PP.o
+ .debug_frame   0x0000031c       0xa0 /tmp/cc4uGvbi.o
+ .debug_frame   0x000003bc       0xf0 /tmp/ccPbfKWW.o
+ .debug_frame   0x000004ac       0xec /tmp/ccOSW4e1.o
+ .debug_frame   0x00000598       0x50 /tmp/ccMUPgPr.o
+ .debug_frame   0x000005e8       0x80 /tmp/ccJTgbXu.o
+ .debug_frame   0x00000668       0x80 /tmp/cch9O8aE.o
+ .debug_frame   0x000006e8       0xbc /tmp/cc1JHzM6.o
+ .debug_frame   0x000007a4       0xd0 /tmp/ccL7L6SL.o
+ .debug_frame   0x00000874       0xd0 /tmp/cca3Jsv7.o
+ .debug_frame   0x00000944       0x78 /tmp/ccQzVcUJ.o
+ .debug_frame   0x000009bc       0xf0 /tmp/ccu9BgQv.o
+ .debug_frame   0x00000aac      0x118 /tmp/ccpf5fWx.o
+ .debug_frame   0x00000bc4       0x9c /tmp/ccJlZQwy.o
+ .debug_frame   0x00000c60       0x9c /tmp/ccTW5FjY.o
+ .debug_frame   0x00000cfc      0x148 /tmp/ccUlnp6O.o
+ .debug_frame   0x00000e44       0x7c /tmp/ccssR33w.o
+ .debug_frame   0x00000ec0       0x48 /tmp/ccPdNeWU.o
+ .debug_frame   0x00000f08       0xa8 /tmp/ccn0W2S2.o
+ .debug_frame   0x00000fb0       0xc8 /tmp/ccvB5TMM.o
+ .debug_frame   0x00001078       0xa0 /tmp/cc6ll6qN.o

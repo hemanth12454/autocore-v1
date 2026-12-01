@@ -1,0 +1,14 @@
+[PASS] Engine ECU transmits temperature message
+[PASS] Temperature message reaches the CAN bus
+[PASS] Dashboard ECU receives CAN message
+[PASS] Dashboard identifies engine temperature message
+[PASS] Dashboard reconstructs temperature as 100 C
+[PASS] Dashboard validates received payload length
+[PASS] CAN bus is empty after message reception
+
+-----------------------------
+VIRTUAL ECU COMMUNICATION RESULTS
+-----------------------------
+Tests Passed : 7
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

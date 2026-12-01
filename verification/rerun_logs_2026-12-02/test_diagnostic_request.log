@@ -1,0 +1,35 @@
+
+========================================
+ AUTOCore - Diagnostic Parser Unit Tests
+========================================
+
+[PASS] Valid temperature DID request
+[PASS] Valid vehicle speed DID request
+[PASS] Valid ECU state DID request
+[PASS] Valid ECU identification DID request
+[PASS] Valid Read DTC request with active status mask
+[PASS] Valid zero DTC status mask
+[PASS] Unsupported DTC status mask rejected
+[PASS] Valid Clear DTC request
+[PASS] Null CAN message
+[PASS] Null output pointer
+[PASS] Incorrect diagnostic CAN identifier
+[PASS] Standard CAN identifier out of range
+[PASS] Extended CAN frame rejected
+[PASS] DLC greater than Classic CAN capacity
+[PASS] Empty diagnostic request
+[PASS] Unsupported diagnostic service
+[PASS] Read DID incorrect length
+[PASS] Unsupported DID
+[PASS] Read DTC incorrect length
+[PASS] Unsupported DTC sub-function
+[PASS] Clear DTC incorrect length
+[PASS] Invalid Clear DTC parameter
+[PASS] Output unchanged after parsing failure
+[PASS] Output unchanged after CAN ID failure
+
+========================================
+ Tests passed : 24
+ Tests failed : 0
+ Total tests  : 24
+========================================

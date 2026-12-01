@@ -1,0 +1,19 @@
+[PASS] TX error counter initializes to zero
+[PASS] Last error initializes to NONE
+[PASS] TX failure counter increments
+[PASS] Last error records TX failure
+[PASS] RX overflow counter increments
+[PASS] Repeated TX failures are counted
+[PASS] Last error updates to most recent error
+[PASS] NONE does not change error counters
+[PASS] Invalid error code is ignored
+[PASS] Invalid counter lookup returns zero
+[PASS] Clear resets all error counters
+[PASS] Clear resets last error
+[PASS] Invalid frame error is counted
+[PASS] Communication timeout error is counted and tracked
+
+-----------------------------
+Tests Passed : 14
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

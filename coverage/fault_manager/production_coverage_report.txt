@@ -1,0 +1,22 @@
+                            |Lines       |Functions  |Branches    
+Filename                    |Rate     Num|Rate    Num|Rate     Num
+==================================================================
+[/home/kakaraparthi/autocore/lab01/ecu_core/]
+ecu_application.c           | 100%     58| 100%     8|94.4%     18
+ecu_mode.c                  |96.7%     30| 100%     5|76.5%     17
+ecu_state.c                 | 100%     21| 100%     4| 100%      3
+
+[/home/kakaraparthi/autocore/lab01/fault_management/]
+ecu_diagnostics.c           |26.7%     30|50.0%     2|38.1%     21
+fault_event_logger.c        |60.7%     28|66.7%     6|35.7%     14
+fault_history.c             |95.2%     21| 100%     4|66.7%      6
+fault_manager.c             |93.0%     43| 100%     6|60.0%     25
+
+[/home/kakaraparthi/autocore/lab01/sensor_acquisition/]
+sensor_acquisition.c        |92.3%     13| 100%     2|83.3%      6
+speed_sensor.c              | 100%     13| 100%     3|75.0%      4
+temperature_sensor.c        | 100%     13| 100%     3|75.0%      4
+==================================================================
+                      Total:|85.6%    270|93.0%    43|64.4%    118
+Message summary:
+  no messages were reported

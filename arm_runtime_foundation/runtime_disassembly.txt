@@ -1,0 +1,1176 @@
+
+arm_runtime_test.elf:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000040 <Reset_Handler>:
+.section .text.Reset_Handler, "ax", %progbits
+.thumb_func
+.global Reset_Handler
+
+Reset_Handler:
+    bl main
+  40:	f000 f81e 	bl	80 <main>
+
+00000044 <halt>:
+
+halt:
+    b halt
+  44:	e7fe      	b.n	44 <halt>
+
+00000046 <Default_Handler>:
+
+.thumb_func
+Default_Handler:
+    b Default_Handler
+  46:	e7fe      	b.n	46 <Default_Handler>
+
+00000048 <check>:
+volatile uint32_t runtime_test_passed = 0;
+volatile uint32_t runtime_test_failed = 0;
+volatile uint32_t runtime_test_complete = 0;
+
+static void check(int condition)
+{
+  48:	b480      	push	{r7}
+  4a:	b083      	sub	sp, #12
+  4c:	af00      	add	r7, sp, #0
+  4e:	6078      	str	r0, [r7, #4]
+    if (condition) {
+  50:	687b      	ldr	r3, [r7, #4]
+  52:	2b00      	cmp	r3, #0
+  54:	d005      	beq.n	62 <check+0x1a>
+        runtime_test_passed++;
+  56:	4b08      	ldr	r3, [pc, #32]	@ (78 <check+0x30>)
+  58:	681b      	ldr	r3, [r3, #0]
+  5a:	3301      	adds	r3, #1
+  5c:	4a06      	ldr	r2, [pc, #24]	@ (78 <check+0x30>)
+  5e:	6013      	str	r3, [r2, #0]
+    } else {
+        runtime_test_failed++;
+    }
+}
+  60:	e004      	b.n	6c <check+0x24>
+        runtime_test_failed++;
+  62:	4b06      	ldr	r3, [pc, #24]	@ (7c <check+0x34>)
+  64:	681b      	ldr	r3, [r3, #0]
+  66:	3301      	adds	r3, #1
+  68:	4a04      	ldr	r2, [pc, #16]	@ (7c <check+0x34>)
+  6a:	6013      	str	r3, [r2, #0]
+}
+  6c:	bf00      	nop
+  6e:	370c      	adds	r7, #12
+  70:	46bd      	mov	sp, r7
+  72:	bc80      	pop	{r7}
+  74:	4770      	bx	lr
+  76:	bf00      	nop
+  78:	20000000 	.word	0x20000000
+  7c:	20000004 	.word	0x20000004
+
+00000080 <main>:
+
+int main(void)
+{
+  80:	b580      	push	{r7, lr}
+  82:	b084      	sub	sp, #16
+  84:	af00      	add	r7, sp, #0
+    fault_history_init();
+  86:	f000 f99b 	bl	3c0 <fault_history_init>
+    ecu_state_init();
+  8a:	f000 fa1f 	bl	4cc <ecu_state_init>
+    fault_manager_init();
+  8e:	f000 fa84 	bl	59a <fault_manager_init>
+    diagnostic_code_t code;
+    diagnostic_code_t history_code;
+    fault_record_t record;
+
+    /* Existing checks: ECU state machine */
+    code = ecu_state_update(85, 60);
+  92:	213c      	movs	r1, #60	@ 0x3c
+  94:	2055      	movs	r0, #85	@ 0x55
+  96:	f000 fa25 	bl	4e4 <ecu_state_update>
+  9a:	4603      	mov	r3, r0
+  9c:	73fb      	strb	r3, [r7, #15]
+    fault_history_record(code);
+  9e:	7bfb      	ldrb	r3, [r7, #15]
+  a0:	4618      	mov	r0, r3
+  a2:	f000 f99d 	bl	3e0 <fault_history_record>
+    check(code == DIAG_OK);
+  a6:	7bfb      	ldrb	r3, [r7, #15]
+  a8:	2b00      	cmp	r3, #0
+  aa:	bf0c      	ite	eq
+  ac:	2301      	moveq	r3, #1
+  ae:	2300      	movne	r3, #0
+  b0:	b2db      	uxtb	r3, r3
+  b2:	4618      	mov	r0, r3
+  b4:	f7ff ffc8 	bl	48 <check>
+    check(ecu_state_get() == ECU_STATE_NORMAL);
+  b8:	f000 fa3c 	bl	534 <ecu_state_get>
+  bc:	4603      	mov	r3, r0
+  be:	2b01      	cmp	r3, #1
+  c0:	bf0c      	ite	eq
+  c2:	2301      	moveq	r3, #1
+  c4:	2300      	movne	r3, #0
+  c6:	b2db      	uxtb	r3, r3
+  c8:	4618      	mov	r0, r3
+  ca:	f7ff ffbd 	bl	48 <check>
+
+    code = ecu_state_update(105, 60);
+  ce:	213c      	movs	r1, #60	@ 0x3c
+  d0:	2069      	movs	r0, #105	@ 0x69
+  d2:	f000 fa07 	bl	4e4 <ecu_state_update>
+  d6:	4603      	mov	r3, r0
+  d8:	73fb      	strb	r3, [r7, #15]
+    fault_history_record(code);
+  da:	7bfb      	ldrb	r3, [r7, #15]
+  dc:	4618      	mov	r0, r3
+  de:	f000 f97f 	bl	3e0 <fault_history_record>
+    check(code == DIAG_TEMP_HIGH);
+  e2:	7bfb      	ldrb	r3, [r7, #15]
+  e4:	2b01      	cmp	r3, #1
+  e6:	bf0c      	ite	eq
+  e8:	2301      	moveq	r3, #1
+  ea:	2300      	movne	r3, #0
+  ec:	b2db      	uxtb	r3, r3
+  ee:	4618      	mov	r0, r3
+  f0:	f7ff ffaa 	bl	48 <check>
+    check(ecu_state_get() == ECU_STATE_WARNING);
+  f4:	f000 fa1e 	bl	534 <ecu_state_get>
+  f8:	4603      	mov	r3, r0
+  fa:	2b02      	cmp	r3, #2
+  fc:	bf0c      	ite	eq
+  fe:	2301      	moveq	r3, #1
+ 100:	2300      	movne	r3, #0
+ 102:	b2db      	uxtb	r3, r3
+ 104:	4618      	mov	r0, r3
+ 106:	f7ff ff9f 	bl	48 <check>
+
+    code = ecu_state_update(85, 130);
+ 10a:	2182      	movs	r1, #130	@ 0x82
+ 10c:	2055      	movs	r0, #85	@ 0x55
+ 10e:	f000 f9e9 	bl	4e4 <ecu_state_update>
+ 112:	4603      	mov	r3, r0
+ 114:	73fb      	strb	r3, [r7, #15]
+    fault_history_record(code);
+ 116:	7bfb      	ldrb	r3, [r7, #15]
+ 118:	4618      	mov	r0, r3
+ 11a:	f000 f961 	bl	3e0 <fault_history_record>
+    check(code == DIAG_SPEED_HIGH);
+ 11e:	7bfb      	ldrb	r3, [r7, #15]
+ 120:	2b02      	cmp	r3, #2
+ 122:	bf0c      	ite	eq
+ 124:	2301      	moveq	r3, #1
+ 126:	2300      	movne	r3, #0
+ 128:	b2db      	uxtb	r3, r3
+ 12a:	4618      	mov	r0, r3
+ 12c:	f7ff ff8c 	bl	48 <check>
+    check(ecu_state_get() == ECU_STATE_WARNING);
+ 130:	f000 fa00 	bl	534 <ecu_state_get>
+ 134:	4603      	mov	r3, r0
+ 136:	2b02      	cmp	r3, #2
+ 138:	bf0c      	ite	eq
+ 13a:	2301      	moveq	r3, #1
+ 13c:	2300      	movne	r3, #0
+ 13e:	b2db      	uxtb	r3, r3
+ 140:	4618      	mov	r0, r3
+ 142:	f7ff ff81 	bl	48 <check>
+
+    code = ecu_state_update(200, 60);
+ 146:	213c      	movs	r1, #60	@ 0x3c
+ 148:	20c8      	movs	r0, #200	@ 0xc8
+ 14a:	f000 f9cb 	bl	4e4 <ecu_state_update>
+ 14e:	4603      	mov	r3, r0
+ 150:	73fb      	strb	r3, [r7, #15]
+    fault_history_record(code);
+ 152:	7bfb      	ldrb	r3, [r7, #15]
+ 154:	4618      	mov	r0, r3
+ 156:	f000 f943 	bl	3e0 <fault_history_record>
+    check(code == DIAG_TEMP_INVALID);
+ 15a:	7bfb      	ldrb	r3, [r7, #15]
+ 15c:	2b03      	cmp	r3, #3
+ 15e:	bf0c      	ite	eq
+ 160:	2301      	moveq	r3, #1
+ 162:	2300      	movne	r3, #0
+ 164:	b2db      	uxtb	r3, r3
+ 166:	4618      	mov	r0, r3
+ 168:	f7ff ff6e 	bl	48 <check>
+    check(ecu_state_get() == ECU_STATE_FAULT);
+ 16c:	f000 f9e2 	bl	534 <ecu_state_get>
+ 170:	4603      	mov	r3, r0
+ 172:	2b03      	cmp	r3, #3
+ 174:	bf0c      	ite	eq
+ 176:	2301      	moveq	r3, #1
+ 178:	2300      	movne	r3, #0
+ 17a:	b2db      	uxtb	r3, r3
+ 17c:	4618      	mov	r0, r3
+ 17e:	f7ff ff63 	bl	48 <check>
+
+    /* Existing checks: fault-history retrieval */
+    check(fault_history_count() == 4U);
+ 182:	f000 f95b 	bl	43c <fault_history_count>
+ 186:	4603      	mov	r3, r0
+ 188:	2b04      	cmp	r3, #4
+ 18a:	bf0c      	ite	eq
+ 18c:	2301      	moveq	r3, #1
+ 18e:	2300      	movne	r3, #0
+ 190:	b2db      	uxtb	r3, r3
+ 192:	4618      	mov	r0, r3
+ 194:	f7ff ff58 	bl	48 <check>
+
+    check(fault_history_get(0U, &history_code) &&
+ 198:	f107 030e 	add.w	r3, r7, #14
+ 19c:	4619      	mov	r1, r3
+ 19e:	2000      	movs	r0, #0
+ 1a0:	f000 f956 	bl	450 <fault_history_get>
+ 1a4:	4603      	mov	r3, r0
+ 1a6:	2b00      	cmp	r3, #0
+ 1a8:	d004      	beq.n	1b4 <main+0x134>
+          history_code == DIAG_OK);
+ 1aa:	7bbb      	ldrb	r3, [r7, #14]
+    check(fault_history_get(0U, &history_code) &&
+ 1ac:	2b00      	cmp	r3, #0
+ 1ae:	d101      	bne.n	1b4 <main+0x134>
+ 1b0:	2301      	movs	r3, #1
+ 1b2:	e000      	b.n	1b6 <main+0x136>
+ 1b4:	2300      	movs	r3, #0
+ 1b6:	4618      	mov	r0, r3
+ 1b8:	f7ff ff46 	bl	48 <check>
+
+    check(fault_history_get(1U, &history_code) &&
+ 1bc:	f107 030e 	add.w	r3, r7, #14
+ 1c0:	4619      	mov	r1, r3
+ 1c2:	2001      	movs	r0, #1
+ 1c4:	f000 f944 	bl	450 <fault_history_get>
+ 1c8:	4603      	mov	r3, r0
+ 1ca:	2b00      	cmp	r3, #0
+ 1cc:	d004      	beq.n	1d8 <main+0x158>
+          history_code == DIAG_TEMP_HIGH);
+ 1ce:	7bbb      	ldrb	r3, [r7, #14]
+    check(fault_history_get(1U, &history_code) &&
+ 1d0:	2b01      	cmp	r3, #1
+ 1d2:	d101      	bne.n	1d8 <main+0x158>
+ 1d4:	2301      	movs	r3, #1
+ 1d6:	e000      	b.n	1da <main+0x15a>
+ 1d8:	2300      	movs	r3, #0
+ 1da:	4618      	mov	r0, r3
+ 1dc:	f7ff ff34 	bl	48 <check>
+
+    check(fault_history_get(2U, &history_code) &&
+ 1e0:	f107 030e 	add.w	r3, r7, #14
+ 1e4:	4619      	mov	r1, r3
+ 1e6:	2002      	movs	r0, #2
+ 1e8:	f000 f932 	bl	450 <fault_history_get>
+ 1ec:	4603      	mov	r3, r0
+ 1ee:	2b00      	cmp	r3, #0
+ 1f0:	d004      	beq.n	1fc <main+0x17c>
+          history_code == DIAG_SPEED_HIGH);
+ 1f2:	7bbb      	ldrb	r3, [r7, #14]
+    check(fault_history_get(2U, &history_code) &&
+ 1f4:	2b02      	cmp	r3, #2
+ 1f6:	d101      	bne.n	1fc <main+0x17c>
+ 1f8:	2301      	movs	r3, #1
+ 1fa:	e000      	b.n	1fe <main+0x17e>
+ 1fc:	2300      	movs	r3, #0
+ 1fe:	4618      	mov	r0, r3
+ 200:	f7ff ff22 	bl	48 <check>
+
+    check(fault_history_get(3U, &history_code) &&
+ 204:	f107 030e 	add.w	r3, r7, #14
+ 208:	4619      	mov	r1, r3
+ 20a:	2003      	movs	r0, #3
+ 20c:	f000 f920 	bl	450 <fault_history_get>
+ 210:	4603      	mov	r3, r0
+ 212:	2b00      	cmp	r3, #0
+ 214:	d004      	beq.n	220 <main+0x1a0>
+          history_code == DIAG_TEMP_INVALID);
+ 216:	7bbb      	ldrb	r3, [r7, #14]
+    check(fault_history_get(3U, &history_code) &&
+ 218:	2b03      	cmp	r3, #3
+ 21a:	d101      	bne.n	220 <main+0x1a0>
+ 21c:	2301      	movs	r3, #1
+ 21e:	e000      	b.n	222 <main+0x1a2>
+ 220:	2300      	movs	r3, #0
+ 222:	4618      	mov	r0, r3
+ 224:	f7ff ff10 	bl	48 <check>
+
+    /* New check 14: Temperature warning severity */
+    check(fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 228:	463b      	mov	r3, r7
+ 22a:	4619      	mov	r1, r3
+ 22c:	2001      	movs	r0, #1
+ 22e:	f000 fa4d 	bl	6cc <fault_manager_get>
+ 232:	4603      	mov	r3, r0
+ 234:	2b00      	cmp	r3, #0
+ 236:	d004      	beq.n	242 <main+0x1c2>
+          record.severity == FAULT_SEVERITY_WARNING);
+ 238:	787b      	ldrb	r3, [r7, #1]
+    check(fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 23a:	2b01      	cmp	r3, #1
+ 23c:	d101      	bne.n	242 <main+0x1c2>
+ 23e:	2301      	movs	r3, #1
+ 240:	e000      	b.n	244 <main+0x1c4>
+ 242:	2300      	movs	r3, #0
+ 244:	4618      	mov	r0, r3
+ 246:	f7ff feff 	bl	48 <check>
+
+    /* New check 15: Report fault and verify occurrence count */
+    check(fault_manager_report(DIAG_TEMP_HIGH) &&
+ 24a:	2001      	movs	r0, #1
+ 24c:	f000 f9e8 	bl	620 <fault_manager_report>
+ 250:	4603      	mov	r3, r0
+ 252:	2b00      	cmp	r3, #0
+ 254:	d00f      	beq.n	276 <main+0x1f6>
+          fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 256:	463b      	mov	r3, r7
+ 258:	4619      	mov	r1, r3
+ 25a:	2001      	movs	r0, #1
+ 25c:	f000 fa36 	bl	6cc <fault_manager_get>
+ 260:	4603      	mov	r3, r0
+    check(fault_manager_report(DIAG_TEMP_HIGH) &&
+ 262:	2b00      	cmp	r3, #0
+ 264:	d007      	beq.n	276 <main+0x1f6>
+          record.active &&
+ 266:	7a3b      	ldrb	r3, [r7, #8]
+          fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 268:	2b00      	cmp	r3, #0
+ 26a:	d004      	beq.n	276 <main+0x1f6>
+          record.occurrence_count == 1U);
+ 26c:	687b      	ldr	r3, [r7, #4]
+    check(fault_manager_report(DIAG_TEMP_HIGH) &&
+ 26e:	2b01      	cmp	r3, #1
+ 270:	d101      	bne.n	276 <main+0x1f6>
+ 272:	2301      	movs	r3, #1
+ 274:	e000      	b.n	278 <main+0x1f8>
+ 276:	2300      	movs	r3, #0
+ 278:	4618      	mov	r0, r3
+ 27a:	f7ff fee5 	bl	48 <check>
+
+    /* New check 16: Repeated report increments count */
+    check(fault_manager_report(DIAG_TEMP_HIGH) &&
+ 27e:	2001      	movs	r0, #1
+ 280:	f000 f9ce 	bl	620 <fault_manager_report>
+ 284:	4603      	mov	r3, r0
+ 286:	2b00      	cmp	r3, #0
+ 288:	d00f      	beq.n	2aa <main+0x22a>
+          fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 28a:	463b      	mov	r3, r7
+ 28c:	4619      	mov	r1, r3
+ 28e:	2001      	movs	r0, #1
+ 290:	f000 fa1c 	bl	6cc <fault_manager_get>
+ 294:	4603      	mov	r3, r0
+    check(fault_manager_report(DIAG_TEMP_HIGH) &&
+ 296:	2b00      	cmp	r3, #0
+ 298:	d007      	beq.n	2aa <main+0x22a>
+          record.active &&
+ 29a:	7a3b      	ldrb	r3, [r7, #8]
+          fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 29c:	2b00      	cmp	r3, #0
+ 29e:	d004      	beq.n	2aa <main+0x22a>
+          record.occurrence_count == 2U);
+ 2a0:	687b      	ldr	r3, [r7, #4]
+    check(fault_manager_report(DIAG_TEMP_HIGH) &&
+ 2a2:	2b02      	cmp	r3, #2
+ 2a4:	d101      	bne.n	2aa <main+0x22a>
+ 2a6:	2301      	movs	r3, #1
+ 2a8:	e000      	b.n	2ac <main+0x22c>
+ 2aa:	2300      	movs	r3, #0
+ 2ac:	4618      	mov	r0, r3
+ 2ae:	f7ff fecb 	bl	48 <check>
+
+    /* New check 17: Clear preserves occurrence count */
+    check(fault_manager_clear(DIAG_TEMP_HIGH) &&
+ 2b2:	2001      	movs	r0, #1
+ 2b4:	f000 f9e4 	bl	680 <fault_manager_clear>
+ 2b8:	4603      	mov	r3, r0
+ 2ba:	2b00      	cmp	r3, #0
+ 2bc:	d012      	beq.n	2e4 <main+0x264>
+          fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 2be:	463b      	mov	r3, r7
+ 2c0:	4619      	mov	r1, r3
+ 2c2:	2001      	movs	r0, #1
+ 2c4:	f000 fa02 	bl	6cc <fault_manager_get>
+ 2c8:	4603      	mov	r3, r0
+    check(fault_manager_clear(DIAG_TEMP_HIGH) &&
+ 2ca:	2b00      	cmp	r3, #0
+ 2cc:	d00a      	beq.n	2e4 <main+0x264>
+          !record.active &&
+ 2ce:	7a3b      	ldrb	r3, [r7, #8]
+ 2d0:	f083 0301 	eor.w	r3, r3, #1
+ 2d4:	b2db      	uxtb	r3, r3
+          fault_manager_get(DIAG_TEMP_HIGH, &record) &&
+ 2d6:	2b00      	cmp	r3, #0
+ 2d8:	d004      	beq.n	2e4 <main+0x264>
+          record.occurrence_count == 2U);
+ 2da:	687b      	ldr	r3, [r7, #4]
+    check(fault_manager_clear(DIAG_TEMP_HIGH) &&
+ 2dc:	2b02      	cmp	r3, #2
+ 2de:	d101      	bne.n	2e4 <main+0x264>
+ 2e0:	2301      	movs	r3, #1
+ 2e2:	e000      	b.n	2e6 <main+0x266>
+ 2e4:	2300      	movs	r3, #0
+ 2e6:	4618      	mov	r0, r3
+ 2e8:	f7ff feae 	bl	48 <check>
+
+    /* New check 18: Invalid report is rejected */
+    check(!fault_manager_report((diagnostic_code_t)99));
+ 2ec:	2063      	movs	r0, #99	@ 0x63
+ 2ee:	f000 f997 	bl	620 <fault_manager_report>
+ 2f2:	4603      	mov	r3, r0
+ 2f4:	f083 0301 	eor.w	r3, r3, #1
+ 2f8:	b2db      	uxtb	r3, r3
+ 2fa:	4618      	mov	r0, r3
+ 2fc:	f7ff fea4 	bl	48 <check>
+
+    runtime_test_complete = 1U;
+ 300:	4b02      	ldr	r3, [pc, #8]	@ (30c <main+0x28c>)
+ 302:	2201      	movs	r2, #1
+ 304:	601a      	str	r2, [r3, #0]
+
+    for (;;) {
+ 306:	bf00      	nop
+ 308:	e7fd      	b.n	306 <main+0x286>
+ 30a:	bf00      	nop
+ 30c:	20000008 	.word	0x20000008
+
+00000310 <diagnose_vehicle>:
+#define TEMP_LIMIT_C 100
+#define SPEED_LIMIT 120
+
+diagnostic_code_t diagnose_vehicle(int32_t temperature_c,
+                                   int32_t speed_kmh)
+{
+ 310:	b480      	push	{r7}
+ 312:	b083      	sub	sp, #12
+ 314:	af00      	add	r7, sp, #0
+ 316:	6078      	str	r0, [r7, #4]
+ 318:	6039      	str	r1, [r7, #0]
+    if (temperature_c < -40 || temperature_c > 150) {
+ 31a:	687b      	ldr	r3, [r7, #4]
+ 31c:	f113 0f28 	cmn.w	r3, #40	@ 0x28
+ 320:	db02      	blt.n	328 <diagnose_vehicle+0x18>
+ 322:	687b      	ldr	r3, [r7, #4]
+ 324:	2b96      	cmp	r3, #150	@ 0x96
+ 326:	dd01      	ble.n	32c <diagnose_vehicle+0x1c>
+        return DIAG_TEMP_INVALID;
+ 328:	2303      	movs	r3, #3
+ 32a:	e013      	b.n	354 <diagnose_vehicle+0x44>
+    }
+
+    if (speed_kmh < 0 || speed_kmh > 300) {
+ 32c:	683b      	ldr	r3, [r7, #0]
+ 32e:	2b00      	cmp	r3, #0
+ 330:	db03      	blt.n	33a <diagnose_vehicle+0x2a>
+ 332:	683b      	ldr	r3, [r7, #0]
+ 334:	f5b3 7f96 	cmp.w	r3, #300	@ 0x12c
+ 338:	dd01      	ble.n	33e <diagnose_vehicle+0x2e>
+        return DIAG_SPEED_INVALID;
+ 33a:	2304      	movs	r3, #4
+ 33c:	e00a      	b.n	354 <diagnose_vehicle+0x44>
+    }
+
+    if (temperature_c >= TEMP_LIMIT_C) {
+ 33e:	687b      	ldr	r3, [r7, #4]
+ 340:	2b63      	cmp	r3, #99	@ 0x63
+ 342:	dd01      	ble.n	348 <diagnose_vehicle+0x38>
+        return DIAG_TEMP_HIGH;
+ 344:	2301      	movs	r3, #1
+ 346:	e005      	b.n	354 <diagnose_vehicle+0x44>
+    }
+
+    if (speed_kmh > SPEED_LIMIT) {
+ 348:	683b      	ldr	r3, [r7, #0]
+ 34a:	2b78      	cmp	r3, #120	@ 0x78
+ 34c:	dd01      	ble.n	352 <diagnose_vehicle+0x42>
+        return DIAG_SPEED_HIGH;
+ 34e:	2302      	movs	r3, #2
+ 350:	e000      	b.n	354 <diagnose_vehicle+0x44>
+    }
+
+    return DIAG_OK;
+ 352:	2300      	movs	r3, #0
+}
+ 354:	4618      	mov	r0, r3
+ 356:	370c      	adds	r7, #12
+ 358:	46bd      	mov	sp, r7
+ 35a:	bc80      	pop	{r7}
+ 35c:	4770      	bx	lr
+
+0000035e <diagnostic_message>:
+
+const char *diagnostic_message(diagnostic_code_t code)
+{
+ 35e:	b480      	push	{r7}
+ 360:	b083      	sub	sp, #12
+ 362:	af00      	add	r7, sp, #0
+ 364:	4603      	mov	r3, r0
+ 366:	71fb      	strb	r3, [r7, #7]
+    switch (code) {
+ 368:	79fb      	ldrb	r3, [r7, #7]
+ 36a:	2b04      	cmp	r3, #4
+ 36c:	d816      	bhi.n	39c <diagnostic_message+0x3e>
+ 36e:	a201      	add	r2, pc, #4	@ (adr r2, 374 <diagnostic_message+0x16>)
+ 370:	f852 f023 	ldr.w	pc, [r2, r3, lsl #2]
+ 374:	00000389 	.word	0x00000389
+ 378:	0000038d 	.word	0x0000038d
+ 37c:	00000391 	.word	0x00000391
+ 380:	00000395 	.word	0x00000395
+ 384:	00000399 	.word	0x00000399
+        case DIAG_OK:
+            return "Normal operation";
+ 388:	4b07      	ldr	r3, [pc, #28]	@ (3a8 <diagnostic_message+0x4a>)
+ 38a:	e008      	b.n	39e <diagnostic_message+0x40>
+        case DIAG_TEMP_HIGH:
+            return "Engine temperature warning";
+ 38c:	4b07      	ldr	r3, [pc, #28]	@ (3ac <diagnostic_message+0x4e>)
+ 38e:	e006      	b.n	39e <diagnostic_message+0x40>
+        case DIAG_SPEED_HIGH:
+            return "Vehicle speed warning";
+ 390:	4b07      	ldr	r3, [pc, #28]	@ (3b0 <diagnostic_message+0x52>)
+ 392:	e004      	b.n	39e <diagnostic_message+0x40>
+        case DIAG_TEMP_INVALID:
+            return "Invalid temperature reading";
+ 394:	4b07      	ldr	r3, [pc, #28]	@ (3b4 <diagnostic_message+0x56>)
+ 396:	e002      	b.n	39e <diagnostic_message+0x40>
+        case DIAG_SPEED_INVALID:
+            return "Invalid speed reading";
+ 398:	4b07      	ldr	r3, [pc, #28]	@ (3b8 <diagnostic_message+0x5a>)
+ 39a:	e000      	b.n	39e <diagnostic_message+0x40>
+        default:
+            return "Unknown diagnostic code";
+ 39c:	4b07      	ldr	r3, [pc, #28]	@ (3bc <diagnostic_message+0x5e>)
+    }
+}
+ 39e:	4618      	mov	r0, r3
+ 3a0:	370c      	adds	r7, #12
+ 3a2:	46bd      	mov	sp, r7
+ 3a4:	bc80      	pop	{r7}
+ 3a6:	4770      	bx	lr
+ 3a8:	0000071c 	.word	0x0000071c
+ 3ac:	00000730 	.word	0x00000730
+ 3b0:	0000074c 	.word	0x0000074c
+ 3b4:	00000764 	.word	0x00000764
+ 3b8:	00000780 	.word	0x00000780
+ 3bc:	00000798 	.word	0x00000798
+
+000003c0 <fault_history_init>:
+static diagnostic_code_t history[FAULT_HISTORY_CAPACITY];
+static uint32_t next_index;
+static uint32_t stored_count;
+
+void fault_history_init(void)
+{
+ 3c0:	b480      	push	{r7}
+ 3c2:	af00      	add	r7, sp, #0
+    next_index = 0;
+ 3c4:	4b04      	ldr	r3, [pc, #16]	@ (3d8 <fault_history_init+0x18>)
+ 3c6:	2200      	movs	r2, #0
+ 3c8:	601a      	str	r2, [r3, #0]
+    stored_count = 0;
+ 3ca:	4b04      	ldr	r3, [pc, #16]	@ (3dc <fault_history_init+0x1c>)
+ 3cc:	2200      	movs	r2, #0
+ 3ce:	601a      	str	r2, [r3, #0]
+}
+ 3d0:	bf00      	nop
+ 3d2:	46bd      	mov	sp, r7
+ 3d4:	bc80      	pop	{r7}
+ 3d6:	4770      	bx	lr
+ 3d8:	20000014 	.word	0x20000014
+ 3dc:	20000018 	.word	0x20000018
+
+000003e0 <fault_history_record>:
+
+void fault_history_record(diagnostic_code_t code)
+{
+ 3e0:	b480      	push	{r7}
+ 3e2:	b083      	sub	sp, #12
+ 3e4:	af00      	add	r7, sp, #0
+ 3e6:	4603      	mov	r3, r0
+ 3e8:	71fb      	strb	r3, [r7, #7]
+    history[next_index] = code;
+ 3ea:	4b10      	ldr	r3, [pc, #64]	@ (42c <fault_history_record+0x4c>)
+ 3ec:	681b      	ldr	r3, [r3, #0]
+ 3ee:	4910      	ldr	r1, [pc, #64]	@ (430 <fault_history_record+0x50>)
+ 3f0:	79fa      	ldrb	r2, [r7, #7]
+ 3f2:	54ca      	strb	r2, [r1, r3]
+
+    next_index = (next_index + 1) % FAULT_HISTORY_CAPACITY;
+ 3f4:	4b0d      	ldr	r3, [pc, #52]	@ (42c <fault_history_record+0x4c>)
+ 3f6:	681b      	ldr	r3, [r3, #0]
+ 3f8:	1c59      	adds	r1, r3, #1
+ 3fa:	4b0e      	ldr	r3, [pc, #56]	@ (434 <fault_history_record+0x54>)
+ 3fc:	fba3 2301 	umull	r2, r3, r3, r1
+ 400:	089a      	lsrs	r2, r3, #2
+ 402:	4613      	mov	r3, r2
+ 404:	009b      	lsls	r3, r3, #2
+ 406:	4413      	add	r3, r2
+ 408:	1aca      	subs	r2, r1, r3
+ 40a:	4b08      	ldr	r3, [pc, #32]	@ (42c <fault_history_record+0x4c>)
+ 40c:	601a      	str	r2, [r3, #0]
+
+    if (stored_count < FAULT_HISTORY_CAPACITY) {
+ 40e:	4b0a      	ldr	r3, [pc, #40]	@ (438 <fault_history_record+0x58>)
+ 410:	681b      	ldr	r3, [r3, #0]
+ 412:	2b04      	cmp	r3, #4
+ 414:	d804      	bhi.n	420 <fault_history_record+0x40>
+        stored_count++;
+ 416:	4b08      	ldr	r3, [pc, #32]	@ (438 <fault_history_record+0x58>)
+ 418:	681b      	ldr	r3, [r3, #0]
+ 41a:	3301      	adds	r3, #1
+ 41c:	4a06      	ldr	r2, [pc, #24]	@ (438 <fault_history_record+0x58>)
+ 41e:	6013      	str	r3, [r2, #0]
+    }
+}
+ 420:	bf00      	nop
+ 422:	370c      	adds	r7, #12
+ 424:	46bd      	mov	sp, r7
+ 426:	bc80      	pop	{r7}
+ 428:	4770      	bx	lr
+ 42a:	bf00      	nop
+ 42c:	20000014 	.word	0x20000014
+ 430:	2000000c 	.word	0x2000000c
+ 434:	cccccccd 	.word	0xcccccccd
+ 438:	20000018 	.word	0x20000018
+
+0000043c <fault_history_count>:
+
+uint32_t fault_history_count(void)
+{
+ 43c:	b480      	push	{r7}
+ 43e:	af00      	add	r7, sp, #0
+    return stored_count;
+ 440:	4b02      	ldr	r3, [pc, #8]	@ (44c <fault_history_count+0x10>)
+ 442:	681b      	ldr	r3, [r3, #0]
+}
+ 444:	4618      	mov	r0, r3
+ 446:	46bd      	mov	sp, r7
+ 448:	bc80      	pop	{r7}
+ 44a:	4770      	bx	lr
+ 44c:	20000018 	.word	0x20000018
+
+00000450 <fault_history_get>:
+
+
+bool fault_history_get(uint32_t index, diagnostic_code_t *out_code)
+{
+ 450:	b480      	push	{r7}
+ 452:	b085      	sub	sp, #20
+ 454:	af00      	add	r7, sp, #0
+ 456:	6078      	str	r0, [r7, #4]
+ 458:	6039      	str	r1, [r7, #0]
+    if (out_code == NULL || index >= stored_count) {
+ 45a:	683b      	ldr	r3, [r7, #0]
+ 45c:	2b00      	cmp	r3, #0
+ 45e:	d004      	beq.n	46a <fault_history_get+0x1a>
+ 460:	4b16      	ldr	r3, [pc, #88]	@ (4bc <fault_history_get+0x6c>)
+ 462:	681b      	ldr	r3, [r3, #0]
+ 464:	687a      	ldr	r2, [r7, #4]
+ 466:	429a      	cmp	r2, r3
+ 468:	d301      	bcc.n	46e <fault_history_get+0x1e>
+        return false;
+ 46a:	2300      	movs	r3, #0
+ 46c:	e021      	b.n	4b2 <fault_history_get+0x62>
+    }
+
+    uint32_t oldest_index =
+        (next_index + FAULT_HISTORY_CAPACITY - stored_count)
+ 46e:	4b14      	ldr	r3, [pc, #80]	@ (4c0 <fault_history_get+0x70>)
+ 470:	681a      	ldr	r2, [r3, #0]
+ 472:	4b12      	ldr	r3, [pc, #72]	@ (4bc <fault_history_get+0x6c>)
+ 474:	681b      	ldr	r3, [r3, #0]
+ 476:	1ad3      	subs	r3, r2, r3
+ 478:	1d5a      	adds	r2, r3, #5
+    uint32_t oldest_index =
+ 47a:	4b12      	ldr	r3, [pc, #72]	@ (4c4 <fault_history_get+0x74>)
+ 47c:	fba3 1302 	umull	r1, r3, r3, r2
+ 480:	0899      	lsrs	r1, r3, #2
+ 482:	460b      	mov	r3, r1
+ 484:	009b      	lsls	r3, r3, #2
+ 486:	440b      	add	r3, r1
+ 488:	1ad3      	subs	r3, r2, r3
+ 48a:	60fb      	str	r3, [r7, #12]
+        % FAULT_HISTORY_CAPACITY;
+
+    uint32_t physical_index =
+        (oldest_index + index) % FAULT_HISTORY_CAPACITY;
+ 48c:	68fa      	ldr	r2, [r7, #12]
+ 48e:	687b      	ldr	r3, [r7, #4]
+ 490:	441a      	add	r2, r3
+    uint32_t physical_index =
+ 492:	4b0c      	ldr	r3, [pc, #48]	@ (4c4 <fault_history_get+0x74>)
+ 494:	fba3 1302 	umull	r1, r3, r3, r2
+ 498:	0899      	lsrs	r1, r3, #2
+ 49a:	460b      	mov	r3, r1
+ 49c:	009b      	lsls	r3, r3, #2
+ 49e:	440b      	add	r3, r1
+ 4a0:	1ad3      	subs	r3, r2, r3
+ 4a2:	60bb      	str	r3, [r7, #8]
+
+    *out_code = history[physical_index];
+ 4a4:	4a08      	ldr	r2, [pc, #32]	@ (4c8 <fault_history_get+0x78>)
+ 4a6:	68bb      	ldr	r3, [r7, #8]
+ 4a8:	4413      	add	r3, r2
+ 4aa:	781a      	ldrb	r2, [r3, #0]
+ 4ac:	683b      	ldr	r3, [r7, #0]
+ 4ae:	701a      	strb	r2, [r3, #0]
+
+    return true;
+ 4b0:	2301      	movs	r3, #1
+}
+ 4b2:	4618      	mov	r0, r3
+ 4b4:	3714      	adds	r7, #20
+ 4b6:	46bd      	mov	sp, r7
+ 4b8:	bc80      	pop	{r7}
+ 4ba:	4770      	bx	lr
+ 4bc:	20000018 	.word	0x20000018
+ 4c0:	20000014 	.word	0x20000014
+ 4c4:	cccccccd 	.word	0xcccccccd
+ 4c8:	2000000c 	.word	0x2000000c
+
+000004cc <ecu_state_init>:
+#include "ecu_state.h"
+
+static ecu_state_t current_state = ECU_STATE_INIT;
+
+void ecu_state_init(void)
+{
+ 4cc:	b480      	push	{r7}
+ 4ce:	af00      	add	r7, sp, #0
+    current_state = ECU_STATE_INIT;
+ 4d0:	4b03      	ldr	r3, [pc, #12]	@ (4e0 <ecu_state_init+0x14>)
+ 4d2:	2200      	movs	r2, #0
+ 4d4:	701a      	strb	r2, [r3, #0]
+}
+ 4d6:	bf00      	nop
+ 4d8:	46bd      	mov	sp, r7
+ 4da:	bc80      	pop	{r7}
+ 4dc:	4770      	bx	lr
+ 4de:	bf00      	nop
+ 4e0:	2000001c 	.word	0x2000001c
+
+000004e4 <ecu_state_update>:
+
+diagnostic_code_t ecu_state_update(int32_t temperature_c,
+                                   int32_t speed_kmh)
+{
+ 4e4:	b580      	push	{r7, lr}
+ 4e6:	b084      	sub	sp, #16
+ 4e8:	af00      	add	r7, sp, #0
+ 4ea:	6078      	str	r0, [r7, #4]
+ 4ec:	6039      	str	r1, [r7, #0]
+    diagnostic_code_t diagnostic =
+        diagnose_vehicle(temperature_c, speed_kmh);
+ 4ee:	6839      	ldr	r1, [r7, #0]
+ 4f0:	6878      	ldr	r0, [r7, #4]
+ 4f2:	f7ff ff0d 	bl	310 <diagnose_vehicle>
+ 4f6:	4603      	mov	r3, r0
+ 4f8:	73fb      	strb	r3, [r7, #15]
+
+    switch (diagnostic) {
+ 4fa:	7bfb      	ldrb	r3, [r7, #15]
+ 4fc:	2b00      	cmp	r3, #0
+ 4fe:	d005      	beq.n	50c <ecu_state_update+0x28>
+ 500:	2b00      	cmp	r3, #0
+ 502:	db0b      	blt.n	51c <ecu_state_update+0x38>
+ 504:	3b01      	subs	r3, #1
+ 506:	2b01      	cmp	r3, #1
+ 508:	d808      	bhi.n	51c <ecu_state_update+0x38>
+ 50a:	e003      	b.n	514 <ecu_state_update+0x30>
+        case DIAG_OK:
+            current_state = ECU_STATE_NORMAL;
+ 50c:	4b08      	ldr	r3, [pc, #32]	@ (530 <ecu_state_update+0x4c>)
+ 50e:	2201      	movs	r2, #1
+ 510:	701a      	strb	r2, [r3, #0]
+            break;
+ 512:	e007      	b.n	524 <ecu_state_update+0x40>
+
+        case DIAG_TEMP_HIGH:
+        case DIAG_SPEED_HIGH:
+            current_state = ECU_STATE_WARNING;
+ 514:	4b06      	ldr	r3, [pc, #24]	@ (530 <ecu_state_update+0x4c>)
+ 516:	2202      	movs	r2, #2
+ 518:	701a      	strb	r2, [r3, #0]
+            break;
+ 51a:	e003      	b.n	524 <ecu_state_update+0x40>
+
+        case DIAG_TEMP_INVALID:
+        case DIAG_SPEED_INVALID:
+        default:
+            current_state = ECU_STATE_FAULT;
+ 51c:	4b04      	ldr	r3, [pc, #16]	@ (530 <ecu_state_update+0x4c>)
+ 51e:	2203      	movs	r2, #3
+ 520:	701a      	strb	r2, [r3, #0]
+            break;
+ 522:	bf00      	nop
+    }
+
+    return diagnostic;
+ 524:	7bfb      	ldrb	r3, [r7, #15]
+}
+ 526:	4618      	mov	r0, r3
+ 528:	3710      	adds	r7, #16
+ 52a:	46bd      	mov	sp, r7
+ 52c:	bd80      	pop	{r7, pc}
+ 52e:	bf00      	nop
+ 530:	2000001c 	.word	0x2000001c
+
+00000534 <ecu_state_get>:
+
+ecu_state_t ecu_state_get(void)
+{
+ 534:	b480      	push	{r7}
+ 536:	af00      	add	r7, sp, #0
+    return current_state;
+ 538:	4b02      	ldr	r3, [pc, #8]	@ (544 <ecu_state_get+0x10>)
+ 53a:	781b      	ldrb	r3, [r3, #0]
+}
+ 53c:	4618      	mov	r0, r3
+ 53e:	46bd      	mov	sp, r7
+ 540:	bc80      	pop	{r7}
+ 542:	4770      	bx	lr
+ 544:	2000001c 	.word	0x2000001c
+
+00000548 <valid_fault_code>:
+#define FAULT_CODE_COUNT 5
+
+static fault_record_t fault_records[FAULT_CODE_COUNT];
+
+static bool valid_fault_code(diagnostic_code_t code)
+{
+ 548:	b480      	push	{r7}
+ 54a:	b083      	sub	sp, #12
+ 54c:	af00      	add	r7, sp, #0
+ 54e:	4603      	mov	r3, r0
+ 550:	71fb      	strb	r3, [r7, #7]
+    return code <= DIAG_SPEED_INVALID;
+ 552:	79fb      	ldrb	r3, [r7, #7]
+ 554:	2b04      	cmp	r3, #4
+ 556:	bf94      	ite	ls
+ 558:	2301      	movls	r3, #1
+ 55a:	2300      	movhi	r3, #0
+ 55c:	b2db      	uxtb	r3, r3
+}
+ 55e:	4618      	mov	r0, r3
+ 560:	370c      	adds	r7, #12
+ 562:	46bd      	mov	sp, r7
+ 564:	bc80      	pop	{r7}
+ 566:	4770      	bx	lr
+
+00000568 <get_severity>:
+
+static fault_severity_t get_severity(diagnostic_code_t code)
+{
+ 568:	b480      	push	{r7}
+ 56a:	b083      	sub	sp, #12
+ 56c:	af00      	add	r7, sp, #0
+ 56e:	4603      	mov	r3, r0
+ 570:	71fb      	strb	r3, [r7, #7]
+    switch (code) {
+ 572:	79fb      	ldrb	r3, [r7, #7]
+ 574:	2b02      	cmp	r3, #2
+ 576:	dc02      	bgt.n	57e <get_severity+0x16>
+ 578:	2b00      	cmp	r3, #0
+ 57a:	dc04      	bgt.n	586 <get_severity+0x1e>
+ 57c:	e007      	b.n	58e <get_severity+0x26>
+ 57e:	3b03      	subs	r3, #3
+ 580:	2b01      	cmp	r3, #1
+ 582:	d804      	bhi.n	58e <get_severity+0x26>
+ 584:	e001      	b.n	58a <get_severity+0x22>
+        case DIAG_TEMP_HIGH:
+        case DIAG_SPEED_HIGH:
+            return FAULT_SEVERITY_WARNING;
+ 586:	2301      	movs	r3, #1
+ 588:	e002      	b.n	590 <get_severity+0x28>
+
+        case DIAG_TEMP_INVALID:
+        case DIAG_SPEED_INVALID:
+            return FAULT_SEVERITY_CRITICAL;
+ 58a:	2302      	movs	r3, #2
+ 58c:	e000      	b.n	590 <get_severity+0x28>
+
+        case DIAG_OK:
+        default:
+            return FAULT_SEVERITY_NONE;
+ 58e:	2300      	movs	r3, #0
+    }
+}
+ 590:	4618      	mov	r0, r3
+ 592:	370c      	adds	r7, #12
+ 594:	46bd      	mov	sp, r7
+ 596:	bc80      	pop	{r7}
+ 598:	4770      	bx	lr
+
+0000059a <fault_manager_init>:
+
+void fault_manager_init(void)
+{
+ 59a:	b580      	push	{r7, lr}
+ 59c:	b082      	sub	sp, #8
+ 59e:	af00      	add	r7, sp, #0
+    for (uint32_t i = 0; i < FAULT_CODE_COUNT; i++) {
+ 5a0:	2300      	movs	r3, #0
+ 5a2:	607b      	str	r3, [r7, #4]
+ 5a4:	e032      	b.n	60c <fault_manager_init+0x72>
+        fault_records[i].code = (diagnostic_code_t)i;
+ 5a6:	687b      	ldr	r3, [r7, #4]
+ 5a8:	b2d8      	uxtb	r0, r3
+ 5aa:	491c      	ldr	r1, [pc, #112]	@ (61c <fault_manager_init+0x82>)
+ 5ac:	687a      	ldr	r2, [r7, #4]
+ 5ae:	4613      	mov	r3, r2
+ 5b0:	005b      	lsls	r3, r3, #1
+ 5b2:	4413      	add	r3, r2
+ 5b4:	009b      	lsls	r3, r3, #2
+ 5b6:	440b      	add	r3, r1
+ 5b8:	4602      	mov	r2, r0
+ 5ba:	701a      	strb	r2, [r3, #0]
+        fault_records[i].severity =
+            get_severity((diagnostic_code_t)i);
+ 5bc:	687b      	ldr	r3, [r7, #4]
+ 5be:	b2db      	uxtb	r3, r3
+ 5c0:	4618      	mov	r0, r3
+ 5c2:	f7ff ffd1 	bl	568 <get_severity>
+ 5c6:	4603      	mov	r3, r0
+ 5c8:	4618      	mov	r0, r3
+        fault_records[i].severity =
+ 5ca:	4914      	ldr	r1, [pc, #80]	@ (61c <fault_manager_init+0x82>)
+ 5cc:	687a      	ldr	r2, [r7, #4]
+ 5ce:	4613      	mov	r3, r2
+ 5d0:	005b      	lsls	r3, r3, #1
+ 5d2:	4413      	add	r3, r2
+ 5d4:	009b      	lsls	r3, r3, #2
+ 5d6:	440b      	add	r3, r1
+ 5d8:	3301      	adds	r3, #1
+ 5da:	4602      	mov	r2, r0
+ 5dc:	701a      	strb	r2, [r3, #0]
+        fault_records[i].occurrence_count = 0;
+ 5de:	490f      	ldr	r1, [pc, #60]	@ (61c <fault_manager_init+0x82>)
+ 5e0:	687a      	ldr	r2, [r7, #4]
+ 5e2:	4613      	mov	r3, r2
+ 5e4:	005b      	lsls	r3, r3, #1
+ 5e6:	4413      	add	r3, r2
+ 5e8:	009b      	lsls	r3, r3, #2
+ 5ea:	440b      	add	r3, r1
+ 5ec:	3304      	adds	r3, #4
+ 5ee:	2200      	movs	r2, #0
+ 5f0:	601a      	str	r2, [r3, #0]
+        fault_records[i].active = false;
+ 5f2:	490a      	ldr	r1, [pc, #40]	@ (61c <fault_manager_init+0x82>)
+ 5f4:	687a      	ldr	r2, [r7, #4]
+ 5f6:	4613      	mov	r3, r2
+ 5f8:	005b      	lsls	r3, r3, #1
+ 5fa:	4413      	add	r3, r2
+ 5fc:	009b      	lsls	r3, r3, #2
+ 5fe:	440b      	add	r3, r1
+ 600:	3308      	adds	r3, #8
+ 602:	2200      	movs	r2, #0
+ 604:	701a      	strb	r2, [r3, #0]
+    for (uint32_t i = 0; i < FAULT_CODE_COUNT; i++) {
+ 606:	687b      	ldr	r3, [r7, #4]
+ 608:	3301      	adds	r3, #1
+ 60a:	607b      	str	r3, [r7, #4]
+ 60c:	687b      	ldr	r3, [r7, #4]
+ 60e:	2b04      	cmp	r3, #4
+ 610:	d9c9      	bls.n	5a6 <fault_manager_init+0xc>
+    }
+}
+ 612:	bf00      	nop
+ 614:	bf00      	nop
+ 616:	3708      	adds	r7, #8
+ 618:	46bd      	mov	sp, r7
+ 61a:	bd80      	pop	{r7, pc}
+ 61c:	20000020 	.word	0x20000020
+
+00000620 <fault_manager_report>:
+
+bool fault_manager_report(diagnostic_code_t code)
+{
+ 620:	b580      	push	{r7, lr}
+ 622:	b084      	sub	sp, #16
+ 624:	af00      	add	r7, sp, #0
+ 626:	4603      	mov	r3, r0
+ 628:	71fb      	strb	r3, [r7, #7]
+    if (!valid_fault_code(code) || code == DIAG_OK) {
+ 62a:	79fb      	ldrb	r3, [r7, #7]
+ 62c:	4618      	mov	r0, r3
+ 62e:	f7ff ff8b 	bl	548 <valid_fault_code>
+ 632:	4603      	mov	r3, r0
+ 634:	f083 0301 	eor.w	r3, r3, #1
+ 638:	b2db      	uxtb	r3, r3
+ 63a:	2b00      	cmp	r3, #0
+ 63c:	d102      	bne.n	644 <fault_manager_report+0x24>
+ 63e:	79fb      	ldrb	r3, [r7, #7]
+ 640:	2b00      	cmp	r3, #0
+ 642:	d101      	bne.n	648 <fault_manager_report+0x28>
+        return false;
+ 644:	2300      	movs	r3, #0
+ 646:	e015      	b.n	674 <fault_manager_report+0x54>
+    }
+
+    fault_record_t *record = &fault_records[(uint32_t)code];
+ 648:	79fa      	ldrb	r2, [r7, #7]
+ 64a:	4613      	mov	r3, r2
+ 64c:	005b      	lsls	r3, r3, #1
+ 64e:	4413      	add	r3, r2
+ 650:	009b      	lsls	r3, r3, #2
+ 652:	4a0a      	ldr	r2, [pc, #40]	@ (67c <fault_manager_report+0x5c>)
+ 654:	4413      	add	r3, r2
+ 656:	60fb      	str	r3, [r7, #12]
+
+    if (record->occurrence_count < UINT32_MAX) {
+ 658:	68fb      	ldr	r3, [r7, #12]
+ 65a:	685b      	ldr	r3, [r3, #4]
+ 65c:	f1b3 3fff 	cmp.w	r3, #4294967295	@ 0xffffffff
+ 660:	d004      	beq.n	66c <fault_manager_report+0x4c>
+        record->occurrence_count++;
+ 662:	68fb      	ldr	r3, [r7, #12]
+ 664:	685b      	ldr	r3, [r3, #4]
+ 666:	1c5a      	adds	r2, r3, #1
+ 668:	68fb      	ldr	r3, [r7, #12]
+ 66a:	605a      	str	r2, [r3, #4]
+    }
+
+    record->active = true;
+ 66c:	68fb      	ldr	r3, [r7, #12]
+ 66e:	2201      	movs	r2, #1
+ 670:	721a      	strb	r2, [r3, #8]
+    return true;
+ 672:	2301      	movs	r3, #1
+}
+ 674:	4618      	mov	r0, r3
+ 676:	3710      	adds	r7, #16
+ 678:	46bd      	mov	sp, r7
+ 67a:	bd80      	pop	{r7, pc}
+ 67c:	20000020 	.word	0x20000020
+
+00000680 <fault_manager_clear>:
+
+bool fault_manager_clear(diagnostic_code_t code)
+{
+ 680:	b580      	push	{r7, lr}
+ 682:	b082      	sub	sp, #8
+ 684:	af00      	add	r7, sp, #0
+ 686:	4603      	mov	r3, r0
+ 688:	71fb      	strb	r3, [r7, #7]
+    if (!valid_fault_code(code) || code == DIAG_OK) {
+ 68a:	79fb      	ldrb	r3, [r7, #7]
+ 68c:	4618      	mov	r0, r3
+ 68e:	f7ff ff5b 	bl	548 <valid_fault_code>
+ 692:	4603      	mov	r3, r0
+ 694:	f083 0301 	eor.w	r3, r3, #1
+ 698:	b2db      	uxtb	r3, r3
+ 69a:	2b00      	cmp	r3, #0
+ 69c:	d102      	bne.n	6a4 <fault_manager_clear+0x24>
+ 69e:	79fb      	ldrb	r3, [r7, #7]
+ 6a0:	2b00      	cmp	r3, #0
+ 6a2:	d101      	bne.n	6a8 <fault_manager_clear+0x28>
+        return false;
+ 6a4:	2300      	movs	r3, #0
+ 6a6:	e00a      	b.n	6be <fault_manager_clear+0x3e>
+    }
+
+    fault_records[(uint32_t)code].active = false;
+ 6a8:	79fa      	ldrb	r2, [r7, #7]
+ 6aa:	4907      	ldr	r1, [pc, #28]	@ (6c8 <fault_manager_clear+0x48>)
+ 6ac:	4613      	mov	r3, r2
+ 6ae:	005b      	lsls	r3, r3, #1
+ 6b0:	4413      	add	r3, r2
+ 6b2:	009b      	lsls	r3, r3, #2
+ 6b4:	440b      	add	r3, r1
+ 6b6:	3308      	adds	r3, #8
+ 6b8:	2200      	movs	r2, #0
+ 6ba:	701a      	strb	r2, [r3, #0]
+    return true;
+ 6bc:	2301      	movs	r3, #1
+}
+ 6be:	4618      	mov	r0, r3
+ 6c0:	3708      	adds	r7, #8
+ 6c2:	46bd      	mov	sp, r7
+ 6c4:	bd80      	pop	{r7, pc}
+ 6c6:	bf00      	nop
+ 6c8:	20000020 	.word	0x20000020
+
+000006cc <fault_manager_get>:
+
+bool fault_manager_get(diagnostic_code_t code,
+                       fault_record_t *out_record)
+{
+ 6cc:	b580      	push	{r7, lr}
+ 6ce:	b082      	sub	sp, #8
+ 6d0:	af00      	add	r7, sp, #0
+ 6d2:	4603      	mov	r3, r0
+ 6d4:	6039      	str	r1, [r7, #0]
+ 6d6:	71fb      	strb	r3, [r7, #7]
+    if (!valid_fault_code(code) || out_record == NULL) {
+ 6d8:	79fb      	ldrb	r3, [r7, #7]
+ 6da:	4618      	mov	r0, r3
+ 6dc:	f7ff ff34 	bl	548 <valid_fault_code>
+ 6e0:	4603      	mov	r3, r0
+ 6e2:	f083 0301 	eor.w	r3, r3, #1
+ 6e6:	b2db      	uxtb	r3, r3
+ 6e8:	2b00      	cmp	r3, #0
+ 6ea:	d102      	bne.n	6f2 <fault_manager_get+0x26>
+ 6ec:	683b      	ldr	r3, [r7, #0]
+ 6ee:	2b00      	cmp	r3, #0
+ 6f0:	d101      	bne.n	6f6 <fault_manager_get+0x2a>
+        return false;
+ 6f2:	2300      	movs	r3, #0
+ 6f4:	e00c      	b.n	710 <fault_manager_get+0x44>
+    }
+
+    *out_record = fault_records[(uint32_t)code];
+ 6f6:	79fa      	ldrb	r2, [r7, #7]
+ 6f8:	6838      	ldr	r0, [r7, #0]
+ 6fa:	4907      	ldr	r1, [pc, #28]	@ (718 <fault_manager_get+0x4c>)
+ 6fc:	4613      	mov	r3, r2
+ 6fe:	005b      	lsls	r3, r3, #1
+ 700:	4413      	add	r3, r2
+ 702:	009b      	lsls	r3, r3, #2
+ 704:	18ca      	adds	r2, r1, r3
+ 706:	4603      	mov	r3, r0
+ 708:	ca07      	ldmia	r2, {r0, r1, r2}
+ 70a:	e883 0007 	stmia.w	r3, {r0, r1, r2}
+    return true;
+ 70e:	2301      	movs	r3, #1
+}
+ 710:	4618      	mov	r0, r3
+ 712:	3708      	adds	r7, #8
+ 714:	46bd      	mov	sp, r7
+ 716:	bd80      	pop	{r7, pc}
+ 718:	20000020 	.word	0x20000020
+ 71c:	6d726f4e 	.word	0x6d726f4e
+ 720:	6f206c61 	.word	0x6f206c61
+ 724:	61726570 	.word	0x61726570
+ 728:	6e6f6974 	.word	0x6e6f6974
+ 72c:	00000000 	.word	0x00000000
+ 730:	69676e45 	.word	0x69676e45
+ 734:	7420656e 	.word	0x7420656e
+ 738:	65706d65 	.word	0x65706d65
+ 73c:	75746172 	.word	0x75746172
+ 740:	77206572 	.word	0x77206572
+ 744:	696e7261 	.word	0x696e7261
+ 748:	0000676e 	.word	0x0000676e
+ 74c:	69686556 	.word	0x69686556
+ 750:	20656c63 	.word	0x20656c63
+ 754:	65657073 	.word	0x65657073
+ 758:	61772064 	.word	0x61772064
+ 75c:	6e696e72 	.word	0x6e696e72
+ 760:	00000067 	.word	0x00000067
+ 764:	61766e49 	.word	0x61766e49
+ 768:	2064696c 	.word	0x2064696c
+ 76c:	706d6574 	.word	0x706d6574
+ 770:	74617265 	.word	0x74617265
+ 774:	20657275 	.word	0x20657275
+ 778:	64616572 	.word	0x64616572
+ 77c:	00676e69 	.word	0x00676e69
+ 780:	61766e49 	.word	0x61766e49
+ 784:	2064696c 	.word	0x2064696c
+ 788:	65657073 	.word	0x65657073
+ 78c:	65722064 	.word	0x65722064
+ 790:	6e696461 	.word	0x6e696461
+ 794:	00000067 	.word	0x00000067
+ 798:	6e6b6e55 	.word	0x6e6b6e55
+ 79c:	206e776f 	.word	0x206e776f
+ 7a0:	67616964 	.word	0x67616964
+ 7a4:	74736f6e 	.word	0x74736f6e
+ 7a8:	63206369 	.word	0x63206369
+ 7ac:	0065646f 	.word	0x0065646f

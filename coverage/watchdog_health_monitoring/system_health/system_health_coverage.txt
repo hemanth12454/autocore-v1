@@ -1,0 +1,20 @@
+AutoCore - System Health Module Coverage
+
+Production file: system_health.c
+
+Tests passed: 19
+Tests failed: 0
+
+Line coverage: 100% (27/27)
+Branch locations executed: 100% (14/14)
+Branch outcomes taken at least once: 92.86% (13/14)
+Function calls executed: 100% (5/5)
+
+Uncovered outcome:
+The false outcome of the WATCHDOG_STATUS_TIMEOUT comparison
+for a registered module. The current watchdog implementation
+returns only HEALTHY or TIMEOUT for registered modules.
+This is an unreachable defensive path under the current
+implementation.
+
+Assessment: Complete.

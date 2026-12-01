@@ -1,0 +1,17 @@
+[PASS] Valid DTC response encoding
+[PASS] Correct standard CAN response ID
+[PASS] Valid Classic CAN payload length
+[PASS] Correct positive response SID and subfunction
+[PASS] Correct 24-bit DTC encoding
+[PASS] Active status byte
+[PASS] CAN message validation
+[PASS] Inactive DTC rejected
+[PASS] DTC larger than 24 bits rejected
+[PASS] Null DTC record rejected
+[PASS] Null CAN response rejected
+
+-----------------------------
+DTC Encoder Test Results
+Passed: 11
+Failed: 0
+-----------------------------

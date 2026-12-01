@@ -1,0 +1,63 @@
+        -:    0:Source:../../fault_management/fault_history.c
+        -:    0:Graph:test_fault_history_coverage-fault_history.gcno
+        -:    0:Data:test_fault_history_coverage-fault_history.gcda
+        -:    0:Runs:1
+        -:    1:#include "fault_history.h"
+        -:    2:#include <stdbool.h>
+        -:    3:#include <stddef.h>
+        -:    4:
+        -:    5:static diagnostic_code_t history[FAULT_HISTORY_CAPACITY];
+        -:    6:static uint32_t next_index;
+        -:    7:static uint32_t stored_count;
+        -:    8:
+function fault_history_init called 7 returned 100% blocks executed 100%
+        7:    9:void fault_history_init(void)
+        -:   10:{
+        7:   11:    next_index = 0;
+        7:   12:    stored_count = 0;
+        7:   13:}
+        -:   14:
+function fault_history_record called 27 returned 100% blocks executed 100%
+       27:   15:void fault_history_record(diagnostic_code_t code)
+        -:   16:{
+       27:   17:    history[next_index] = code;
+        -:   18:
+       27:   19:    next_index = (next_index + 1) % FAULT_HISTORY_CAPACITY;
+        -:   20:
+       27:   21:    if (stored_count < FAULT_HISTORY_CAPACITY) {
+branch  0 taken 19 (fallthrough)
+branch  1 taken 8
+       19:   22:        stored_count++;
+        -:   23:    }
+       27:   24:}
+        -:   25:
+function fault_history_count called 6 returned 100% blocks executed 100%
+        6:   26:uint32_t fault_history_count(void)
+        -:   27:{
+        6:   28:    return stored_count;
+        -:   29:}
+        -:   30:
+        -:   31:
+function fault_history_get called 21 returned 100% blocks executed 100%
+       21:   32:bool fault_history_get(uint32_t index, diagnostic_code_t *out_code)
+        -:   33:{
+       21:   34:    if (out_code == NULL || index >= stored_count) {
+branch  0 taken 20 (fallthrough)
+branch  1 taken 1
+branch  2 taken 4 (fallthrough)
+branch  3 taken 16
+        5:   35:        return false;
+        -:   36:    }
+        -:   37:
+       16:   38:    uint32_t oldest_index =
+       16:   39:        (next_index + FAULT_HISTORY_CAPACITY - stored_count)
+        -:   40:        % FAULT_HISTORY_CAPACITY;
+        -:   41:
+       16:   42:    uint32_t physical_index =
+       16:   43:        (oldest_index + index) % FAULT_HISTORY_CAPACITY;
+        -:   44:
+       16:   45:    *out_code = history[physical_index];
+        -:   46:
+       16:   47:    return true;
+        -:   48:}
+        -:   49:

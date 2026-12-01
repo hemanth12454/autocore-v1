@@ -1,0 +1,35 @@
+
+========================================
+ DIAGNOSTIC COMMUNICATION INTEGRATION
+========================================
+
+[PASS] Temperature DID service result
+[PASS] Temperature DID positive SID
+[PASS] Temperature DID identifier
+[PASS] Temperature value encoding
+[PASS] Temperature response DLC
+[PASS] Speed DID service result
+[PASS] Speed DID positive SID
+[PASS] Speed DID identifier
+[PASS] Speed value encoding
+[PASS] Speed response DLC
+[PASS] ECU state DID service result
+[PASS] ECU state positive SID
+[PASS] ECU state DID identifier
+[PASS] ECU state response DLC
+[PASS] ECU identification service result
+[PASS] ECU identification positive SID
+[PASS] ECU identification DID
+[PASS] ECU identification ASCII AC01
+[PASS] ECU identification response DLC
+[PASS] Unavailable sensor returns service error
+[PASS] Unavailable sensor negative response SID
+[PASS] Unavailable sensor original service ID
+[PASS] Unavailable sensor NRC
+[PASS] Unavailable sensor response DLC
+[PASS] Unavailable sensor response CAN ID
+
+========================================
+Tests passed: 25
+Tests failed: 0
+========================================

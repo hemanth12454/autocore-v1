@@ -1,0 +1,16 @@
+# Build outputs
+*.o
+!startup_lifecycle/startup_m9.o
+/test_*
+!/test_*.c
+*.gcda
+!coverage/**/*.gcda
+# Editor / OS
+*~
+*.swp
+.DS_Store
+qemu.pid
+# Large or unrelated
+qemu-*/
+autocore_v2/
+*.docx

@@ -1,0 +1,9 @@
+               |Lines       |Functions  |Branches    
+Filename       |Rate     Num|Rate    Num|Rate     Num
+=====================================================
+[/home/kakaraparthi/autocore/lab01/ecu_core/]
+ecu_mode.c     | 100%     30| 100%     5| 100%     17
+=====================================================
+         Total:| 100%     30| 100%     5| 100%     17
+Message summary:
+  no messages were reported

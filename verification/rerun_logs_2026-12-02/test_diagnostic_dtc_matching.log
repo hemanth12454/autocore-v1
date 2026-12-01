@@ -1,0 +1,15 @@
+[PASS] No active DTCs returns zero records
+[PASS] Retrieve multiple active DTC records
+[PASS] DTC codes and active statuses are correct
+[PASS] Occurrence counts and severity are preserved
+[PASS] Zero status mask returns zero matching records
+[PASS] Unsupported status mask rejected
+[PASS] Insufficient capacity reports required count without partial writes
+[PASS] Null output buffer rejected
+[PASS] Null count pointer rejected
+
+-----------------------------
+Multi-DTC Retrieval Test Results
+Passed: 9
+Failed: 0
+-----------------------------

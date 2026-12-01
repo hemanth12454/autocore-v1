@@ -1,0 +1,6 @@
+seed=0x1234 host:steps=20000 hash=0x0CC0CD5F arm_O0:0x0cc0cd5f
+seed=0x1234 host:steps=20000 hash=0x0CC0CD5F arm_O2:0x0cc0cd5f
+seed=0xBEEF host:steps=20000 hash=0x3B732397 arm_O0:0x3b732397
+seed=0xBEEF host:steps=20000 hash=0x3B732397 arm_O2:0x3b732397
+seed=0xA5A5A5 host:steps=20000 hash=0xAECD088F arm_O0:0xffffffffaecd088f
+seed=0xA5A5A5 host:steps=20000 hash=0xAECD088F arm_O2:0xffffffffaecd088f

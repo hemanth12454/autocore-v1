@@ -1,0 +1,21 @@
+PASS: Initial application mode is NORMAL
+PASS: Invalid temperature generates critical diagnostic
+PASS: Critical fault enters SAFE mode
+PASS: Recovery rejected while critical fault is active
+PASS: Critical temperature fault can be cleared
+PASS: Recovery accepted after critical fault is cleared
+PASS: Application reports RECOVERY mode
+PASS: Healthy diagnostic restores NORMAL mode
+PASS: High temperature produces warning
+PASS: Warning enters DEGRADED mode
+PASS: Recovery accepted when only warning fault is active
+PASS: Recovery mode reported after warning-only recovery
+PASS: NULL sensor data returns temperature sensor failure
+PASS: NULL sensor data enters SAFE mode
+PASS: Recovery rejected while NULL-data critical fault is active
+PASS: NULL-data sensor fault can be cleared
+PASS: Recovery accepted after NULL-data fault is cleared
+PASS: Application shutdown enters SHUTDOWN mode
+PASS: Recovery rejected after application shutdown
+
+Application mode coverage results: 19 passed, 0 failed

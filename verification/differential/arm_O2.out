@@ -1,0 +1,12 @@
+diff_complete=1
+diff_steps=20000
+diff_hash=1542509171
+diff_mode_visits[0]=1663
+diff_mode_visits[1]=1598
+diff_mode_visits[2]=15677
+diff_mode_visits[3]=1062
+diff_mode_changes=3320
+diff_recovery_accepted=1000
+diff_recovery_rejected=1811
+diff_clears=6749
+diff_shutdowns=40

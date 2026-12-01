@@ -1,0 +1,16 @@
+[PASS] Multi-DTC payload response generated
+[PASS] Positive response header and availability mask
+[PASS] Three DTC records encoded in correct order
+[PASS] No active DTCs returns positive empty-record response
+[PASS] Unsupported status mask returns NRC 0x31
+[PASS] Incorrect request length returns NRC 0x13
+[PASS] Insufficient capacity reports required length without partial writes
+[PASS] Null request pointer rejected
+[PASS] Null response pointer rejected
+[PASS] Null response-length pointer rejected
+
+-----------------------------
+Diagnostic Payload Test Results
+Passed: 10
+Failed: 0
+-----------------------------

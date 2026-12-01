@@ -1,0 +1,20 @@
+[PASS] Standard CAN message decodes successfully
+[PASS] Standard CAN identifier is preserved
+[PASS] Standard CAN payload is preserved
+[PASS] Extended CAN message decodes successfully
+[PASS] Extended CAN identifier is preserved
+[PASS] NULL input is rejected
+[PASS] NULL destination is rejected
+[PASS] Input shorter than header is rejected
+[PASS] Invalid format flag is rejected
+[PASS] DLC above 8 is rejected
+[PASS] Truncated payload is rejected
+[PASS] Unexpected trailing byte is rejected
+[PASS] Maximum extended CAN message round trip succeeds
+
+-----------------------------
+COMMUNICATION INTERFACE - CAN DECODER TEST RESULTS
+-----------------------------
+Tests Passed : 13
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

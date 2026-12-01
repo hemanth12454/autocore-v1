@@ -1,0 +1,25 @@
+PASS: ECU initializes correctly
+PASS: Available sensors produce normal ECU operation
+PASS: Temperature sensor failure produces ECU fault
+PASS: Temperature sensor failure is recorded as critical
+PASS: Speed sensor failure produces ECU fault
+PASS: Speed sensor failure is recorded as critical
+PASS: Simultaneous sensor failure returns temperature failure
+PASS: Temperature failure count increments
+PASS: Speed failure is also recorded
+PASS: Sensor recovery restores normal ECU state
+PASS: Previous temperature fault remains active until cleared
+PASS: Previous speed fault remains active until cleared
+PASS: Temperature sensor fault can be cleared
+PASS: Speed sensor fault can be cleared
+PASS: Five acquisition cycles are recorded
+PASS: History records normal operation
+PASS: History records temperature sensor failure
+PASS: History records speed sensor failure
+PASS: History records simultaneous failure
+PASS: History records sensor recovery
+PASS: NULL sensor data produces temperature sensor failure
+PASS: NULL sensor data places ECU in fault state
+PASS: NULL sensor data records a critical fault
+
+Sensor application results: 23 passed, 0 failed

@@ -1,0 +1,192 @@
+=== AutoCore ECU Logic Tests ===
+PASS: Temperature warning with invalid speed
+PASS: High temperature and high speed
+PASS: Both inputs below and above valid ranges
+PASS: Maximum normal operating values
+PASS: Temperature warning at zero speed
+PASS: Speed warning at zero temperature
+PASS: Maximum temperature and speed limit
+PASS: Minimum temperature at speed limit
+PASS: Maximum valid speed
+PASS: Both inputs at maximum valid values
+PASS: Zero temperature and speed
+PASS: Normal city driving
+PASS: Normal highway driving
+PASS: Values just below warning limits
+PASS: Both values at warning limits
+PASS: High engine temperature
+PASS: High speed within valid range
+PASS: Minimum valid temperature
+PASS: Maximum valid temperature
+PASS: Temperature below valid range
+PASS: Temperature above valid range
+PASS: Negative vehicle speed
+PASS: Speed above valid range
+PASS: Both inputs outside valid range
+PASS: Invalid speed with high temperature
+
+Results: 25/25 tests passed
+
+=== AutoCore Diagnostic Tests ===
+PASS: Normal operation
+PASS: Minimum valid temperature
+PASS: Temperature below minimum
+PASS: Temperature below warning threshold
+PASS: Temperature at warning threshold
+PASS: Maximum valid temperature
+PASS: Temperature above maximum
+PASS: Zero speed
+PASS: Negative speed
+PASS: Speed at warning threshold
+PASS: Speed above warning threshold
+PASS: Maximum valid speed
+PASS: Speed above maximum
+PASS: Invalid temperature
+PASS: Invalid speed
+PASS: Both invalid: temperature priority
+
+Diagnostic boundary results: 16 passed, 0 failed
+
+=== AutoCore Fault History Tests ===
+PASS: Basic history test
+PASS: First overwrite test
+PASS: Repeated wraparound test
+PASS: Empty history test
+PASS: Exactly full buffer test
+PASS: Out-of-range index test
+PASS: Reinitialization test
+PASS: Null output pointer test
+PASS: Valid DIAG_OK retrieval test
+
+Fault-history results: 9 passed, 0 failed
+
+=== AutoCore State Machine Tests ===
+PASS: Initial state
+PASS: Normal input
+PASS: Temperature warning
+PASS: Speed warning
+PASS: Invalid temperature fault
+PASS: Invalid speed fault
+PASS: Recovery to normal
+
+State-machine results: 7 passed, 0 failed
+
+=== AutoCore Fault Manager Tests ===
+PASS: Initialization
+PASS: Temperature warning severity
+PASS: Invalid temperature critical severity
+PASS: Report activates fault and increments count
+PASS: Repeated reports increment occurrence count
+PASS: Clear deactivates fault but preserves count
+PASS: Fault can become active again
+PASS: Reject DIAG_OK for report and clear
+PASS: Reject invalid diagnostic code
+PASS: Reject null output pointer
+PASS: Reject invalid retrieval code
+PASS: Independent speed fault tracking
+PASS: Reinitialization resets fault records
+PASS: First report records activation event
+PASS: Repeated report records repeated event
+PASS: Clearing active fault records clear event
+PASS: Clearing inactive fault adds no duplicate event
+PASS: Reporting after clear records new activation
+PASS: Temperature sensor failure initializes as critical
+PASS: Temperature sensor failure activates
+PASS: Speed sensor failure initializes as critical
+PASS: Speed sensor failure activates
+
+Fault-manager results: 22 passed, 0 failed
+
+=== AutoCore Fault Integration Tests ===
+PASS: Initial normal operation
+PASS: Report temperature warning
+PASS: Report speed warning
+PASS: Report invalid temperature
+PASS: Temperature warning recorded correctly
+PASS: Speed warning recorded correctly
+PASS: Critical temperature fault recorded correctly
+PASS: Recovery to normal operation
+PASS: Temperature warning cleared; count preserved
+PASS: Speed warning cleared; count preserved
+PASS: Critical fault cleared; count preserved
+PASS: All five diagnostic events retained
+
+Fault integration results: 12 passed, 0 failed
+
+=== AutoCore Fault Event Logger Tests ===
+PASS: Initialization creates empty log
+PASS: Record activation event
+PASS: Retrieve first event
+PASS: Record repeated and cleared events
+PASS: Retrieve repeated event
+PASS: Retrieve cleared event
+PASS: Reject out-of-range index
+PASS: Reject null output pointer
+PASS: Reject invalid event types and diagnostic codes
+PASS: Reinitialization clears the log
+
+Fault-event logger results: 10 passed, 0 failed
+
+=== AutoCore Fault Event Wraparound Tests ===
+PASS: Wraparound retains newest 8 events in order
+Wraparound results: 0 failure(s)
+
+=== AutoCore Application Integration Tests ===
+PASS: Application initializes ECU state
+PASS: Application initializes diagnostic history
+PASS: Application initializes event logger
+PASS: Normal input produces NORMAL state
+PASS: High temperature produces WARNING state
+PASS: Temperature fault is activated
+PASS: Repeated warning increments occurrence count
+PASS: Activation and repetition events are recorded
+PASS: Normal recovery restores NORMAL state
+PASS: Previous fault remains active after recovery
+PASS: Explicit clearing deactivates fault and preserves count
+PASS: Fault clearing event is recorded
+PASS: Invalid temperature produces FAULT state
+PASS: Invalid temperature activates critical fault
+PASS: All five diagnostic samples are recorded
+PASS: History entry 0 contains normal result
+PASS: History entry 1 contains temperature warning
+PASS: History entry 2 contains repeated warning
+PASS: History entry 3 contains recovery result
+PASS: History entry 4 contains invalid temperature
+
+Application integration results: 20 passed, 0 failed
+
+=== AutoCore Sensor Acquisition Tests ===
+PASS: Temperature sensor initializes to 25 C
+PASS: Both sensors provide initialized readings
+PASS: Both sensors provide updated readings
+PASS: Temperature sensor unavailability is detected
+PASS: Speed sensor unavailability is detected
+PASS: Null acquisition output pointer is rejected
+
+Sensor acquisition results: 6 passed, 0 failed
+
+=== AutoCore Sensor Application Integration Tests ===
+PASS: ECU initializes correctly
+PASS: Available sensors produce normal ECU operation
+PASS: Temperature sensor failure produces ECU fault
+PASS: Temperature sensor failure is recorded as critical
+PASS: Speed sensor failure produces ECU fault
+PASS: Speed sensor failure is recorded as critical
+PASS: Simultaneous sensor failure returns temperature failure
+PASS: Temperature failure count increments
+PASS: Speed failure is also recorded
+PASS: Sensor recovery restores normal ECU state
+PASS: Previous temperature fault remains active until cleared
+PASS: Previous speed fault remains active until cleared
+PASS: Temperature sensor fault can be cleared
+PASS: Speed sensor fault can be cleared
+PASS: Five acquisition cycles are recorded
+PASS: History records normal operation
+PASS: History records temperature sensor failure
+PASS: History records speed sensor failure
+PASS: History records simultaneous failure
+PASS: History records sensor recovery
+
+Sensor application results: 20 passed, 0 failed
+
+All AutoCore host-side test suites passed.

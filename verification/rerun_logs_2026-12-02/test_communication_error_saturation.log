@@ -1,0 +1,2 @@
+[PASS] Communication error counter saturates at UINT32_MAX
+RESULT: COMMUNICATION SATURATION TEST PASSED

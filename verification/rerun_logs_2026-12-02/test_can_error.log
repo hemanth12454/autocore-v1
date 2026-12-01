@@ -1,0 +1,17 @@
+[PASS] Error manager initializes correctly
+[PASS] Invalid message error is counted
+[PASS] Transmission failure is counted
+[PASS] Reception failure is counted
+[PASS] Queue overflow is counted
+[PASS] Latest error is tracked
+[PASS] Repeated errors increment their counter
+[PASS] Invalid error values are rejected
+[PASS] Error manager clears all records
+[PASS] Recording no error does not change the last error
+
+-----------------------------
+COMMUNICATION INTERFACE - CAN ERROR TEST RESULTS
+-----------------------------
+Tests Passed : 10
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

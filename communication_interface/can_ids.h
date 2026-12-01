@@ -1,0 +1,9 @@
+#ifndef CAN_IDS_H
+#define CAN_IDS_H
+
+#define CAN_ID_ENGINE_TEMPERATURE  0x100U
+#define CAN_ID_VEHICLE_SPEED       0x101U
+#define CAN_ID_ECU_STATUS          0x102U
+#define CAN_ID_DIAGNOSTIC_STATUS   0x103U
+
+#endif

@@ -1,0 +1,17 @@
+[PASS] Valid standard CAN message is accepted
+[PASS] Maximum standard CAN identifier is accepted
+[PASS] Standard CAN identifier above 11 bits is rejected
+[PASS] Valid extended CAN message is accepted
+[PASS] Maximum extended CAN identifier is accepted
+[PASS] Extended CAN identifier above 29 bits is rejected
+[PASS] Maximum DLC of 8 is accepted
+[PASS] DLC above 8 is rejected
+[PASS] NULL CAN message pointer is rejected
+[PASS] Zero identifier and zero DLC are accepted
+
+-----------------------------
+COMMUNICATION INTERFACE - CAN MESSAGE TEST RESULTS
+-----------------------------
+Tests Passed : 10
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

@@ -1,0 +1,24 @@
+
+-----------------------------
+ECU MESSAGE DECODER TESTS
+-----------------------------
+[PASS] Normal ECU frame decoded correctly
+[PASS] Negative temperature decoded correctly
+[PASS] WARNING state decoded correctly
+[PASS] FAULT state decoded correctly
+[PASS] Missing start delimiter rejected
+[PASS] Missing end delimiter rejected
+[PASS] Invalid ECU state rejected
+[PASS] Incomplete frame rejected
+[PASS] NULL input rejected
+[PASS] NULL output structure rejected
+[PASS] Unexpected trailing character rejected
+[PASS] Out-of-range diagnostic code rejected
+[PASS] Negative diagnostic code rejected
+[PASS] Non-numeric temperature rejected
+[PASS] Unexpected whitespace in numeric field rejected
+
+-----------------------------
+Tests Passed : 15
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

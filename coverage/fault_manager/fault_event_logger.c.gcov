@@ -1,0 +1,91 @@
+        -:    0:Source:../../fault_management/fault_event_logger.c
+        -:    0:Graph:test_fault_integration_coverage-fault_event_logger.gcno
+        -:    0:Data:test_fault_integration_coverage-fault_event_logger.gcda
+        -:    0:Runs:1
+        -:    1:#include <stddef.h>
+        -:    2:#include "fault_event_logger.h"
+        -:    3:
+        -:    4:static fault_event_t events[FAULT_EVENT_CAPACITY];
+        -:    5:static uint32_t event_count;
+        -:    6:static uint32_t next_write;
+        -:    7:static uint32_t next_sequence;
+        -:    8:
+function valid_event_type called 6 returned 100% blocks executed 100%
+        6:    9:static bool valid_event_type(fault_event_type_t type)
+        -:   10:{
+        6:   11:    return type <= FAULT_EVENT_CLEARED;
+        -:   12:}
+        -:   13:
+function valid_fault_code called 6 returned 100% blocks executed 83%
+        6:   14:static bool valid_fault_code(diagnostic_code_t code)
+        -:   15:{
+       6*:   16:    return code > DIAG_OK &&
+branch  0 taken 6 (fallthrough)
+branch  1 taken 0
+branch  2 taken 6 (fallthrough)
+branch  3 taken 0
+        -:   17:           code <= DIAG_WATCHDOG_TIMEOUT;
+        -:   18:}
+        -:   19:
+function fault_event_logger_init called 1 returned 100% blocks executed 100%
+        1:   20:void fault_event_logger_init(void)
+        -:   21:{
+        1:   22:    event_count = 0U;
+        1:   23:    next_write = 0U;
+        1:   24:    next_sequence = 0U;
+        1:   25:}
+        -:   26:
+function fault_event_logger_record called 6 returned 100% blocks executed 88%
+        6:   27:void fault_event_logger_record(fault_event_type_t type,
+        -:   28:                               diagnostic_code_t code)
+        -:   29:{
+        6:   30:    if (!valid_event_type(type) || !valid_fault_code(code)) {
+call    0 returned 6
+branch  1 taken 6 (fallthrough)
+branch  2 taken 0
+call    3 returned 6
+branch  4 taken 0 (fallthrough)
+branch  5 taken 6
+    #####:   31:        return;
+        -:   32:    }
+        -:   33:
+        6:   34:    events[next_write].type = type;
+        6:   35:    events[next_write].code = code;
+        6:   36:    events[next_write].sequence = next_sequence++;
+        -:   37:
+        6:   38:    next_write = (next_write + 1U) % FAULT_EVENT_CAPACITY;
+        -:   39:
+        6:   40:    if (event_count < FAULT_EVENT_CAPACITY) {
+branch  0 taken 6 (fallthrough)
+branch  1 taken 0
+        6:   41:        event_count++;
+        -:   42:    }
+        -:   43:}
+        -:   44:
+function fault_event_logger_count called 0 returned 0% blocks executed 0%
+    #####:   45:uint32_t fault_event_logger_count(void)
+        -:   46:{
+    #####:   47:    return event_count;
+        -:   48:}
+        -:   49:
+function fault_event_logger_get called 0 returned 0% blocks executed 0%
+    #####:   50:bool fault_event_logger_get(uint32_t index,
+        -:   51:                            fault_event_t *out_event)
+        -:   52:{
+    #####:   53:    if (out_event == NULL || index >= event_count) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+branch  2 never executed (fallthrough)
+branch  3 never executed
+    #####:   54:        return false;
+        -:   55:    }
+        -:   56:
+    #####:   57:    uint32_t oldest =
+    #####:   58:        (next_write + FAULT_EVENT_CAPACITY - event_count)
+        -:   59:        % FAULT_EVENT_CAPACITY;
+        -:   60:
+    #####:   61:    uint32_t slot = (oldest + index) % FAULT_EVENT_CAPACITY;
+        -:   62:
+    #####:   63:    *out_event = events[slot];
+    #####:   64:    return true;
+        -:   65:}

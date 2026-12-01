@@ -1,0 +1,268 @@
+        -:    0:Source:../../../ecu_core/ecu_application.c
+        -:    0:Graph:test_ecu_application_mode_coverage-ecu_application.gcno
+        -:    0:Data:test_ecu_application_mode_coverage-ecu_application.gcda
+        -:    0:Runs:1
+        -:    1:
+        -:    2:#include "ecu_application.h"
+        -:    3:
+        -:    4:#include <stddef.h>
+        -:    5:#include <stdint.h>
+        -:    6:
+        -:    7:#include "ecu_mode.h"
+        -:    8:#include "ecu_state.h"
+        -:    9:#include "fault_history.h"
+        -:   10:#include "fault_manager.h"
+        -:   11:
+        -:   12:#define WARNING_MATURATION_SAMPLES 3U
+        -:   13:
+        -:   14:static uint8_t temperature_warning_count;
+        -:   15:static uint8_t speed_warning_count;
+        -:   16:
+        -:   17:static bool critical_fault_active(void);
+        -:   18:
+function reset_warning_counters called 5 returned 100% blocks executed 100%
+        5:   19:static void reset_warning_counters(void)
+        -:   20:{
+        5:   21:    temperature_warning_count = 0U;
+        5:   22:    speed_warning_count = 0U;
+        5:   23:}
+        -:   24:
+function process_warning_maturation called 3 returned 100% blocks executed 64%
+        3:   25:static void process_warning_maturation(diagnostic_code_t code)
+        -:   26:{
+        3:   27:    if (code == DIAG_TEMP_HIGH) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 2
+        1:   28:        speed_warning_count = 0U;
+        -:   29:
+        1:   30:        if (temperature_warning_count < WARNING_MATURATION_SAMPLES) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 0
+        1:   31:            temperature_warning_count++;
+        -:   32:        }
+        -:   33:
+        1:   34:        if (temperature_warning_count >= WARNING_MATURATION_SAMPLES) {
+branch  0 taken 0 (fallthrough)
+branch  1 taken 1
+    #####:   35:            (void)fault_manager_report(DIAG_TEMP_HIGH);
+call    0 never executed
+        -:   36:        }
+        -:   37:    }
+        2:   38:    else if (code == DIAG_SPEED_HIGH) {
+branch  0 taken 0 (fallthrough)
+branch  1 taken 2
+    #####:   39:        temperature_warning_count = 0U;
+        -:   40:
+    #####:   41:        if (speed_warning_count < WARNING_MATURATION_SAMPLES) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:   42:            speed_warning_count++;
+        -:   43:        }
+        -:   44:
+    #####:   45:        if (speed_warning_count >= WARNING_MATURATION_SAMPLES) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:   46:            (void)fault_manager_report(DIAG_SPEED_HIGH);
+call    0 never executed
+        -:   47:        }
+        -:   48:    }
+        -:   49:    else {
+        2:   50:        reset_warning_counters();
+call    0 returned 2
+        -:   51:
+        2:   52:        if (code != DIAG_OK) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 1
+        1:   53:            (void)fault_manager_report(code);
+call    0 returned 1
+        -:   54:        }
+        -:   55:    }
+        3:   56:}
+        -:   57:
+function critical_fault_active called 6 returned 100% blocks executed 100%
+        6:   58:static bool critical_fault_active(void)
+        -:   59:{
+        -:   60:    fault_record_t record;
+        -:   61:
+        6:   62:    for (diagnostic_code_t code = DIAG_TEMP_HIGH;
+       40:   63:         code <= DIAG_WATCHDOG_TIMEOUT;
+branch  0 taken 36
+branch  1 taken 4 (fallthrough)
+       34:   64:         code = (diagnostic_code_t)(code + 1)) {
+        -:   65:
+       36:   66:        if (fault_manager_get(code, &record) &&
+call    0 returned 36
+branch  1 taken 36 (fallthrough)
+branch  2 taken 0
+       36:   67:            record.active &&
+branch  0 taken 2 (fallthrough)
+branch  1 taken 34
+        2:   68:            record.severity == FAULT_SEVERITY_CRITICAL) {
+branch  0 taken 2 (fallthrough)
+branch  1 taken 0
+        2:   69:            return true;
+        -:   70:        }
+        -:   71:    }
+        -:   72:
+        4:   73:    return false;
+        -:   74:}
+        -:   75:
+function ecu_application_init called 2 returned 100% blocks executed 100%
+        2:   76:void ecu_application_init(void)
+        -:   77:{
+        2:   78:    ecu_mode_init();
+call    0 returned 2
+        2:   79:    fault_history_init();
+call    0 returned 2
+        2:   80:    ecu_state_init();
+call    0 returned 2
+        2:   81:    fault_manager_init();
+call    0 returned 2
+        -:   82:
+        2:   83:    reset_warning_counters();
+call    0 returned 2
+        2:   84:}
+        -:   85:
+function ecu_application_process called 3 returned 100% blocks executed 100%
+        3:   86:diagnostic_code_t ecu_application_process(
+        -:   87:    int32_t temperature_c,
+        -:   88:    int32_t speed_kmh)
+        -:   89:{
+        -:   90:    diagnostic_code_t code;
+        -:   91:
+        -:   92:    /* Diagnose every sample immediately. */
+        3:   93:    code = ecu_state_update(temperature_c, speed_kmh);
+call    0 returned 3
+        -:   94:
+        -:   95:    /* Preserve every diagnostic result in history. */
+        3:   96:    fault_history_record(code);
+call    0 returned 3
+        -:   97:
+        -:   98:    /* Apply maturation only to warning-fault activation. */
+        3:   99:    process_warning_maturation(code);
+call    0 returned 3
+        -:  100:
+        -:  101:    /* ECU operating mode follows the immediate diagnostic. */
+        3:  102:    ecu_mode_update(code);
+call    0 returned 3
+        -:  103:
+        3:  104:    return code;
+        -:  105:}
+        -:  106:
+function ecu_application_process_sensor_data called 1 returned 100% blocks executed 32%
+        1:  107:diagnostic_code_t ecu_application_process_sensor_data(
+        -:  108:    const vehicle_sensor_data_t *data)
+        -:  109:{
+        -:  110:    diagnostic_code_t code;
+        -:  111:
+        -:  112:    /* Reject a missing acquisition structure. */
+        1:  113:    if (data == NULL) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 0
+        1:  114:        reset_warning_counters();
+call    0 returned 1
+        -:  115:
+        1:  116:        code = DIAG_TEMP_SENSOR_FAILURE;
+        1:  117:        (void)fault_manager_report(code);
+call    0 returned 1
+        1:  118:        ecu_state_set_fault();
+call    0 returned 1
+        1:  119:        fault_history_record(code);
+call    0 returned 1
+        1:  120:        ecu_mode_update(code);
+call    0 returned 1
+        -:  121:
+        1:  122:        return code;
+        -:  123:    }
+        -:  124:
+        -:  125:    /* Check temperature sensor availability. */
+    #####:  126:    if (!data->temperature.available) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  127:        reset_warning_counters();
+call    0 never executed
+        -:  128:
+    #####:  129:        code = DIAG_TEMP_SENSOR_FAILURE;
+    #####:  130:        (void)fault_manager_report(code);
+call    0 never executed
+        -:  131:
+        -:  132:        /* Also report speed failure if both sensors are unavailable. */
+    #####:  133:        if (!data->speed.available) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  134:            (void)fault_manager_report(
+call    0 never executed
+        -:  135:                DIAG_SPEED_SENSOR_FAILURE
+        -:  136:            );
+        -:  137:        }
+        -:  138:
+    #####:  139:        ecu_state_set_fault();
+call    0 never executed
+    #####:  140:        ecu_mode_update(code);
+call    0 never executed
+    #####:  141:        fault_history_record(code);
+call    0 never executed
+        -:  142:
+    #####:  143:        return code;
+        -:  144:    }
+        -:  145:
+        -:  146:    /* Check speed sensor availability. */
+    #####:  147:    if (!data->speed.available) {
+branch  0 never executed (fallthrough)
+branch  1 never executed
+    #####:  148:        reset_warning_counters();
+call    0 never executed
+        -:  149:
+    #####:  150:        code = DIAG_SPEED_SENSOR_FAILURE;
+    #####:  151:        (void)fault_manager_report(code);
+call    0 never executed
+        -:  152:
+    #####:  153:        ecu_state_set_fault();
+call    0 never executed
+    #####:  154:        fault_history_record(code);
+call    0 never executed
+    #####:  155:        ecu_mode_update(code);
+call    0 never executed
+        -:  156:
+    #####:  157:        return code;
+        -:  158:    }
+        -:  159:
+        -:  160:    /* Both sensors are available: use normal ECU diagnostics. */
+    #####:  161:    return ecu_application_process(
+    #####:  162:        data->temperature.value,
+    #####:  163:        data->speed.value
+call    0 never executed
+        -:  164:    );
+        -:  165:}
+        -:  166:
+function ecu_application_clear_fault called 2 returned 100% blocks executed 100%
+        2:  167:bool ecu_application_clear_fault(diagnostic_code_t code)
+        -:  168:{
+        2:  169:    return fault_manager_clear(code);
+call    0 returned 2
+        -:  170:}
+        -:  171:
+        -:  172:/* Milestone 7: ECU operating-mode interface. */
+        -:  173:
+function ecu_application_get_mode called 8 returned 100% blocks executed 100%
+        8:  174:ecu_mode_t ecu_application_get_mode(void)
+        -:  175:{
+        8:  176:    return ecu_mode_get();
+call    0 returned 8
+        -:  177:}
+        -:  178:
+function ecu_application_request_recovery called 6 returned 100% blocks executed 100%
+        6:  179:bool ecu_application_request_recovery(void)
+        -:  180:{
+        6:  181:    return ecu_mode_request_recovery(critical_fault_active());
+call    0 returned 6
+call    1 returned 6
+        -:  182:}
+        -:  183:
+function ecu_application_request_shutdown called 1 returned 100% blocks executed 100%
+        1:  184:void ecu_application_request_shutdown(void)
+        -:  185:{
+        1:  186:    ecu_mode_request_shutdown();
+call    0 returned 1
+        1:  187:}
+        -:  188:

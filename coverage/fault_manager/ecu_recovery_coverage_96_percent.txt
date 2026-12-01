@@ -1,0 +1,35 @@
+AUTOCORE — M9 ECU RECOVERY COVERAGE REPORT
+
+Production file:
+startup_lifecycle/ecu_recovery.c
+
+Test results:
+Passed: 23
+Failed: 0
+Total: 23
+
+GCOV RESULTS:
+Lines executed: 96.15% (25/26)
+Branches executed: 100.00% (20/20 branch locations)
+Taken at least once: 85.00% (branch outcomes)
+Calls executed: 100.00% (7/7)
+
+Uncovered production line:
+Line 60 - Return false when
+ecu_application_request_recovery() fails.
+
+Assessment:
+The preceding checks in ecu_recovery_begin() exclude
+the rejection conditions of the M7 recovery API:
+SHUTDOWN mode, NORMAL mode and active critical fault.
+
+The remaining failure return is therefore unreachable
+through the current normal single-threaded public API flow.
+
+Recommendation:
+Preserve production code. Document the defensive
+failure path and retain measured integration coverage.
+
+Status:
+M9 recovery testing completed.
+Coverage measurement completed.

@@ -1,0 +1,34 @@
+
+========================================
+ DIAGNOSTIC SERVICE INTEGRATION TESTS
+========================================
+
+[PASS] Positive DTC service result
+[PASS] Positive response CAN identifier
+[PASS] Positive response service identifier
+[PASS] Positive response subfunction
+[PASS] Positive response DTC bytes
+[PASS] Positive response active status
+[PASS] Positive response is valid CAN message
+[PASS] Watchdog DTC service result
+[PASS] Watchdog DTC positive response SID
+[PASS] Watchdog DTC subfunction
+[PASS] Watchdog DTC encoding
+[PASS] Watchdog DTC active status
+[PASS] Watchdog DTC response is valid CAN
+[PASS] No-active-DTC service result
+[PASS] Negative response identifier
+[PASS] Negative response service identifier
+[PASS] Negative response references request SID
+[PASS] Negative response NRC
+[PASS] Negative response DLC
+[PASS] Negative response is valid CAN message
+[PASS] Invalid CAN ID rejected
+[PASS] Unsupported service rejected
+[PASS] Null request rejected
+[PASS] Null response rejected
+
+========================================
+Tests passed: 24
+Tests failed: 0
+========================================

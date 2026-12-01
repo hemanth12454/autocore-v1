@@ -1,0 +1,576 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 startup_lifecycle/startup_m9.o
+ .data          0x00000000        0x0 startup_lifecycle/startup_m9.o
+ .bss           0x00000000        0x0 startup_lifecycle/startup_m9.o
+ .text          0x00000000        0x0 /tmp/ccqnyCd4.o
+ .data          0x00000000        0x0 /tmp/ccqnyCd4.o
+ .bss           0x00000000        0x0 /tmp/ccqnyCd4.o
+ .text          0x00000000        0x0 /tmp/cceqkSzc.o
+ .data          0x00000000        0x0 /tmp/cceqkSzc.o
+ .bss           0x00000000        0x0 /tmp/cceqkSzc.o
+ .text.ecu_application_request_shutdown
+                0x00000000        0xc /tmp/cceqkSzc.o
+ .text          0x00000000        0x0 /tmp/ccdnDX2G.o
+ .data          0x00000000        0x0 /tmp/ccdnDX2G.o
+ .bss           0x00000000        0x0 /tmp/ccdnDX2G.o
+ .text.ecu_mode_request_shutdown
+                0x00000000       0x18 /tmp/ccdnDX2G.o
+ .text          0x00000000        0x0 /tmp/ccgEXX4a.o
+ .data          0x00000000        0x0 /tmp/ccgEXX4a.o
+ .bss           0x00000000        0x0 /tmp/ccgEXX4a.o
+ .text.ecu_state_get
+                0x00000000       0x14 /tmp/ccgEXX4a.o
+ .text          0x00000000        0x0 /tmp/ccKXXobf.o
+ .data          0x00000000        0x0 /tmp/ccKXXobf.o
+ .bss           0x00000000        0x0 /tmp/ccKXXobf.o
+ .rodata        0x00000000       0xec /tmp/ccKXXobf.o
+ .text.diagnostic_message
+                0x00000000       0x88 /tmp/ccKXXobf.o
+ .text          0x00000000        0x0 /tmp/ccOdtlg9.o
+ .data          0x00000000        0x0 /tmp/ccOdtlg9.o
+ .bss           0x00000000        0x0 /tmp/ccOdtlg9.o
+ .text          0x00000000        0x0 /tmp/ccobiCaq.o
+ .data          0x00000000        0x0 /tmp/ccobiCaq.o
+ .bss           0x00000000        0x0 /tmp/ccobiCaq.o
+ .text          0x00000000        0x0 /tmp/ccyP8mNo.o
+ .data          0x00000000        0x0 /tmp/ccyP8mNo.o
+ .bss           0x00000000        0x0 /tmp/ccyP8mNo.o
+ .text          0x00000000        0x0 /tmp/ccyL7BMb.o
+ .data          0x00000000        0x0 /tmp/ccyL7BMb.o
+ .bss           0x00000000        0x0 /tmp/ccyL7BMb.o
+ .text          0x00000000        0x0 /tmp/ccfwZhgM.o
+ .data          0x00000000        0x0 /tmp/ccfwZhgM.o
+ .bss           0x00000000        0x0 /tmp/ccfwZhgM.o
+ .text          0x00000000        0x0 /tmp/cchsBjq6.o
+ .data          0x00000000        0x0 /tmp/cchsBjq6.o
+ .bss           0x00000000        0x0 /tmp/cchsBjq6.o
+ .text          0x00000000        0x0 /tmp/ccFERBrV.o
+ .data          0x00000000        0x0 /tmp/ccFERBrV.o
+ .bss           0x00000000        0x0 /tmp/ccFERBrV.o
+ .text.runtime_clock_set_ms
+                0x00000000       0x34 /tmp/ccFERBrV.o
+ .text.runtime_clock_is_initialized
+                0x00000000       0x14 /tmp/ccFERBrV.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+CODE             0x00000000         0x00040000         xr
+RAM              0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD startup_lifecycle/startup_m9.o
+LOAD /tmp/ccqnyCd4.o
+LOAD /tmp/cceqkSzc.o
+LOAD /tmp/ccdnDX2G.o
+LOAD /tmp/ccgEXX4a.o
+LOAD /tmp/ccKXXobf.o
+LOAD /tmp/ccOdtlg9.o
+LOAD /tmp/ccobiCaq.o
+LOAD /tmp/ccyP8mNo.o
+LOAD /tmp/ccyL7BMb.o
+LOAD /tmp/ccfwZhgM.o
+LOAD /tmp/cchsBjq6.o
+LOAD /tmp/ccFERBrV.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+                0x20010000                        __StackTop = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x00000000       0x40
+ *(.isr_vector)
+ .isr_vector    0x00000000       0x40 startup_lifecycle/startup_m9.o
+                0x00000000                vector_table
+
+.text           0x00000040     0x12f0
+ *(.text.Reset_Handler)
+ .text.Reset_Handler
+                0x00000040       0x40 startup_lifecycle/startup_m9.o
+                0x00000040                Reset_Handler
+ *(.text*)
+ .text.check_result
+                0x00000080       0x38 /tmp/ccqnyCd4.o
+ .text.test_multi_fault
+                0x000000b8      0x138 /tmp/ccqnyCd4.o
+ .text.test_simultaneous_fault
+                0x000001f0      0x180 /tmp/ccqnyCd4.o
+ .text.test_intermittent_fault
+                0x00000370      0x2dc /tmp/ccqnyCd4.o
+ .text.test_recovery_timing
+                0x0000064c      0x214 /tmp/ccqnyCd4.o
+ .text.main     0x00000860       0x24 /tmp/ccqnyCd4.o
+                0x00000860                main
+ .text.reset_warning_counters
+                0x00000884       0x20 /tmp/cceqkSzc.o
+ .text.process_warning_maturation
+                0x000008a4       0x8c /tmp/cceqkSzc.o
+ .text.critical_fault_active
+                0x00000930       0x44 /tmp/cceqkSzc.o
+ .text.ecu_application_init
+                0x00000974       0x1c /tmp/cceqkSzc.o
+                0x00000974                ecu_application_init
+ .text.ecu_application_process
+                0x00000990       0x38 /tmp/cceqkSzc.o
+                0x00000990                ecu_application_process
+ .text.ecu_application_process_sensor_data
+                0x000009c8       0xd0 /tmp/cceqkSzc.o
+                0x000009c8                ecu_application_process_sensor_data
+ .text.ecu_application_clear_fault
+                0x00000a98       0x1c /tmp/cceqkSzc.o
+                0x00000a98                ecu_application_clear_fault
+ .text.ecu_application_get_mode
+                0x00000ab4        0xe /tmp/cceqkSzc.o
+                0x00000ab4                ecu_application_get_mode
+ .text.ecu_application_request_recovery
+                0x00000ac2       0x16 /tmp/cceqkSzc.o
+                0x00000ac2                ecu_application_request_recovery
+ .text.ecu_mode_init
+                0x00000ad8       0x18 /tmp/ccdnDX2G.o
+                0x00000ad8                ecu_mode_init
+ .text.ecu_mode_update
+                0x00000af0       0x6c /tmp/ccdnDX2G.o
+                0x00000af0                ecu_mode_update
+ .text.ecu_mode_request_recovery
+                0x00000b5c       0x3c /tmp/ccdnDX2G.o
+                0x00000b5c                ecu_mode_request_recovery
+ .text.ecu_mode_get
+                0x00000b98       0x14 /tmp/ccdnDX2G.o
+                0x00000b98                ecu_mode_get
+ .text.ecu_state_init
+                0x00000bac       0x18 /tmp/ccgEXX4a.o
+                0x00000bac                ecu_state_init
+ .text.ecu_state_set_fault
+                0x00000bc4       0x18 /tmp/ccgEXX4a.o
+                0x00000bc4                ecu_state_set_fault
+ .text.ecu_state_update
+                0x00000bdc       0x50 /tmp/ccgEXX4a.o
+                0x00000bdc                ecu_state_update
+ .text.diagnose_vehicle
+                0x00000c2c       0x4e /tmp/ccKXXobf.o
+                0x00000c2c                diagnose_vehicle
+ .text.valid_fault_code
+                0x00000c7a       0x2c /tmp/ccOdtlg9.o
+ .text.get_severity
+                0x00000ca6       0x32 /tmp/ccOdtlg9.o
+ .text.fault_manager_init
+                0x00000cd8       0x88 /tmp/ccOdtlg9.o
+                0x00000cd8                fault_manager_init
+ .text.fault_manager_report
+                0x00000d60       0x74 /tmp/ccOdtlg9.o
+                0x00000d60                fault_manager_report
+ .text.fault_manager_clear
+                0x00000dd4       0x60 /tmp/ccOdtlg9.o
+                0x00000dd4                fault_manager_clear
+ .text.fault_manager_get
+                0x00000e34       0x50 /tmp/ccOdtlg9.o
+                0x00000e34                fault_manager_get
+ .text.fault_history_init
+                0x00000e84       0x20 /tmp/ccobiCaq.o
+                0x00000e84                fault_history_init
+ .text.fault_history_record
+                0x00000ea4       0x5c /tmp/ccobiCaq.o
+                0x00000ea4                fault_history_record
+ .text.fault_history_count
+                0x00000f00       0x14 /tmp/ccobiCaq.o
+                0x00000f00                fault_history_count
+ .text.fault_history_get
+                0x00000f14       0x7c /tmp/ccobiCaq.o
+                0x00000f14                fault_history_get
+ .text.valid_event_type
+                0x00000f90       0x20 /tmp/ccyP8mNo.o
+ .text.valid_fault_code
+                0x00000fb0       0x2c /tmp/ccyP8mNo.o
+ .text.fault_event_logger_init
+                0x00000fdc       0x2c /tmp/ccyP8mNo.o
+                0x00000fdc                fault_event_logger_init
+ .text.fault_event_logger_record
+                0x00001008       0xa4 /tmp/ccyP8mNo.o
+                0x00001008                fault_event_logger_record
+ .text.fault_event_logger_count
+                0x000010ac       0x14 /tmp/ccyP8mNo.o
+                0x000010ac                fault_event_logger_count
+ .text.fault_event_logger_get
+                0x000010c0       0x68 /tmp/ccyP8mNo.o
+                0x000010c0                fault_event_logger_get
+ .text.sensor_acquisition_init
+                0x00001128       0x10 /tmp/ccyL7BMb.o
+                0x00001128                sensor_acquisition_init
+ .text.sensor_acquisition_read
+                0x00001138       0x58 /tmp/ccyL7BMb.o
+                0x00001138                sensor_acquisition_read
+ .text.temperature_sensor_init
+                0x00001190       0x20 /tmp/ccfwZhgM.o
+                0x00001190                temperature_sensor_init
+ .text.temperature_sensor_set_sample
+                0x000011b0       0x2c /tmp/ccfwZhgM.o
+                0x000011b0                temperature_sensor_set_sample
+ .text.temperature_sensor_read
+                0x000011dc       0x3c /tmp/ccfwZhgM.o
+                0x000011dc                temperature_sensor_read
+ .text.speed_sensor_init
+                0x00001218       0x20 /tmp/cchsBjq6.o
+                0x00001218                speed_sensor_init
+ .text.speed_sensor_set_sample
+                0x00001238       0x2c /tmp/cchsBjq6.o
+                0x00001238                speed_sensor_set_sample
+ .text.speed_sensor_read
+                0x00001264       0x3c /tmp/cchsBjq6.o
+                0x00001264                speed_sensor_read
+ .text.runtime_clock_init
+                0x000012a0       0x28 /tmp/ccFERBrV.o
+                0x000012a0                runtime_clock_init
+ .text.runtime_clock_get_ms
+                0x000012c8       0x2c /tmp/ccFERBrV.o
+                0x000012c8                runtime_clock_get_ms
+ .text.runtime_clock_advance_ms
+                0x000012f4       0x3c /tmp/ccFERBrV.o
+                0x000012f4                runtime_clock_advance_ms
+ *(.rodata*)
+                0x00001330                        . = ALIGN (0x4)
+
+.glue_7         0x00001330        0x0
+ .glue_7        0x00001330        0x0 linker stubs
+
+.glue_7t        0x00001330        0x0
+ .glue_7t       0x00001330        0x0 linker stubs
+
+.vfp11_veneer   0x00001330        0x0
+ .vfp11_veneer  0x00001330        0x0 linker stubs
+
+.v4_bx          0x00001330        0x0
+ .v4_bx         0x00001330        0x0 linker stubs
+
+.iplt           0x00001330        0x0
+ .iplt          0x00001330        0x0 startup_lifecycle/startup_m9.o
+
+.rel.dyn        0x00001330        0x0
+ .rel.iplt      0x00001330        0x0 startup_lifecycle/startup_m9.o
+
+.data           0x20000000        0x8 load address 0x00001330
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data.simulated_temperature_c
+                0x20000000        0x4 /tmp/ccfwZhgM.o
+ .data.sensor_available
+                0x20000004        0x1 /tmp/ccfwZhgM.o
+ .data.sensor_available
+                0x20000005        0x1 /tmp/cchsBjq6.o
+                0x20000008                        . = ALIGN (0x4)
+ *fill*         0x20000006        0x2 
+                0x20000008                        _edata = .
+                0x00001330                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000008        0x0 load address 0x00001338
+ .igot.plt      0x20000008        0x0 startup_lifecycle/startup_m9.o
+
+.bss            0x20000008      0x10c load address 0x00001338
+                0x20000008                        . = ALIGN (0x4)
+                0x20000008                        _sbss = .
+ *(.bss*)
+ .bss.issue13_test_passed
+                0x20000008        0x4 /tmp/ccqnyCd4.o
+                0x20000008                issue13_test_passed
+ .bss.issue13_test_failed
+                0x2000000c        0x4 /tmp/ccqnyCd4.o
+                0x2000000c                issue13_test_failed
+ .bss.issue13_test_complete
+                0x20000010        0x4 /tmp/ccqnyCd4.o
+                0x20000010                issue13_test_complete
+ .bss.issue13_multi_fault_passed
+                0x20000014        0x4 /tmp/ccqnyCd4.o
+                0x20000014                issue13_multi_fault_passed
+ .bss.issue13_simultaneous_fault_passed
+                0x20000018        0x4 /tmp/ccqnyCd4.o
+                0x20000018                issue13_simultaneous_fault_passed
+ .bss.issue13_intermittent_fault_passed
+                0x2000001c        0x4 /tmp/ccqnyCd4.o
+                0x2000001c                issue13_intermittent_fault_passed
+ .bss.issue13_recovery_timing_passed
+                0x20000020        0x4 /tmp/ccqnyCd4.o
+                0x20000020                issue13_recovery_timing_passed
+ .bss.issue13_temp_occurrences
+                0x20000024        0x4 /tmp/ccqnyCd4.o
+                0x20000024                issue13_temp_occurrences
+ .bss.issue13_speed_occurrences
+                0x20000028        0x4 /tmp/ccqnyCd4.o
+                0x20000028                issue13_speed_occurrences
+ .bss.issue13_intermittent_occurrences
+                0x2000002c        0x4 /tmp/ccqnyCd4.o
+                0x2000002c                issue13_intermittent_occurrences
+ .bss.issue13_detection_time_ms
+                0x20000030        0x4 /tmp/ccqnyCd4.o
+                0x20000030                issue13_detection_time_ms
+ .bss.issue13_clear_time_ms
+                0x20000034        0x4 /tmp/ccqnyCd4.o
+                0x20000034                issue13_clear_time_ms
+ .bss.issue13_recovery_time_ms
+                0x20000038        0x4 /tmp/ccqnyCd4.o
+                0x20000038                issue13_recovery_time_ms
+ .bss.issue13_detection_to_clear_ms
+                0x2000003c        0x4 /tmp/ccqnyCd4.o
+                0x2000003c                issue13_detection_to_clear_ms
+ .bss.issue13_clear_to_recovery_ms
+                0x20000040        0x4 /tmp/ccqnyCd4.o
+                0x20000040                issue13_clear_to_recovery_ms
+ .bss.issue13_total_recovery_interval_ms
+                0x20000044        0x4 /tmp/ccqnyCd4.o
+                0x20000044                issue13_total_recovery_interval_ms
+ .bss.temperature_warning_count
+                0x20000048        0x1 /tmp/cceqkSzc.o
+ .bss.speed_warning_count
+                0x20000049        0x1 /tmp/cceqkSzc.o
+ .bss.current_mode
+                0x2000004a        0x1 /tmp/ccdnDX2G.o
+ .bss.current_state
+                0x2000004b        0x1 /tmp/ccgEXX4a.o
+ .bss.fault_records
+                0x2000004c       0x60 /tmp/ccOdtlg9.o
+ .bss.history   0x200000ac        0x5 /tmp/ccobiCaq.o
+ *fill*         0x200000b1        0x3 
+ .bss.next_index
+                0x200000b4        0x4 /tmp/ccobiCaq.o
+ .bss.stored_count
+                0x200000b8        0x4 /tmp/ccobiCaq.o
+ .bss.events    0x200000bc       0x40 /tmp/ccyP8mNo.o
+ .bss.event_count
+                0x200000fc        0x4 /tmp/ccyP8mNo.o
+ .bss.next_write
+                0x20000100        0x4 /tmp/ccyP8mNo.o
+ .bss.next_sequence
+                0x20000104        0x4 /tmp/ccyP8mNo.o
+ .bss.simulated_speed_kmh
+                0x20000108        0x4 /tmp/cchsBjq6.o
+ .bss.runtime_clock_time_ms
+                0x2000010c        0x4 /tmp/ccFERBrV.o
+ .bss.runtime_clock_initialized
+                0x20000110        0x1 /tmp/ccFERBrV.o
+ *(COMMON)
+                0x20000114                        . = ALIGN (0x4)
+ *fill*         0x20000111        0x3 
+                0x20000114                        _ebss = .
+                0x20000118                        . = ALIGN (0x8)
+                0x20000118                        end = .
+                0x20000118                        _end = .
+                0x20000118                        __HeapBase = .
+OUTPUT(issue13_qemu_scenarios/firmware/issue13_scenarios.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 startup_lifecycle/startup_m9.o
+ .ARM.attributes
+                0x00000021       0x2d /tmp/ccqnyCd4.o
+ .ARM.attributes
+                0x0000004e       0x2d /tmp/cceqkSzc.o
+ .ARM.attributes
+                0x0000007b       0x2d /tmp/ccdnDX2G.o
+ .ARM.attributes
+                0x000000a8       0x2d /tmp/ccgEXX4a.o
+ .ARM.attributes
+                0x000000d5       0x2d /tmp/ccKXXobf.o
+ .ARM.attributes
+                0x00000102       0x2d /tmp/ccOdtlg9.o
+ .ARM.attributes
+                0x0000012f       0x2d /tmp/ccobiCaq.o
+ .ARM.attributes
+                0x0000015c       0x2d /tmp/ccyP8mNo.o
+ .ARM.attributes
+                0x00000189       0x2d /tmp/ccyL7BMb.o
+ .ARM.attributes
+                0x000001b6       0x2d /tmp/ccfwZhgM.o
+ .ARM.attributes
+                0x000001e3       0x2d /tmp/cchsBjq6.o
+ .ARM.attributes
+                0x00000210       0x2d /tmp/ccFERBrV.o
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /tmp/ccqnyCd4.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cceqkSzc.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccdnDX2G.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccgEXX4a.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccKXXobf.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccOdtlg9.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccobiCaq.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccyP8mNo.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccyL7BMb.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccfwZhgM.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cchsBjq6.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccFERBrV.o
+                                 0x27 (size before relaxing)
+
+.debug_line     0x00000000     0x13b7
+ .debug_line    0x00000000       0x62 startup_lifecycle/startup_m9.o
+ .debug_line    0x00000062      0x4cb /tmp/ccqnyCd4.o
+ .debug_line    0x0000052d      0x2a7 /tmp/cceqkSzc.o
+ .debug_line    0x000007d4      0x11e /tmp/ccdnDX2G.o
+ .debug_line    0x000008f2      0x103 /tmp/ccgEXX4a.o
+ .debug_line    0x000009f5       0xec /tmp/ccKXXobf.o
+ .debug_line    0x00000ae1      0x20c /tmp/ccOdtlg9.o
+ .debug_line    0x00000ced      0x126 /tmp/ccobiCaq.o
+ .debug_line    0x00000e13      0x1c4 /tmp/ccyP8mNo.o
+ .debug_line    0x00000fd7      0x118 /tmp/ccyL7BMb.o
+ .debug_line    0x000010ef       0xde /tmp/ccfwZhgM.o
+ .debug_line    0x000011cd       0xd6 /tmp/cchsBjq6.o
+ .debug_line    0x000012a3      0x114 /tmp/ccFERBrV.o
+
+.debug_line_str
+                0x00000000       0x38
+ .debug_line_str
+                0x00000000       0x38 startup_lifecycle/startup_m9.o
+
+.debug_info     0x00000000     0x1aec
+ .debug_info    0x00000000       0x24 startup_lifecycle/startup_m9.o
+ .debug_info    0x00000024      0x63d /tmp/ccqnyCd4.o
+ .debug_info    0x00000661      0x453 /tmp/cceqkSzc.o
+ .debug_info    0x00000ab4      0x186 /tmp/ccdnDX2G.o
+ .debug_info    0x00000c3a      0x196 /tmp/ccgEXX4a.o
+ .debug_info    0x00000dd0      0x132 /tmp/ccKXXobf.o
+ .debug_info    0x00000f02      0x2d8 /tmp/ccOdtlg9.o
+ .debug_info    0x000011da      0x1bb /tmp/ccobiCaq.o
+ .debug_info    0x00001395      0x289 /tmp/ccyP8mNo.o
+ .debug_info    0x0000161e      0x159 /tmp/ccyL7BMb.o
+ .debug_info    0x00001777      0x11d /tmp/ccfwZhgM.o
+ .debug_info    0x00001894      0x11d /tmp/cchsBjq6.o
+ .debug_info    0x000019b1      0x13b /tmp/ccFERBrV.o
+
+.debug_abbrev   0x00000000      0xcda
+ .debug_abbrev  0x00000000       0x14 startup_lifecycle/startup_m9.o
+ .debug_abbrev  0x00000014      0x1c3 /tmp/ccqnyCd4.o
+ .debug_abbrev  0x000001d7      0x1b4 /tmp/cceqkSzc.o
+ .debug_abbrev  0x0000038b       0xea /tmp/ccdnDX2G.o
+ .debug_abbrev  0x00000475       0xee /tmp/ccgEXX4a.o
+ .debug_abbrev  0x00000563       0xaf /tmp/ccKXXobf.o
+ .debug_abbrev  0x00000612      0x16f /tmp/ccOdtlg9.o
+ .debug_abbrev  0x00000781      0x100 /tmp/ccobiCaq.o
+ .debug_abbrev  0x00000881      0x158 /tmp/ccyP8mNo.o
+ .debug_abbrev  0x000009d9       0xe2 /tmp/ccyL7BMb.o
+ .debug_abbrev  0x00000abb       0xb7 /tmp/ccfwZhgM.o
+ .debug_abbrev  0x00000b72       0xb7 /tmp/cchsBjq6.o
+ .debug_abbrev  0x00000c29       0xb1 /tmp/ccFERBrV.o
+
+.debug_aranges  0x00000000      0x300
+ .debug_aranges
+                0x00000000       0x20 startup_lifecycle/startup_m9.o
+ .debug_aranges
+                0x00000020       0x48 /tmp/ccqnyCd4.o
+ .debug_aranges
+                0x00000068       0x68 /tmp/cceqkSzc.o
+ .debug_aranges
+                0x000000d0       0x40 /tmp/ccdnDX2G.o
+ .debug_aranges
+                0x00000110       0x38 /tmp/ccgEXX4a.o
+ .debug_aranges
+                0x00000148       0x28 /tmp/ccKXXobf.o
+ .debug_aranges
+                0x00000170       0x48 /tmp/ccOdtlg9.o
+ .debug_aranges
+                0x000001b8       0x38 /tmp/ccobiCaq.o
+ .debug_aranges
+                0x000001f0       0x48 /tmp/ccyP8mNo.o
+ .debug_aranges
+                0x00000238       0x28 /tmp/ccyL7BMb.o
+ .debug_aranges
+                0x00000260       0x30 /tmp/ccfwZhgM.o
+ .debug_aranges
+                0x00000290       0x30 /tmp/cchsBjq6.o
+ .debug_aranges
+                0x000002c0       0x40 /tmp/ccFERBrV.o
+
+.debug_str      0x00000000      0xd75
+ .debug_str     0x00000000      0xd75 startup_lifecycle/startup_m9.o
+                                 0x47 (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccqnyCd4.o
+                                0x804 (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/cceqkSzc.o
+                                0x5ce (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccdnDX2G.o
+                                0x2ed (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccgEXX4a.o
+                                0x2dc (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccKXXobf.o
+                                0x25e (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccOdtlg9.o
+                                0x3cd (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccobiCaq.o
+                                0x2c7 (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccyP8mNo.o
+                                0x36d (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccyL7BMb.o
+                                0x259 (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccfwZhgM.o
+                                0x217 (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/cchsBjq6.o
+                                0x1f7 (size before relaxing)
+ .debug_str     0x00000d75        0x0 /tmp/ccFERBrV.o
+                                0x244 (size before relaxing)
+
+.debug_rnglists
+                0x00000000      0x1f5
+ .debug_rnglists
+                0x00000000       0x35 /tmp/ccqnyCd4.o
+ .debug_rnglists
+                0x00000035       0x4b /tmp/cceqkSzc.o
+ .debug_rnglists
+                0x00000080       0x2b /tmp/ccdnDX2G.o
+ .debug_rnglists
+                0x000000ab       0x25 /tmp/ccgEXX4a.o
+ .debug_rnglists
+                0x000000d0       0x1a /tmp/ccKXXobf.o
+ .debug_rnglists
+                0x000000ea       0x32 /tmp/ccOdtlg9.o
+ .debug_rnglists
+                0x0000011c       0x25 /tmp/ccobiCaq.o
+ .debug_rnglists
+                0x00000141       0x32 /tmp/ccyP8mNo.o
+ .debug_rnglists
+                0x00000173       0x19 /tmp/ccyL7BMb.o
+ .debug_rnglists
+                0x0000018c       0x1f /tmp/ccfwZhgM.o
+ .debug_rnglists
+                0x000001ab       0x1f /tmp/cchsBjq6.o
+ .debug_rnglists
+                0x000001ca       0x2b /tmp/ccFERBrV.o
+
+.debug_frame    0x00000000      0x884
+ .debug_frame   0x00000000       0xe8 /tmp/ccqnyCd4.o
+ .debug_frame   0x000000e8      0x154 /tmp/cceqkSzc.o
+ .debug_frame   0x0000023c       0xc0 /tmp/ccdnDX2G.o
+ .debug_frame   0x000002fc       0x94 /tmp/ccgEXX4a.o
+ .debug_frame   0x00000390       0x60 /tmp/ccKXXobf.o
+ .debug_frame   0x000003f0       0xf0 /tmp/ccOdtlg9.o
+ .debug_frame   0x000004e0       0xa0 /tmp/ccobiCaq.o
+ .debug_frame   0x00000580       0xec /tmp/ccyP8mNo.o
+ .debug_frame   0x0000066c       0x50 /tmp/ccyL7BMb.o
+ .debug_frame   0x000006bc       0x80 /tmp/ccfwZhgM.o
+ .debug_frame   0x0000073c       0x80 /tmp/cchsBjq6.o
+ .debug_frame   0x000007bc       0xc8 /tmp/ccFERBrV.o

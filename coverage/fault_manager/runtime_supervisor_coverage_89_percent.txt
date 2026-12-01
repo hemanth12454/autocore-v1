@@ -1,0 +1,9 @@
+                            |Lines       |Functions  |Branches    
+Filename                    |Rate     Num|Rate    Num|Rate     Num
+==================================================================
+[/home/kakaraparthi/autocore/lab01/runtime_supervision/]
+runtime_supervisor.c        |90.9%     33| 100%     4|89.3%     28
+==================================================================
+                      Total:|90.9%     33| 100%     4|89.3%     28
+Message summary:
+  no messages were reported

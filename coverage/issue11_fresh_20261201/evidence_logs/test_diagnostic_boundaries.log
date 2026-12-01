@@ -1,0 +1,18 @@
+PASS: Temperature below minimum (-41 C)
+PASS: Temperature at minimum (-40 C)
+PASS: Temperature above minimum (-39 C)
+PASS: Temperature below warning threshold (99 C)
+PASS: Temperature at warning threshold (100 C)
+PASS: Temperature above warning threshold (101 C)
+PASS: Temperature at maximum (150 C)
+PASS: Temperature above maximum (151 C)
+PASS: Speed below minimum (-1 km/h)
+PASS: Speed at minimum (0 km/h)
+PASS: Speed above minimum (1 km/h)
+PASS: Speed at warning threshold (120 km/h)
+PASS: Speed above warning threshold (121 km/h)
+PASS: Speed at maximum (300 km/h)
+PASS: Speed above maximum (301 km/h)
+PASS: Temperature invalidity takes precedence over speed invalidity
+
+Diagnostic boundary tests: 16 passed, 0 failed

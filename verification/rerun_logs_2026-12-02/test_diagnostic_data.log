@@ -1,0 +1,14 @@
+[PASS] test_temperature_response
+[PASS] test_speed_response
+[PASS] test_negative_temperature_encoding
+[PASS] test_negative_speed_encoding
+[PASS] test_ecu_state_response
+[PASS] test_ecu_identification_response
+[PASS] test_temperature_sensor_unavailable
+[PASS] test_speed_sensor_unavailable
+[PASS] test_unsupported_did
+[PASS] test_null_response
+[PASS] test_response_unchanged_on_error
+[PASS] test_can_payload_limit
+
+Results: 12/12 tests passed

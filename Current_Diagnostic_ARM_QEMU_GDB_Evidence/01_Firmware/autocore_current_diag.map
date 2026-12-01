@@ -1,0 +1,640 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 startup_lifecycle/startup_m9.o
+ .data          0x00000000        0x0 startup_lifecycle/startup_m9.o
+ .bss           0x00000000        0x0 startup_lifecycle/startup_m9.o
+ .text          0x00000000        0x0 /tmp/cc5oxDz3.o
+ .data          0x00000000        0x0 /tmp/cc5oxDz3.o
+ .bss           0x00000000        0x0 /tmp/cc5oxDz3.o
+ .text          0x00000000        0x0 /tmp/ccPkel4F.o
+ .data          0x00000000        0x0 /tmp/ccPkel4F.o
+ .bss           0x00000000        0x0 /tmp/ccPkel4F.o
+ .text.critical_fault_active
+                0x00000000       0x44 /tmp/ccPkel4F.o
+ .text.ecu_application_process_sensor_data
+                0x00000000       0xc4 /tmp/ccPkel4F.o
+ .text.ecu_application_clear_fault
+                0x00000000       0x1c /tmp/ccPkel4F.o
+ .text.ecu_application_get_mode
+                0x00000000        0xe /tmp/ccPkel4F.o
+ .text.ecu_application_request_recovery
+                0x00000000       0x16 /tmp/ccPkel4F.o
+ .text.ecu_application_request_shutdown
+                0x00000000        0xc /tmp/ccPkel4F.o
+ .text          0x00000000        0x0 /tmp/cc4uMhvX.o
+ .data          0x00000000        0x0 /tmp/cc4uMhvX.o
+ .bss           0x00000000        0x0 /tmp/cc4uMhvX.o
+ .text.ecu_mode_request_recovery
+                0x00000000       0x3c /tmp/cc4uMhvX.o
+ .text.ecu_mode_request_shutdown
+                0x00000000       0x18 /tmp/cc4uMhvX.o
+ .text.ecu_mode_get
+                0x00000000       0x14 /tmp/cc4uMhvX.o
+ .text          0x00000000        0x0 /tmp/ccP1hoHE.o
+ .data          0x00000000        0x0 /tmp/ccP1hoHE.o
+ .bss           0x00000000        0x0 /tmp/ccP1hoHE.o
+ .text.ecu_state_set_fault
+                0x00000000       0x18 /tmp/ccP1hoHE.o
+ .text          0x00000000        0x0 /tmp/cc1ULeFR.o
+ .data          0x00000000        0x0 /tmp/cc1ULeFR.o
+ .bss           0x00000000        0x0 /tmp/cc1ULeFR.o
+ .rodata        0x00000000       0xec /tmp/cc1ULeFR.o
+ .text.diagnostic_message
+                0x00000000       0x88 /tmp/cc1ULeFR.o
+ .text          0x00000000        0x0 /tmp/ccTIc38b.o
+ .data          0x00000000        0x0 /tmp/ccTIc38b.o
+ .bss           0x00000000        0x0 /tmp/ccTIc38b.o
+ .text          0x00000000        0x0 /tmp/cc0tjeoG.o
+ .data          0x00000000        0x0 /tmp/cc0tjeoG.o
+ .bss           0x00000000        0x0 /tmp/cc0tjeoG.o
+ .text.fault_event_logger_count
+                0x00000000       0x14 /tmp/cc0tjeoG.o
+ .text.fault_event_logger_get
+                0x00000000       0x68 /tmp/cc0tjeoG.o
+ .text          0x00000000        0x0 /tmp/cc8fdGvy.o
+ .data          0x00000000        0x0 /tmp/cc8fdGvy.o
+ .bss           0x00000000        0x0 /tmp/cc8fdGvy.o
+ .text          0x00000000        0x0 /tmp/ccWtYzkp.o
+ .data          0x00000000        0x0 /tmp/ccWtYzkp.o
+ .bss           0x00000000        0x0 /tmp/ccWtYzkp.o
+ .text          0x00000000        0x0 /tmp/cc7aCS13.o
+ .data          0x00000000        0x0 /tmp/cc7aCS13.o
+ .bss           0x00000000        0x0 /tmp/cc7aCS13.o
+ .text          0x00000000        0x0 /tmp/ccQQ9stx.o
+ .data          0x00000000        0x0 /tmp/ccQQ9stx.o
+ .bss           0x00000000        0x0 /tmp/ccQQ9stx.o
+ .text          0x00000000        0x0 /tmp/ccxmcmv4.o
+ .data          0x00000000        0x0 /tmp/ccxmcmv4.o
+ .bss           0x00000000        0x0 /tmp/ccxmcmv4.o
+ .text          0x00000000        0x0 /tmp/ccQzI3Ah.o
+ .data          0x00000000        0x0 /tmp/ccQzI3Ah.o
+ .bss           0x00000000        0x0 /tmp/ccQzI3Ah.o
+ .text          0x00000000        0x0 /tmp/ccA5WYcx.o
+ .data          0x00000000        0x0 /tmp/ccA5WYcx.o
+ .bss           0x00000000        0x0 /tmp/ccA5WYcx.o
+ .text          0x00000000        0x0 /tmp/ccyAQD9Q.o
+ .data          0x00000000        0x0 /tmp/ccyAQD9Q.o
+ .bss           0x00000000        0x0 /tmp/ccyAQD9Q.o
+ .text          0x00000000        0x0 /tmp/ccvHguoC.o
+ .data          0x00000000        0x0 /tmp/ccvHguoC.o
+ .bss           0x00000000        0x0 /tmp/ccvHguoC.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+CODE             0x00000000         0x00040000         xr
+RAM              0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD startup_lifecycle/startup_m9.o
+LOAD /tmp/cc5oxDz3.o
+LOAD /tmp/ccPkel4F.o
+LOAD /tmp/cc4uMhvX.o
+LOAD /tmp/ccP1hoHE.o
+LOAD /tmp/cc1ULeFR.o
+LOAD /tmp/ccTIc38b.o
+LOAD /tmp/cc0tjeoG.o
+LOAD /tmp/cc8fdGvy.o
+LOAD /tmp/ccWtYzkp.o
+LOAD /tmp/cc7aCS13.o
+LOAD /tmp/ccQQ9stx.o
+LOAD /tmp/ccxmcmv4.o
+LOAD /tmp/ccQzI3Ah.o
+LOAD /tmp/ccA5WYcx.o
+LOAD /tmp/ccyAQD9Q.o
+LOAD /tmp/ccvHguoC.o
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libg_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+START GROUP
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/thumb/v7-m/nofp/libgcc.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libc_nano.a
+LOAD /usr/lib/gcc/arm-none-eabi/14.2.1/../../../arm-none-eabi/lib/thumb/v7-m/nofp/libnosys.a
+END GROUP
+                0x20010000                        __StackTop = (ORIGIN (RAM) + LENGTH (RAM))
+
+.isr_vector     0x00000000       0x40
+ *(.isr_vector)
+ .isr_vector    0x00000000       0x40 startup_lifecycle/startup_m9.o
+                0x00000000                vector_table
+
+.text           0x00000040     0x1538
+ *(.text.Reset_Handler)
+ .text.Reset_Handler
+                0x00000040       0x40 startup_lifecycle/startup_m9.o
+                0x00000040                Reset_Handler
+ *(.text*)
+ .text.record_result
+                0x00000080       0x38 /tmp/cc5oxDz3.o
+ .text.capture_response
+                0x000000b8       0x6c /tmp/cc5oxDz3.o
+ .text.create_request
+                0x00000124       0x62 /tmp/cc5oxDz3.o
+ .text.test_did
+                0x00000186       0xb6 /tmp/cc5oxDz3.o
+ .text.test_active_dtc_and_clear
+                0x0000023c      0x208 /tmp/cc5oxDz3.o
+ .text.test_negative_response
+                0x00000444       0x98 /tmp/cc5oxDz3.o
+ .text.main     0x000004dc       0xc8 /tmp/cc5oxDz3.o
+                0x000004dc                main
+ .text.ecu_application_init
+                0x000005a4       0x18 /tmp/ccPkel4F.o
+                0x000005a4                ecu_application_init
+ .text.ecu_application_process
+                0x000005bc       0x3e /tmp/ccPkel4F.o
+                0x000005bc                ecu_application_process
+ *fill*         0x000005fa        0x2 
+ .text.ecu_mode_init
+                0x000005fc       0x18 /tmp/cc4uMhvX.o
+                0x000005fc                ecu_mode_init
+ .text.ecu_mode_update
+                0x00000614       0x6c /tmp/cc4uMhvX.o
+                0x00000614                ecu_mode_update
+ .text.ecu_state_init
+                0x00000680       0x18 /tmp/ccP1hoHE.o
+                0x00000680                ecu_state_init
+ .text.ecu_state_update
+                0x00000698       0x50 /tmp/ccP1hoHE.o
+                0x00000698                ecu_state_update
+ .text.ecu_state_get
+                0x000006e8       0x14 /tmp/ccP1hoHE.o
+                0x000006e8                ecu_state_get
+ .text.diagnose_vehicle
+                0x000006fc       0x4e /tmp/cc1ULeFR.o
+                0x000006fc                diagnose_vehicle
+ .text.valid_fault_code
+                0x0000074a       0x2c /tmp/ccTIc38b.o
+ .text.get_severity
+                0x00000776       0x32 /tmp/ccTIc38b.o
+ .text.fault_manager_init
+                0x000007a8       0x88 /tmp/ccTIc38b.o
+                0x000007a8                fault_manager_init
+ .text.fault_manager_report
+                0x00000830       0x74 /tmp/ccTIc38b.o
+                0x00000830                fault_manager_report
+ .text.fault_manager_clear
+                0x000008a4       0x60 /tmp/ccTIc38b.o
+                0x000008a4                fault_manager_clear
+ .text.fault_manager_get
+                0x00000904       0x50 /tmp/ccTIc38b.o
+                0x00000904                fault_manager_get
+ .text.valid_event_type
+                0x00000954       0x20 /tmp/cc0tjeoG.o
+ .text.valid_fault_code
+                0x00000974       0x2c /tmp/cc0tjeoG.o
+ .text.fault_event_logger_init
+                0x000009a0       0x2c /tmp/cc0tjeoG.o
+                0x000009a0                fault_event_logger_init
+ .text.fault_event_logger_record
+                0x000009cc       0xa4 /tmp/cc0tjeoG.o
+                0x000009cc                fault_event_logger_record
+ .text.fault_history_init
+                0x00000a70       0x20 /tmp/cc8fdGvy.o
+                0x00000a70                fault_history_init
+ .text.fault_history_record
+                0x00000a90       0x5c /tmp/cc8fdGvy.o
+                0x00000a90                fault_history_record
+ .text.fault_history_count
+                0x00000aec       0x14 /tmp/cc8fdGvy.o
+                0x00000aec                fault_history_count
+ .text.fault_history_get
+                0x00000b00       0x7c /tmp/cc8fdGvy.o
+                0x00000b00                fault_history_get
+ .text.sensor_acquisition_init
+                0x00000b7c       0x10 /tmp/ccWtYzkp.o
+                0x00000b7c                sensor_acquisition_init
+ .text.sensor_acquisition_read
+                0x00000b8c       0x58 /tmp/ccWtYzkp.o
+                0x00000b8c                sensor_acquisition_read
+ .text.temperature_sensor_init
+                0x00000be4       0x20 /tmp/cc7aCS13.o
+                0x00000be4                temperature_sensor_init
+ .text.temperature_sensor_set_sample
+                0x00000c04       0x2c /tmp/cc7aCS13.o
+                0x00000c04                temperature_sensor_set_sample
+ .text.temperature_sensor_read
+                0x00000c30       0x3c /tmp/cc7aCS13.o
+                0x00000c30                temperature_sensor_read
+ .text.speed_sensor_init
+                0x00000c6c       0x20 /tmp/ccQQ9stx.o
+                0x00000c6c                speed_sensor_init
+ .text.speed_sensor_set_sample
+                0x00000c8c       0x2c /tmp/ccQQ9stx.o
+                0x00000c8c                speed_sensor_set_sample
+ .text.speed_sensor_read
+                0x00000cb8       0x3c /tmp/ccQQ9stx.o
+                0x00000cb8                speed_sensor_read
+ .text.can_message_is_valid
+                0x00000cf4       0x4e /tmp/ccxmcmv4.o
+                0x00000cf4                can_message_is_valid
+ .text.encode_int32_big_endian
+                0x00000d42       0x44 /tmp/ccQzI3Ah.o
+ .text.diagnostic_data_read
+                0x00000d86      0x16c /tmp/ccQzI3Ah.o
+                0x00000d86                diagnostic_data_read
+ *fill*         0x00000ef2        0x2 
+ .text.diagnostic_dtc_get_code
+                0x00000ef4       0x58 /tmp/ccA5WYcx.o
+                0x00000ef4                diagnostic_dtc_get_code
+ .text.diagnostic_dtc_read_active
+                0x00000f4c       0xde /tmp/ccA5WYcx.o
+                0x00000f4c                diagnostic_dtc_read_active
+ .text.diagnostic_dtc_encode_response
+                0x0000102a       0xac /tmp/ccA5WYcx.o
+                0x0000102a                diagnostic_dtc_encode_response
+ .text.diagnostic_request_parse
+                0x000010d6      0x13c /tmp/ccyAQD9Q.o
+                0x000010d6                diagnostic_request_parse
+ .text.diagnostic_service_build_negative_response
+                0x00001212       0x74 /tmp/ccvHguoC.o
+                0x00001212                diagnostic_service_build_negative_response
+ *fill*         0x00001286        0x2 
+ .text.diagnostic_service_get_nrc
+                0x00001288       0x6c /tmp/ccvHguoC.o
+ .text.process_clear_dtc
+                0x000012f4       0xae /tmp/ccvHguoC.o
+ .text.diagnostic_service_process
+                0x000013a2      0x19e /tmp/ccvHguoC.o
+                0x000013a2                diagnostic_service_process
+ *(.rodata*)
+ .rodata.dtc_mapping
+                0x00001540       0x38 /tmp/ccA5WYcx.o
+                0x00001578                        . = ALIGN (0x4)
+
+.glue_7         0x00001578        0x0
+ .glue_7        0x00001578        0x0 linker stubs
+
+.glue_7t        0x00001578        0x0
+ .glue_7t       0x00001578        0x0 linker stubs
+
+.vfp11_veneer   0x00001578        0x0
+ .vfp11_veneer  0x00001578        0x0 linker stubs
+
+.v4_bx          0x00001578        0x0
+ .v4_bx         0x00001578        0x0 linker stubs
+
+.iplt           0x00001578        0x0
+ .iplt          0x00001578        0x0 startup_lifecycle/startup_m9.o
+
+.rel.dyn        0x00001578        0x0
+ .rel.iplt      0x00001578        0x0 startup_lifecycle/startup_m9.o
+
+.data           0x20000000        0x8 load address 0x00001578
+                0x20000000                        . = ALIGN (0x4)
+                0x20000000                        _sdata = .
+ *(.data*)
+ .data.simulated_temperature_c
+                0x20000000        0x4 /tmp/cc7aCS13.o
+ .data.sensor_available
+                0x20000004        0x1 /tmp/cc7aCS13.o
+ .data.sensor_available
+                0x20000005        0x1 /tmp/ccQQ9stx.o
+                0x20000008                        . = ALIGN (0x4)
+ *fill*         0x20000006        0x2 
+                0x20000008                        _edata = .
+                0x00001578                        _sidata = LOADADDR (.data)
+
+.igot.plt       0x20000008        0x0 load address 0x00001580
+ .igot.plt      0x20000008        0x0 startup_lifecycle/startup_m9.o
+
+.bss            0x20000008      0x110 load address 0x00001580
+                0x20000008                        . = ALIGN (0x4)
+                0x20000008                        _sbss = .
+ *(.bss*)
+ .bss.arm_diag_test_complete
+                0x20000008        0x4 /tmp/cc5oxDz3.o
+                0x20000008                arm_diag_test_complete
+ .bss.arm_diag_test_passed
+                0x2000000c        0x4 /tmp/cc5oxDz3.o
+                0x2000000c                arm_diag_test_passed
+ .bss.arm_diag_test_failed
+                0x20000010        0x4 /tmp/cc5oxDz3.o
+                0x20000010                arm_diag_test_failed
+ .bss.arm_diag_response_sid
+                0x20000014        0x4 /tmp/cc5oxDz3.o
+                0x20000014                arm_diag_response_sid
+ .bss.arm_diag_response_dlc
+                0x20000018        0x4 /tmp/cc5oxDz3.o
+                0x20000018                arm_diag_response_dlc
+ .bss.arm_diag_response_data
+                0x2000001c       0x20 /tmp/cc5oxDz3.o
+                0x2000001c                arm_diag_response_data
+ .bss.arm_diag_final_state
+                0x2000003c        0x4 /tmp/cc5oxDz3.o
+                0x2000003c                arm_diag_final_state
+ .bss.arm_diag_history_before_clear
+                0x20000040        0x4 /tmp/cc5oxDz3.o
+                0x20000040                arm_diag_history_before_clear
+ .bss.arm_diag_history_after_clear
+                0x20000044        0x4 /tmp/cc5oxDz3.o
+                0x20000044                arm_diag_history_after_clear
+ .bss.arm_diag_occurrence_before_clear
+                0x20000048        0x4 /tmp/cc5oxDz3.o
+                0x20000048                arm_diag_occurrence_before_clear
+ .bss.arm_diag_occurrence_after_clear
+                0x2000004c        0x4 /tmp/cc5oxDz3.o
+                0x2000004c                arm_diag_occurrence_after_clear
+ .bss.arm_diag_active_after_clear
+                0x20000050        0x4 /tmp/cc5oxDz3.o
+                0x20000050                arm_diag_active_after_clear
+ .bss.current_mode
+                0x20000054        0x1 /tmp/cc4uMhvX.o
+ .bss.current_state
+                0x20000055        0x1 /tmp/ccP1hoHE.o
+ *fill*         0x20000056        0x2 
+ .bss.fault_records
+                0x20000058       0x60 /tmp/ccTIc38b.o
+ .bss.events    0x200000b8       0x40 /tmp/cc0tjeoG.o
+ .bss.event_count
+                0x200000f8        0x4 /tmp/cc0tjeoG.o
+ .bss.next_write
+                0x200000fc        0x4 /tmp/cc0tjeoG.o
+ .bss.next_sequence
+                0x20000100        0x4 /tmp/cc0tjeoG.o
+ .bss.history   0x20000104        0x5 /tmp/cc8fdGvy.o
+ *fill*         0x20000109        0x3 
+ .bss.next_index
+                0x2000010c        0x4 /tmp/cc8fdGvy.o
+ .bss.stored_count
+                0x20000110        0x4 /tmp/cc8fdGvy.o
+ .bss.simulated_speed_kmh
+                0x20000114        0x4 /tmp/ccQQ9stx.o
+ *(COMMON)
+                0x20000118                        . = ALIGN (0x4)
+                0x20000118                        _ebss = .
+                0x20000118                        . = ALIGN (0x8)
+                0x20000118                        end = .
+                0x20000118                        _end = .
+                0x20000118                        __HeapBase = .
+OUTPUT(/tmp/autocore_current_diag.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2f
+ .ARM.attributes
+                0x00000000       0x21 startup_lifecycle/startup_m9.o
+ .ARM.attributes
+                0x00000021       0x2d /tmp/cc5oxDz3.o
+ .ARM.attributes
+                0x0000004e       0x2d /tmp/ccPkel4F.o
+ .ARM.attributes
+                0x0000007b       0x2d /tmp/cc4uMhvX.o
+ .ARM.attributes
+                0x000000a8       0x2d /tmp/ccP1hoHE.o
+ .ARM.attributes
+                0x000000d5       0x2d /tmp/cc1ULeFR.o
+ .ARM.attributes
+                0x00000102       0x2d /tmp/ccTIc38b.o
+ .ARM.attributes
+                0x0000012f       0x2d /tmp/cc0tjeoG.o
+ .ARM.attributes
+                0x0000015c       0x2d /tmp/cc8fdGvy.o
+ .ARM.attributes
+                0x00000189       0x2d /tmp/ccWtYzkp.o
+ .ARM.attributes
+                0x000001b6       0x2d /tmp/cc7aCS13.o
+ .ARM.attributes
+                0x000001e3       0x2d /tmp/ccQQ9stx.o
+ .ARM.attributes
+                0x00000210       0x2d /tmp/ccxmcmv4.o
+ .ARM.attributes
+                0x0000023d       0x2d /tmp/ccQzI3Ah.o
+ .ARM.attributes
+                0x0000026a       0x2d /tmp/ccA5WYcx.o
+ .ARM.attributes
+                0x00000297       0x2d /tmp/ccyAQD9Q.o
+ .ARM.attributes
+                0x000002c4       0x2d /tmp/ccvHguoC.o
+
+.comment        0x00000000       0x26
+ .comment       0x00000000       0x26 /tmp/cc5oxDz3.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccPkel4F.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc4uMhvX.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccP1hoHE.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc1ULeFR.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccTIc38b.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc0tjeoG.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc8fdGvy.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccWtYzkp.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/cc7aCS13.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccQQ9stx.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccxmcmv4.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccQzI3Ah.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccA5WYcx.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccyAQD9Q.o
+                                 0x27 (size before relaxing)
+ .comment       0x00000026        0x0 /tmp/ccvHguoC.o
+                                 0x27 (size before relaxing)
+
+.debug_line     0x00000000     0x1bad
+ .debug_line    0x00000000       0x62 startup_lifecycle/startup_m9.o
+ .debug_line    0x00000062      0x427 /tmp/cc5oxDz3.o
+ .debug_line    0x00000489      0x22c /tmp/ccPkel4F.o
+ .debug_line    0x000006b5      0x11e /tmp/cc4uMhvX.o
+ .debug_line    0x000007d3      0x103 /tmp/ccP1hoHE.o
+ .debug_line    0x000008d6       0xec /tmp/cc1ULeFR.o
+ .debug_line    0x000009c2      0x20c /tmp/ccTIc38b.o
+ .debug_line    0x00000bce      0x1c4 /tmp/cc0tjeoG.o
+ .debug_line    0x00000d92      0x126 /tmp/cc8fdGvy.o
+ .debug_line    0x00000eb8      0x118 /tmp/ccWtYzkp.o
+ .debug_line    0x00000fd0       0xde /tmp/cc7aCS13.o
+ .debug_line    0x000010ae       0xd6 /tmp/ccQQ9stx.o
+ .debug_line    0x00001184       0xc3 /tmp/ccxmcmv4.o
+ .debug_line    0x00001247      0x1ff /tmp/ccQzI3Ah.o
+ .debug_line    0x00001446      0x27c /tmp/ccA5WYcx.o
+ .debug_line    0x000016c2      0x1c0 /tmp/ccyAQD9Q.o
+ .debug_line    0x00001882      0x32b /tmp/ccvHguoC.o
+
+.debug_line_str
+                0x00000000       0x38
+ .debug_line_str
+                0x00000000       0x38 startup_lifecycle/startup_m9.o
+
+.debug_info     0x00000000     0x297d
+ .debug_info    0x00000000       0x24 startup_lifecycle/startup_m9.o
+ .debug_info    0x00000024      0x5d6 /tmp/cc5oxDz3.o
+ .debug_info    0x000005fa      0x3ea /tmp/ccPkel4F.o
+ .debug_info    0x000009e4      0x186 /tmp/cc4uMhvX.o
+ .debug_info    0x00000b6a      0x196 /tmp/ccP1hoHE.o
+ .debug_info    0x00000d00      0x132 /tmp/cc1ULeFR.o
+ .debug_info    0x00000e32      0x2d8 /tmp/ccTIc38b.o
+ .debug_info    0x0000110a      0x289 /tmp/cc0tjeoG.o
+ .debug_info    0x00001393      0x1bb /tmp/cc8fdGvy.o
+ .debug_info    0x0000154e      0x159 /tmp/ccWtYzkp.o
+ .debug_info    0x000016a7      0x11d /tmp/cc7aCS13.o
+ .debug_info    0x000017c4      0x11d /tmp/ccQQ9stx.o
+ .debug_info    0x000018e1      0x118 /tmp/ccxmcmv4.o
+ .debug_info    0x000019f9      0x2f3 /tmp/ccQzI3Ah.o
+ .debug_info    0x00001cec      0x40b /tmp/ccA5WYcx.o
+ .debug_info    0x000020f7      0x24f /tmp/ccyAQD9Q.o
+ .debug_info    0x00002346      0x637 /tmp/ccvHguoC.o
+
+.debug_abbrev   0x00000000     0x1210
+ .debug_abbrev  0x00000000       0x14 startup_lifecycle/startup_m9.o
+ .debug_abbrev  0x00000014      0x1ef /tmp/cc5oxDz3.o
+ .debug_abbrev  0x00000203      0x182 /tmp/ccPkel4F.o
+ .debug_abbrev  0x00000385       0xea /tmp/cc4uMhvX.o
+ .debug_abbrev  0x0000046f       0xee /tmp/ccP1hoHE.o
+ .debug_abbrev  0x0000055d       0xaf /tmp/cc1ULeFR.o
+ .debug_abbrev  0x0000060c      0x16f /tmp/ccTIc38b.o
+ .debug_abbrev  0x0000077b      0x158 /tmp/cc0tjeoG.o
+ .debug_abbrev  0x000008d3      0x100 /tmp/cc8fdGvy.o
+ .debug_abbrev  0x000009d3       0xe2 /tmp/ccWtYzkp.o
+ .debug_abbrev  0x00000ab5       0xb7 /tmp/cc7aCS13.o
+ .debug_abbrev  0x00000b6c       0xb7 /tmp/ccQQ9stx.o
+ .debug_abbrev  0x00000c23       0xbb /tmp/ccxmcmv4.o
+ .debug_abbrev  0x00000cde      0x143 /tmp/ccQzI3Ah.o
+ .debug_abbrev  0x00000e21      0x149 /tmp/ccA5WYcx.o
+ .debug_abbrev  0x00000f6a      0x113 /tmp/ccyAQD9Q.o
+ .debug_abbrev  0x0000107d      0x193 /tmp/ccvHguoC.o
+
+.debug_aranges  0x00000000      0x388
+ .debug_aranges
+                0x00000000       0x20 startup_lifecycle/startup_m9.o
+ .debug_aranges
+                0x00000020       0x50 /tmp/cc5oxDz3.o
+ .debug_aranges
+                0x00000070       0x58 /tmp/ccPkel4F.o
+ .debug_aranges
+                0x000000c8       0x40 /tmp/cc4uMhvX.o
+ .debug_aranges
+                0x00000108       0x38 /tmp/ccP1hoHE.o
+ .debug_aranges
+                0x00000140       0x28 /tmp/cc1ULeFR.o
+ .debug_aranges
+                0x00000168       0x48 /tmp/ccTIc38b.o
+ .debug_aranges
+                0x000001b0       0x48 /tmp/cc0tjeoG.o
+ .debug_aranges
+                0x000001f8       0x38 /tmp/cc8fdGvy.o
+ .debug_aranges
+                0x00000230       0x28 /tmp/ccWtYzkp.o
+ .debug_aranges
+                0x00000258       0x30 /tmp/cc7aCS13.o
+ .debug_aranges
+                0x00000288       0x30 /tmp/ccQQ9stx.o
+ .debug_aranges
+                0x000002b8       0x20 /tmp/ccxmcmv4.o
+ .debug_aranges
+                0x000002d8       0x28 /tmp/ccQzI3Ah.o
+ .debug_aranges
+                0x00000300       0x30 /tmp/ccA5WYcx.o
+ .debug_aranges
+                0x00000330       0x20 /tmp/ccyAQD9Q.o
+ .debug_aranges
+                0x00000350       0x38 /tmp/ccvHguoC.o
+
+.debug_str      0x00000000     0x1319
+ .debug_str     0x00000000     0x1319 startup_lifecycle/startup_m9.o
+                                 0x47 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/cc5oxDz3.o
+                                0x78d (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccPkel4F.o
+                                0x566 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/cc4uMhvX.o
+                                0x2ed (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccP1hoHE.o
+                                0x2dc (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/cc1ULeFR.o
+                                0x25e (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccTIc38b.o
+                                0x3cd (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/cc0tjeoG.o
+                                0x36d (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/cc8fdGvy.o
+                                0x2c7 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccWtYzkp.o
+                                0x259 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/cc7aCS13.o
+                                0x217 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccQQ9stx.o
+                                0x1f7 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccxmcmv4.o
+                                0x1ca (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccQzI3Ah.o
+                                0x438 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccA5WYcx.o
+                                0x462 (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccyAQD9Q.o
+                                0x42c (size before relaxing)
+ .debug_str     0x00001319        0x0 /tmp/ccvHguoC.o
+                                0x8f2 (size before relaxing)
+
+.debug_rnglists
+                0x00000000      0x258
+ .debug_rnglists
+                0x00000000       0x3b /tmp/cc5oxDz3.o
+ .debug_rnglists
+                0x0000003b       0x3e /tmp/ccPkel4F.o
+ .debug_rnglists
+                0x00000079       0x2b /tmp/cc4uMhvX.o
+ .debug_rnglists
+                0x000000a4       0x25 /tmp/ccP1hoHE.o
+ .debug_rnglists
+                0x000000c9       0x1a /tmp/cc1ULeFR.o
+ .debug_rnglists
+                0x000000e3       0x32 /tmp/ccTIc38b.o
+ .debug_rnglists
+                0x00000115       0x32 /tmp/cc0tjeoG.o
+ .debug_rnglists
+                0x00000147       0x25 /tmp/cc8fdGvy.o
+ .debug_rnglists
+                0x0000016c       0x19 /tmp/ccWtYzkp.o
+ .debug_rnglists
+                0x00000185       0x1f /tmp/cc7aCS13.o
+ .debug_rnglists
+                0x000001a4       0x1f /tmp/ccQQ9stx.o
+ .debug_rnglists
+                0x000001c3       0x13 /tmp/ccxmcmv4.o
+ .debug_rnglists
+                0x000001d6       0x1a /tmp/ccQzI3Ah.o
+ .debug_rnglists
+                0x000001f0       0x2d /tmp/ccA5WYcx.o
+ .debug_rnglists
+                0x0000021d       0x14 /tmp/ccyAQD9Q.o
+ .debug_rnglists
+                0x00000231       0x27 /tmp/ccvHguoC.o
+
+.debug_frame    0x00000000      0x9b0
+ .debug_frame   0x00000000      0x11c /tmp/cc5oxDz3.o
+ .debug_frame   0x0000011c      0x110 /tmp/ccPkel4F.o
+ .debug_frame   0x0000022c       0xc0 /tmp/cc4uMhvX.o
+ .debug_frame   0x000002ec       0x94 /tmp/ccP1hoHE.o
+ .debug_frame   0x00000380       0x60 /tmp/cc1ULeFR.o
+ .debug_frame   0x000003e0       0xf0 /tmp/ccTIc38b.o
+ .debug_frame   0x000004d0       0xec /tmp/cc0tjeoG.o
+ .debug_frame   0x000005bc       0xa0 /tmp/cc8fdGvy.o
+ .debug_frame   0x0000065c       0x50 /tmp/ccWtYzkp.o
+ .debug_frame   0x000006ac       0x80 /tmp/cc7aCS13.o
+ .debug_frame   0x0000072c       0x80 /tmp/ccQQ9stx.o
+ .debug_frame   0x000007ac       0x38 /tmp/ccxmcmv4.o
+ .debug_frame   0x000007e4       0x60 /tmp/ccQzI3Ah.o
+ .debug_frame   0x00000844       0x88 /tmp/ccA5WYcx.o
+ .debug_frame   0x000008cc       0x34 /tmp/ccyAQD9Q.o
+ .debug_frame   0x00000900       0xb0 /tmp/ccvHguoC.o

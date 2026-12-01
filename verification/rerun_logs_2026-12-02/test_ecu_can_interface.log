@@ -1,0 +1,18 @@
+[PASS] Sensor data transmission succeeds
+[PASS] Temperature and speed messages are queued
+[PASS] Temperature CAN identifier is correct
+[PASS] Temperature payload is correctly encoded
+[PASS] Speed CAN identifier is correct
+[PASS] Speed payload is correctly encoded
+[PASS] ECU status and diagnostic messages transmit
+[PASS] ECU status message contains the correct state
+[PASS] Diagnostic message contains the correct code
+[PASS] Unavailable temperature message is skipped
+[PASS] NULL sensor input is rejected
+
+-----------------------------
+COMMUNICATION INTERFACE - ECU CAN INTERFACE TEST RESULTS
+-----------------------------
+Tests Passed : 11
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

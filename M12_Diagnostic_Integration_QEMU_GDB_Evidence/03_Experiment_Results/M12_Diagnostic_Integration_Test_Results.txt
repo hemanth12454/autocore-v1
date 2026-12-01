@@ -1,0 +1,42 @@
+PROJECT: AutoCore V1
+EXPERIMENT: M12 Diagnostic Service Integration
+DATE: 2026-11-23
+
+TARGET: ARM Cortex-M3
+EMULATOR: QEMU
+MACHINE: mps2-an385
+DEBUGGER: GDB Multiarch
+
+FIRMWARE COMPLETION: 1
+TESTS PASSED: 73
+TESTS FAILED: 0
+
+FINAL ECU STATE:
+Health status: 2 (DEGRADED)
+ECU mode: 4 (SHUTDOWN)
+Lifecycle state: 6 (HALTED)
+Active fault: 0
+Evaluation count: 5
+Software clock: 60 ms
+
+DIAGNOSTIC VERIFICATION:
+Response CAN ID: 0x608
+Negative response bytes: 7F 99 11
+Diagnostic result: DIAG_SERVICE_RESULT_PARSE_ERROR
+
+DTC CLEAR VERIFICATION:
+Occurrence count before clear: 1
+Occurrence count after clear: 1
+History count before clear: 3
+History count after clear: 3
+Latest history code: DIAG_TEMP_HIGH
+Fault active after clear: false
+
+COMPARISON WITH ORIGINAL M12 BASELINE:
+Original baseline: 56 passed, 0 failed
+Diagnostic-integrated M12: 73 passed, 0 failed
+Additional checks: 17
+
+RESULT:
+Integrated ARM Cortex-M3 firmware completed execution in QEMU.
+GDB verification recorded 73 passed checks and 0 failed checks.

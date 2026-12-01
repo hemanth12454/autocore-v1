@@ -1,0 +1,22 @@
+[PASS] CAN bus initializes with an empty queue
+[PASS] CAN message is transmitted successfully
+[PASS] Queue count increases after transmission
+[PASS] CAN message is received successfully
+[PASS] Received CAN identifier is correct
+[PASS] Received CAN payload is correct
+[PASS] Queue count decreases after reception
+[PASS] Receiving from an empty queue is rejected
+[PASS] NULL transmission is rejected
+[PASS] All queue slots accept valid messages
+[PASS] Queue reaches its maximum capacity
+[PASS] Transmission to a full queue is rejected
+[PASS] Dropped message counter increments
+[PASS] CAN messages are received in FIFO order
+[PASS] NULL receive pointer is rejected
+
+-----------------------------
+COMMUNICATION INTERFACE - CAN BUS TEST RESULTS
+-----------------------------
+Tests Passed : 15
+Tests Failed : 0
+RESULT: ALL TESTS PASSED

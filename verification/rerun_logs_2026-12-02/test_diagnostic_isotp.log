@@ -1,0 +1,35 @@
+[PASS] Single Frame diagnostic request is processed
+[PASS] Single Frame response is immediately available
+[PASS] ECU state DID response is correctly encapsulated
+[PASS] Multi-DTC response starts ISO-TP transmission
+[PASS] Multi-DTC response generates 15-byte First Frame
+[PASS] ECU rejects new diagnostic request while TX waits for CTS
+[PASS] ECU accepts tester Flow Control CTS
+[PASS] ECU sends first response Consecutive Frame
+[PASS] First response CF preserves multi-DTC payload bytes
+[PASS] ECU sends final response CF and completes transmission
+[PASS] Final response CF contains remaining DTC record bytes
+[PASS] Incoming First Frame triggers ECU Flow Control CTS
+[PASS] Incoming Consecutive Frame completes request processing
+[PASS] Reassembled request returns incorrect-length negative response
+[PASS] Unsupported DTC status mask produces an immediate response
+[PASS] Unsupported DTC status mask returns NRC 0x31 over ISO-TP
+[PASS] RX timeout test starts an incomplete transfer
+[PASS] RX timeout resets incomplete receive context
+[PASS] TX timeout test starts an incomplete response
+[PASS] TX timeout resets incomplete transmit context
+[PASS] Invalid Flow Status test starts a pending response
+[PASS] Diagnostic integration rejects unsupported Flow Status
+[PASS] Invalid Flow Status preserves pending TX context
+[PASS] Short Flow Control test starts a pending response
+[PASS] Diagnostic integration rejects Flow Control DLC below three
+[PASS] Short Flow Control frame preserves pending TX context
+[PASS] Diagnostic integration rejects invalid Flow Control CAN ID
+[PASS] Diagnostic integration rejects unexpected request CAN ID
+
+========================================
+Diagnostic ISO-TP Integration Results
+Passed: 28
+Failed: 0
+Total:  28
+========================================

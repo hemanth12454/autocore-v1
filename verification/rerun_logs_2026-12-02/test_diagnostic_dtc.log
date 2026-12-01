@@ -1,0 +1,16 @@
+[PASS] Temperature high DTC mapping
+[PASS] Speed high DTC mapping
+[PASS] Temperature invalid DTC mapping
+[PASS] Speed invalid DTC mapping
+[PASS] Temperature sensor failure DTC mapping
+[PASS] Speed sensor failure DTC mapping
+[PASS] Watchdog timeout DTC mapping
+[PASS] DIAG_OK rejected
+[PASS] Invalid diagnostic code rejected
+[PASS] Null output pointer rejected
+
+-----------------------------
+DTC Mapping Test Results
+Passed: 10
+Failed: 0
+-----------------------------

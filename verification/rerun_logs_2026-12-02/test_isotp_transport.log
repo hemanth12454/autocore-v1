@@ -1,0 +1,69 @@
+AutoCore Issue 6 - ISO-TP Transport Tests
+
+[PASS] RX initialization sets IDLE state
+[PASS] TX initialization sets IDLE state
+[PASS] Standard CAN frame helper creates valid frame
+[PASS] Single Frame reception succeeds
+[PASS] Single Frame payload is copied correctly
+[PASS] First Frame starts multi-frame reception
+[PASS] First Frame initializes receive context
+[PASS] First Frame generates Flow Control CTS
+[PASS] TX First Frame waits for Flow Control
+[PASS] TX accepts Flow Control CTS
+[PASS] Consecutive Frame completes multi-frame reception
+[PASS] Completed multi-frame payload has correct length
+[PASS] Reassembled payload preserves byte order
+[PASS] Consecutive Frame without active reception is rejected
+[PASS] Incorrect Consecutive Frame sequence is rejected
+[PASS] Sequence error resets receive context
+[PASS] TX generates final Consecutive Frame and completes transmission
+[PASS] TX Consecutive Frame starts with sequence number 1
+[PASS] TX final Consecutive Frame carries correct payload bytes
+[PASS] TX returns to IDLE after successful completion
+[PASS] RX accepts configured block size of one
+[PASS] Initial CTS advertises configured block size
+[PASS] Receiver sends another CTS after one CF
+[PASS] Receiver resets block counter after CTS
+[PASS] Receiver completes payload after second block
+[PASS] Configured block size persists after transfer
+[PASS] TX calculates negotiated 5 ms STmin
+[PASS] TX waits before STmin deadline
+[PASS] TX sends first CF at STmin deadline
+[PASS] TX enforces STmin between consecutive frames
+[PASS] TX sends final CF at next STmin deadline
+[PASS] TX converts STmin 0xF1 to 100 microseconds
+[PASS] TX waits until 100 microsecond STmin deadline
+[PASS] TX sends CF at 100 microsecond STmin deadline
+[PASS] TX accepts Flow Control WAIT within limit
+[PASS] TX accepts Flow Control WAIT within limit
+[PASS] TX accepts Flow Control WAIT within limit
+[PASS] TX rejects WAIT frame beyond configured limit
+[PASS] TX resets after WAIT-frame limit is exceeded
+[PASS] TX rejects Flow Control OVERFLOW
+[PASS] TX resets after Flow Control OVERFLOW
+[PASS] RX starts transfer before timeout test
+[PASS] RX resets after reception timeout
+[PASS] TX resets after transmission timeout
+[PASS] TX rejects reserved STmin value 0x80
+[PASS] TX resets after unsupported STmin
+[PASS] RX rejects CAN frame with DLC greater than eight
+[PASS] Malformed CAN frame does not start reception
+[PASS] RX starts transfer for malformed CF test
+[PASS] RX rejects short non-final Consecutive Frame
+[PASS] Rejected short CF preserves active reception state
+[PASS] TX starts 20-byte multi-block transfer
+[PASS] TX accepts first block-size-one CTS
+[PASS] TX sends first CF in negotiated block
+[PASS] TX pauses after one CF until another CTS
+[PASS] TX refuses CF transmission while awaiting CTS
+[PASS] TX resumes after second CTS and resets block counter
+[PASS] TX sends second CF with next sequence number
+[PASS] TX pauses at second block boundary before final CF
+[PASS] TX accepts third CTS for final block
+[PASS] TX sends final CF and completes multi-block transfer
+[PASS] TX returns to IDLE after multi-block completion
+
+ISO-TP TEST SUMMARY
+Passed: 62
+Failed: 0
+Total:  62

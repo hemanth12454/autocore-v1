@@ -1,0 +1,18 @@
+[PASS] No active faults
+[PASS] One active temperature DTC
+[PASS] Multiple active DTCs and first DTC selection
+[PASS] Occurrence count retrieval
+[PASS] Fault severity retrieval
+[PASS] Cleared fault excluded from active DTCs
+[PASS] Null record pointer rejected
+[PASS] Null active count pointer rejected
+[PASS] Active watchdog timeout DTC
+[PASS] Watchdog timeout has critical severity
+[PASS] Watchdog occurrence count increments
+[PASS] Watchdog clear preserves historical occurrence count
+
+-----------------------------
+Active DTC Test Results
+Passed: 12
+Failed: 0
+-----------------------------

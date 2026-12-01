@@ -1,0 +1,92 @@
+        -:    0:Source:../../../watchdog_health_monitoring/system_health.c
+        -:    0:Graph:test_system_health-system_health.gcno
+        -:    0:Data:test_system_health-system_health.gcda
+        -:    0:Runs:1
+        -:    1:#include "system_health.h"
+        -:    2:
+function system_health_init called 1 returned 100% blocks executed 100%
+        1:    3:void system_health_init(void)
+        -:    4:{
+        1:    5:    watchdog_init();
+call    0 returned 1
+        1:    6:}
+        -:    7:
+function system_health_register_module called 4 returned 100% blocks executed 100%
+        4:    8:bool system_health_register_module(
+        -:    9:    watchdog_module_id_t module,
+        -:   10:    uint32_t timeout_ms,
+        -:   11:    uint32_t current_time_ms)
+        -:   12:{
+        4:   13:    return watchdog_register(
+call    0 returned 4
+        -:   14:        module,
+        -:   15:        timeout_ms,
+        -:   16:        current_time_ms
+        -:   17:    );
+        -:   18:}
+        -:   19:
+function system_health_heartbeat called 3 returned 100% blocks executed 100%
+        3:   20:bool system_health_heartbeat(
+        -:   21:    watchdog_module_id_t module,
+        -:   22:    uint32_t current_time_ms)
+        -:   23:{
+        3:   24:    return watchdog_heartbeat(module, current_time_ms);
+call    0 returned 3
+        -:   25:}
+        -:   26:
+function system_health_evaluate called 5 returned 100% blocks executed 100%
+        5:   27:system_health_report_t system_health_evaluate(
+        -:   28:    uint32_t current_time_ms)
+        -:   29:{
+        5:   30:    system_health_report_t report = {0U, 0U, 0U,
+        -:   31:                                     SYSTEM_HEALTH_UNKNOWN};
+        -:   32:
+        -:   33:    uint32_t i;
+        -:   34:
+        5:   35:    watchdog_check(current_time_ms);
+call    0 returned 5
+        -:   36:
+       45:   37:    for (i = 0U; i < WATCHDOG_MAX_MODULES; i++) {
+branch  0 taken 40
+branch  1 taken 5 (fallthrough)
+        -:   38:        watchdog_status_t status =
+       40:   39:            watchdog_get_status((watchdog_module_id_t)i);
+call    0 returned 40
+        -:   40:
+       40:   41:        if (status == WATCHDOG_STATUS_UNREGISTERED) {
+branch  0 taken 32 (fallthrough)
+branch  1 taken 8
+       32:   42:            continue;
+        -:   43:        }
+        -:   44:
+        8:   45:        report.registered_modules++;
+        -:   46:
+        8:   47:        if (status == WATCHDOG_STATUS_HEALTHY) {
+branch  0 taken 4 (fallthrough)
+branch  1 taken 4
+        4:   48:            report.healthy_modules++;
+        4:   49:        } else if (status == WATCHDOG_STATUS_TIMEOUT) {
+branch  0 taken 4 (fallthrough)
+branch  1 taken 0
+        4:   50:            report.timed_out_modules++;
+        -:   51:        }
+        -:   52:    }
+        -:   53:
+        5:   54:    if (report.registered_modules == 0U) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 4
+        1:   55:        report.overall_status = SYSTEM_HEALTH_UNKNOWN;
+        4:   56:    } else if (report.timed_out_modules == 0U) {
+branch  0 taken 1 (fallthrough)
+branch  1 taken 3
+        1:   57:        report.overall_status = SYSTEM_HEALTH_OK;
+        3:   58:    } else if (report.healthy_modules > 0U) {
+branch  0 taken 2 (fallthrough)
+branch  1 taken 1
+        2:   59:        report.overall_status = SYSTEM_HEALTH_DEGRADED;
+        -:   60:    } else {
+        1:   61:        report.overall_status = SYSTEM_HEALTH_CRITICAL;
+        -:   62:    }
+        -:   63:
+        5:   64:    return report;
+        -:   65:}

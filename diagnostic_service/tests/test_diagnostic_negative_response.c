@@ -87,7 +87,7 @@ static void test_unsupported_service(void)
 static void test_unsupported_subfunction(void)
 {
     can_message_t request =
-        create_request(0x19U, 2U, 0x01U, 0U, 0U);
+        create_request(0x19U, 3U, 0x01U, 0xFFU, 0U);
 
     verify_negative_response(
         "Unsupported subfunction returns NRC 0x12",

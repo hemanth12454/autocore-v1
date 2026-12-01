@@ -199,6 +199,9 @@ void main(void)
     check_result(diagnostic_read_did_test(0x0103U, 4U));
     check_result(diagnostic_read_did_test(0xF190U, 7U));
 
+    /* Three consecutive warning samples are required for warning maturation. */
+    (void)ecu_application_process(110, 100);
+    (void)ecu_application_process(110, 100);
     check_result(
         ecu_application_process(110, 100) == DIAG_TEMP_HIGH
     );
@@ -212,7 +215,7 @@ void main(void)
     history_count_before_clear = fault_history_count();
 
     diagnostic_request = make_diagnostic_request(
-        0x19U, 2U, 0x02U, 0U, 0U
+        0x19U, 3U, 0x02U, 0x01U, 0U
     );
     diagnostic_result = diagnostic_service_process(
         &diagnostic_request, &diagnostic_response

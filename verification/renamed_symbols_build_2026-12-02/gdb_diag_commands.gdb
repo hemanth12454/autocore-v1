@@ -1,0 +1,21 @@
+set pagination off
+set confirm off
+target remote :PORT
+p integrated_test_complete
+p integrated_test_passed
+p integrated_test_failed
+p integrated_final_health_status
+p integrated_final_ecu_mode
+p integrated_final_lifecycle_state
+p integrated_final_fault_active
+p integrated_final_evaluation_count
+p integrated_final_clock_ms
+p diagnostic_response
+p diagnostic_result
+p occurrence_count_before_clear
+p occurrence_count_after_clear
+p history_count_before_clear
+p history_count_after_clear
+p latest_history_code
+p diagnostic_fault_after.active
+p {integrated_test_complete, integrated_test_passed, integrated_test_failed}

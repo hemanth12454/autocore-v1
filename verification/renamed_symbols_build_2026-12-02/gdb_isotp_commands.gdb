@@ -1,0 +1,8 @@
+set pagination off
+target remote :PORT
+p integrated_isotp_final_tx_state
+p integrated_isotp_first_frame_verified
+p integrated_isotp_single_frame_verified
+p integrated_isotp_test_complete
+p integrated_isotp_test_failed
+p integrated_isotp_test_passed

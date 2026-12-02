@@ -8,25 +8,25 @@
 #include "../fault_management/ecu_diagnostics.h"
 #include "../fault_manager.h"
 
-volatile uint32_t m12_isotp_test_passed = 0U;
-volatile uint32_t m12_isotp_test_failed = 0U;
-volatile uint32_t m12_isotp_test_complete = 0U;
+volatile uint32_t integrated_isotp_test_passed = 0U;
+volatile uint32_t integrated_isotp_test_failed = 0U;
+volatile uint32_t integrated_isotp_test_complete = 0U;
 
-volatile uint32_t m12_isotp_single_frame_verified = 0U;
-volatile uint32_t m12_isotp_first_frame_verified = 0U;
-volatile uint32_t m12_isotp_cf1_verified = 0U;
-volatile uint32_t m12_isotp_cf2_verified = 0U;
-volatile uint32_t m12_isotp_final_tx_state = 0U;
+volatile uint32_t integrated_isotp_single_frame_verified = 0U;
+volatile uint32_t integrated_isotp_first_frame_verified = 0U;
+volatile uint32_t integrated_isotp_cf1_verified = 0U;
+volatile uint32_t integrated_isotp_cf2_verified = 0U;
+volatile uint32_t integrated_isotp_final_tx_state = 0U;
 
 static void check_result(bool passed)
 {
     if (passed)
     {
-        m12_isotp_test_passed++;
+        integrated_isotp_test_passed++;
     }
     else
     {
-        m12_isotp_test_failed++;
+        integrated_isotp_test_failed++;
     }
 }
 
@@ -116,7 +116,7 @@ void main(void)
         response_frame.data[2] == 0x99U &&
         response_frame.data[3] == 0x11U)
     {
-        m12_isotp_single_frame_verified = 1U;
+        integrated_isotp_single_frame_verified = 1U;
     }
 
     /*
@@ -163,7 +163,7 @@ void main(void)
         response_frame.data[0] == 0x10U &&
         response_frame.data[1] == 0x0FU)
     {
-        m12_isotp_first_frame_verified = 1U;
+        integrated_isotp_first_frame_verified = 1U;
     }
 
     /*
@@ -207,7 +207,7 @@ void main(void)
         response_frame.data[1] == 0x01U &&
         response_frame.data[2] == 0xA1U)
     {
-        m12_isotp_cf1_verified = 1U;
+        integrated_isotp_cf1_verified = 1U;
     }
 
     /*
@@ -230,17 +230,17 @@ void main(void)
         response_frame.data[0] == 0x22U &&
         response_frame.data[1] == 0x01U)
     {
-        m12_isotp_cf2_verified = 1U;
+        integrated_isotp_cf2_verified = 1U;
     }
 
-    m12_isotp_final_tx_state = (uint32_t)context.tx.state;
+    integrated_isotp_final_tx_state = (uint32_t)context.tx.state;
 
     check_result(context.tx.state == ISOTP_TX_IDLE);
 
     /*
      * Export completion only after all checks have executed.
      */
-    m12_isotp_test_complete = 1U;
+    integrated_isotp_test_complete = 1U;
 
     for (;;)
     {

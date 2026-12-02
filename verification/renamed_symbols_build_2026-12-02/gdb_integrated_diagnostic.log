@@ -1,0 +1,24 @@
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
+GNU gdb (Ubuntu 15.1-1ubuntu1~24.04.1) 15.1
+ELF: verification/renamed_symbols_build_2026-12-02/autocore_final_arm_diag.elf
+main () at final_system_integration/main_m12_arm_diag.c:417
+417	        __asm volatile ("nop");
+$1 = 1
+$2 = 73
+$3 = 0
+$4 = 2
+$5 = 4
+$6 = 6
+$7 = 0
+$8 = 5
+$9 = 60
+$10 = {identifier = 1544, data = "\177\231\021\000\000\000\000", dlc = 3 '\003', extended_id = false}
+$11 = DIAG_SERVICE_RESULT_PARSE_ERROR
+$12 = 1
+$13 = 1
+$14 = 5
+$15 = 5
+$16 = DIAG_TEMP_HIGH
+$17 = false
+$18 = {1, 73, 0}
+[Inferior 1 (process 1) detached]

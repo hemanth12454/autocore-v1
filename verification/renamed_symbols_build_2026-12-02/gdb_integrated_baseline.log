@@ -1,0 +1,10 @@
+QEMU emulator version 8.2.2 (Debian 1:8.2.2+ds-0ubuntu1.18)
+ELF: verification/renamed_symbols_build_2026-12-02/autocore_final_arm.elf
+main () at final_system_integration/main_m12_arm.c:257
+257	        __asm volatile ("nop");
+$1 = 2
+$2 = 4
+$3 = 6
+$4 = 0
+$5 = 5
+$6 = 60

@@ -1,0 +1,8 @@
+Building separate AutoCore M12 ISO-TP ARM firmware...
+
+Build successful.
+Firmware: verification/renamed_symbols_build_2026-12-02/autocore_m12_isotp_arm.elf
+Map file: verification/renamed_symbols_build_2026-12-02/autocore_m12_isotp_arm.map
+
+   text	   data	    bss	    dec	    hex	filename
+   9356	      8	    212	   9576	   2568	verification/renamed_symbols_build_2026-12-02/autocore_m12_isotp_arm.elf

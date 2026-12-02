@@ -27,23 +27,23 @@
 #include "../software_clock_scheduler/runtime_scheduler.h"
 #include "../software_clock_scheduler/runtime_scheduler_config.h"
 
-volatile uint32_t m12_test_passed = 0U;
-volatile uint32_t m12_test_failed = 0U;
-volatile uint32_t m12_test_complete = 0U;
+volatile uint32_t integrated_test_passed = 0U;
+volatile uint32_t integrated_test_failed = 0U;
+volatile uint32_t integrated_test_complete = 0U;
 
-volatile uint32_t m12_final_health_status = 0U;
-volatile uint32_t m12_final_ecu_mode = 0U;
-volatile uint32_t m12_final_lifecycle_state = 0U;
-volatile uint32_t m12_final_fault_active = 0U;
-volatile uint32_t m12_final_evaluation_count = 0U;
-volatile uint32_t m12_final_clock_ms = 0U;
+volatile uint32_t integrated_final_health_status = 0U;
+volatile uint32_t integrated_final_ecu_mode = 0U;
+volatile uint32_t integrated_final_lifecycle_state = 0U;
+volatile uint32_t integrated_final_fault_active = 0U;
+volatile uint32_t integrated_final_evaluation_count = 0U;
+volatile uint32_t integrated_final_clock_ms = 0U;
 
 static void check_result(bool passed)
 {
     if (passed) {
-        m12_test_passed++;
+        integrated_test_passed++;
     } else {
-        m12_test_failed++;
+        integrated_test_failed++;
     }
 }
 
@@ -403,15 +403,15 @@ void main(void)
     );
 
     /* Export final values for GDB inspection. */
-    m12_final_health_status = report.overall_status;
-    m12_final_ecu_mode = ecu_application_get_mode();
-    m12_final_lifecycle_state = ecu_lifecycle_get_state();
-    m12_final_fault_active = watchdog_fault.active ? 1U : 0U;
-    m12_final_evaluation_count =
+    integrated_final_health_status = report.overall_status;
+    integrated_final_ecu_mode = ecu_application_get_mode();
+    integrated_final_lifecycle_state = ecu_lifecycle_get_state();
+    integrated_final_fault_active = watchdog_fault.active ? 1U : 0U;
+    integrated_final_evaluation_count =
         runtime_scheduler_get_evaluation_count();
-    m12_final_clock_ms = runtime_clock_get_ms();
+    integrated_final_clock_ms = runtime_clock_get_ms();
 
-    m12_test_complete = 1U;
+    integrated_test_complete = 1U;
 
     for (;;) {
         __asm volatile ("nop");

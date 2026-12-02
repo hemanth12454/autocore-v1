@@ -1,0 +1,8 @@
+Building final AutoCore M12 ARM firmware...
+
+Build successful.
+Firmware: verification/renamed_symbols_build_2026-12-02/autocore_final_arm_diag.elf
+Map file: verification/renamed_symbols_build_2026-12-02/autocore_final_arm_diag.map
+
+   text	   data	    bss	    dec	    hex	filename
+  10084	      8	    444	  10536	   2928	verification/renamed_symbols_build_2026-12-02/autocore_final_arm_diag.elf

@@ -1,0 +1,8 @@
+set pagination off
+target remote :PORT
+p integrated_final_health_status
+p integrated_final_ecu_mode
+p integrated_final_lifecycle_state
+p integrated_final_fault_active
+p integrated_final_evaluation_count
+p integrated_final_clock_ms

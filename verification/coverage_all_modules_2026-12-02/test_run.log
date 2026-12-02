@@ -22,8 +22,10 @@ exit=0     diagnostic_service/tests/test_diagnostic_dtc.c  :: DTC Mapping Test R
 exit=0     diagnostic_service/tests/test_diagnostic_dtc_active.c  :: Active DTC Test Results | Passed: 12 | Failed: 0 | -----------------------------
 exit=0     diagnostic_service/tests/test_diagnostic_dtc_encoder.c  :: DTC Encoder Test Results | Passed: 11 | Failed: 0 | -----------------------------
 exit=0     diagnostic_service/tests/test_diagnostic_dtc_matching.c  :: Multi-DTC Retrieval Test Results | Passed: 9 | Failed: 0 | -----------------------------
+exit=0     diagnostic_service/tests/test_diagnostic_error_paths.c  :: Diagnostic Error-Path Test Results | Passed: 23 | Failed: 0 | ----------------------------------------
 exit=0     diagnostic_service/tests/test_diagnostic_integration.c  :: ======================================== | Tests passed: 25 | Tests failed: 0 | ========================================
 exit=0     diagnostic_service/tests/test_diagnostic_isotp.c  :: Passed: 28 | Failed: 0 | Total:  28 | ========================================
+exit=0     diagnostic_service/tests/test_diagnostic_isotp_errors.c  :: Diagnostic ISO-TP Error-Path Test Results | Passed: 14 | Failed: 0 | ----------------------------------------
 exit=0     diagnostic_service/tests/test_diagnostic_negative_response.c  :: ======================================== | Tests passed: 10 | Tests failed: 0 | ========================================
 exit=0     diagnostic_service/tests/test_diagnostic_payload.c  :: Diagnostic Payload Test Results | Passed: 10 | Failed: 0 | -----------------------------
 exit=0     diagnostic_service/tests/test_diagnostic_request.c  ::  Tests passed : 24 |  Tests failed : 0 |  Total tests  : 24 | ========================================

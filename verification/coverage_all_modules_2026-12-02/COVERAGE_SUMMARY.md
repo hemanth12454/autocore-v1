@@ -1,6 +1,6 @@
 # Whole-project host coverage (GCC 13.3.0 / gcov, -O0 --coverage), 2 Dec 2026
 
-All 58 host test executables (57 module tests incl. Issue 11 campaigns; test_arm_runtime excluded, target-only) were linked against one set of instrumented objects and run; all passed.
+All 59 host test executables (module suites, Issue 11 campaigns and the two diagnostic error-path suites; test_arm_runtime is target-only and excluded) were linked against one set of instrumented objects and run; all passed.
 
 | File | Lines | Branches taken |
 |---|---|---|
@@ -14,13 +14,13 @@ All 58 host test executables (57 module tests incl. Issue 11 campaigns; test_arm
 | communication_interface/ecu_communication_process.c | no executable lines | - |
 | communication_interface/ecu_message_frame.c | 89.26% of 121 | 71.67% of 120 |
 | communication_interface/ecu_status_message.c | 95.65% of 23 | 88.89% of 18 |
-| communication_interface/isotp_transport.c | 90.04% of 271 | 68.42% of 152 |
+| communication_interface/isotp_transport.c | 90.41% of 271 | 69.08% of 152 |
 | communication_interface/uart_driver.c | 97.3% of 37 | 77.78% of 18 |
 | diagnostic_service/diagnostic_data.c | 94.55% of 55 | 86.67% of 15 |
 | diagnostic_service/diagnostic_dtc.c | 93.1% of 87 | 89.66% of 58 |
-| diagnostic_service/diagnostic_isotp.c | 83.72% of 86 | 60.81% of 74 |
+| diagnostic_service/diagnostic_isotp.c | 91.86% of 86 | 75.68% of 74 |
 | diagnostic_service/diagnostic_request.c | 100.0% of 50 | 95.0% of 40 |
-| diagnostic_service/diagnostic_service.c | 75.38% of 195 | 63.3% of 109 |
+| diagnostic_service/diagnostic_service.c | 87.69% of 195 | 76.15% of 109 |
 | ecu_core/ecu_application.c | 100.0% of 82 | 96.67% of 30 |
 | ecu_core/ecu_logic.c | 100.0% of 7 | 100.0% of 12 |
 | ecu_core/ecu_mode.c | 100.0% of 30 | 100.0% of 17 |
@@ -54,7 +54,9 @@ All 58 host test executables (57 module tests incl. Issue 11 campaigns; test_arm
 | Runtime supervisor | 1 | 30/33 (90.9%) | 25/28 (89.3%) |
 | Software clock and scheduler | 2 | 49/49 (100.0%) | 24/24 (100.0%) |
 | Lifecycle (startup, shutdown, recovery) | 4 | 120/128 (93.8%) | 68/88 (77.3%) |
-| Communication (CAN, UART, ISO-TP, framing) | 11 | 623/673 (92.6%) | 328/429 (76.5%) |
-| Diagnostic services | 5 | 402/473 (85.0%) | 217/296 (73.3%) |
+| Communication (CAN, UART, ISO-TP, framing) | 11 | 624/673 (92.7%) | 329/429 (76.7%) |
+| Diagnostic services | 5 | 433/473 (91.5%) | 242/296 (81.8%) |
 
-**Total (37 files with executable code): lines 1613/1745 = 92.44%; branches taken 836/1045 = 80.00%.**
+**Total (37 files with executable code): lines 1645/1745 = 94.27%; branches taken 862/1045 = 82.49%.**
+
+Earlier run on the same day without the two error-path suites (57 executables): lines 1613/1745 = 92.44%, branches 836/1045 = 80.00%.

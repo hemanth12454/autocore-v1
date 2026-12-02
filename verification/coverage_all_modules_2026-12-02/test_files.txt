@@ -24,8 +24,10 @@
 ./diagnostic_service/tests/test_diagnostic_dtc_active.c
 ./diagnostic_service/tests/test_diagnostic_dtc_encoder.c
 ./diagnostic_service/tests/test_diagnostic_dtc_matching.c
+./diagnostic_service/tests/test_diagnostic_error_paths.c
 ./diagnostic_service/tests/test_diagnostic_integration.c
 ./diagnostic_service/tests/test_diagnostic_isotp.c
+./diagnostic_service/tests/test_diagnostic_isotp_errors.c
 ./diagnostic_service/tests/test_diagnostic_negative_response.c
 ./diagnostic_service/tests/test_diagnostic_payload.c
 ./diagnostic_service/tests/test_diagnostic_request.c

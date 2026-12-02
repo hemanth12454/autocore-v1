@@ -1,0 +1,57 @@
+exit=0     communication_interface/test_can_bus.c  :: ----------------------------- | Tests Passed : 15 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_can_bus_error_integration.c  :: ----------------------------- | Tests Passed : 8 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_can_error.c  :: ----------------------------- | Tests Passed : 10 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_can_error_saturation.c  :: [PASS] CAN error counter saturates at UINT32_MAX | RESULT: CAN SATURATION TEST PASSED
+exit=0     communication_interface/test_can_message.c  :: ----------------------------- | Tests Passed : 10 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_can_message_codec.c  :: ----------------------------- | Tests Passed : 16 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_can_message_decoder.c  :: ----------------------------- | Tests Passed : 13 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_communication_error.c  :: ----------------------------- | Tests Passed : 14 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_communication_error_saturation.c  :: [PASS] Communication error counter saturates at UINT32_MAX | RESULT: COMMUNICATION SATURATION TEST PASSED
+exit=0     communication_interface/test_ecu_can_interface.c  :: ----------------------------- | Tests Passed : 11 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_ecu_communication.c  :: ----------------------------- | Tests Passed : 9 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_ecu_communication_can.c  :: ------------------------------------- | Tests Passed : 11 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_ecu_message_decoder.c  :: ----------------------------- | Tests Passed : 15 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_ecu_message_frame.c  :: ----------------------------- | Tests Passed : 10 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_ecu_status_message.c  :: [PASS] NULL ECU state rejected | [PASS] NULL diagnostic rejected | [PASS] Unavailable temperature is reported correctly | [PASS] Unavailable speed is reported c
+exit=0     communication_interface/test_isotp_transport.c  :: ISO-TP TEST SUMMARY | Passed: 62 | Failed: 0 | Total:  62
+exit=0     communication_interface/test_uart_driver.c  :: ----------------------------- | Tests Passed : 21 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     communication_interface/test_virtual_ecu_communication.c  :: ----------------------------- | Tests Passed : 7 | Tests Failed : 0 | RESULT: ALL TESTS PASSED
+exit=0     diagnostic_service/tests/test_diagnostic_clear.c  :: ======================================== | Tests passed: 19 | Tests failed: 0 | ========================================
+exit=0     diagnostic_service/tests/test_diagnostic_data.c  :: [PASS] test_response_unchanged_on_error | [PASS] test_can_payload_limit | Results: 12/12 tests passed
+exit=0     diagnostic_service/tests/test_diagnostic_dtc.c  :: DTC Mapping Test Results | Passed: 10 | Failed: 0 | -----------------------------
+exit=0     diagnostic_service/tests/test_diagnostic_dtc_active.c  :: Active DTC Test Results | Passed: 12 | Failed: 0 | -----------------------------
+exit=0     diagnostic_service/tests/test_diagnostic_dtc_encoder.c  :: DTC Encoder Test Results | Passed: 11 | Failed: 0 | -----------------------------
+exit=0     diagnostic_service/tests/test_diagnostic_dtc_matching.c  :: Multi-DTC Retrieval Test Results | Passed: 9 | Failed: 0 | -----------------------------
+exit=0     diagnostic_service/tests/test_diagnostic_integration.c  :: ======================================== | Tests passed: 25 | Tests failed: 0 | ========================================
+exit=0     diagnostic_service/tests/test_diagnostic_isotp.c  :: Passed: 28 | Failed: 0 | Total:  28 | ========================================
+exit=0     diagnostic_service/tests/test_diagnostic_negative_response.c  :: ======================================== | Tests passed: 10 | Tests failed: 0 | ========================================
+exit=0     diagnostic_service/tests/test_diagnostic_payload.c  :: Diagnostic Payload Test Results | Passed: 10 | Failed: 0 | -----------------------------
+exit=0     diagnostic_service/tests/test_diagnostic_request.c  ::  Tests passed : 24 |  Tests failed : 0 |  Total tests  : 24 | ========================================
+exit=0     diagnostic_service/tests/test_diagnostic_service.c  :: ======================================== | Tests passed: 24 | Tests failed: 0 | ========================================
+exit=0     runtime_supervision/test_runtime_supervisor.c  :: Tests run: 35 | Passed:    35 | Failed:    0 | RESULT: ALL M10 TESTS PASSED
+exit=0     software_clock_scheduler/test_runtime_clock.c  :: Tests run: 14 | Passed: 14 | Failed: 0 | RESULT: ALL RUNTIME CLOCK TESTS PASSED
+exit=0     software_clock_scheduler/test_runtime_integration.c  :: Tests run: 46 | Passed: 46 | Failed: 0 | RESULT: ALL REAL INTEGRATION TESTS PASSED
+exit=0     software_clock_scheduler/test_runtime_scheduler.c  :: Tests run: 28 | Passed:    28 | Failed:    0 | RESULT: ALL SCHEDULER TESTS PASSED
+exit=0     startup_lifecycle/test_ecu_lifecycle.c  :: ===== M9 LIFECYCLE TEST RESULTS ===== | Passed: 44 | Failed: 0 | Total:  44
+exit=0     startup_lifecycle/test_ecu_recovery.c  :: ===== M9 RECOVERY TEST RESULTS ===== | Passed: 23 | Failed: 0 | Total:  23
+exit=0     startup_lifecycle/test_ecu_shutdown.c  :: ===== M9 SHUTDOWN TEST RESULTS ===== | Passed: 19 | Failed: 0 | Total:  19
+exit=0     startup_lifecycle/test_ecu_startup.c  :: ===== M9 STARTUP TEST RESULTS ===== | Passed: 13 | Failed: 0 | Total:  13
+exit=0     tests/test_diagnostics.c  :: PASS: Watchdog timeout message | PASS: Unknown diagnostic code default | Diagnostic test results: 25 passed, 0 failed (total 25)
+exit=0     tests/test_ecu.c  :: PASS: Both inputs outside valid range | PASS: Invalid speed with high temperature | Results: 25/25 tests passed
+exit=0     tests/test_ecu_application.c  :: PASS: History entry 3 contains repeated speed warning | PASS: History entry 4 contains invalid temperature | Application integration results: 27 passed, 0 faile
+exit=0     tests/test_ecu_application_mode_coverage.c  :: PASS: Application shutdown enters SHUTDOWN mode | PASS: Recovery rejected after application shutdown | Application mode coverage results: 19 passed, 0 failed
+exit=0     tests/test_ecu_mode.c  :: ============================ | Tests passed: 14 | Tests failed: 0 | ============================
+exit=0     tests/test_ecu_sensor_application.c  :: PASS: NULL sensor data places ECU in fault state | PASS: NULL sensor data records a critical fault | Sensor application results: 23 passed, 0 failed
+exit=0     tests/test_ecu_state.c  :: PASS: Recovery to normal | PASS: Explicit fault-state transition | State-machine results: 8 passed, 0 failed
+exit=0     tests/test_fault_event_logger.c  :: PASS: Reject invalid event types and diagnostic codes | PASS: Reinitialization clears the log | Fault-event logger results: 10 passed, 0 failed
+exit=0     tests/test_fault_event_wraparound.c  :: PASS: Wraparound retains newest 8 events in order | Wraparound results: 0 failure(s)
+exit=0     tests/test_fault_history.c  :: PASS: Null output pointer test | PASS: Valid DIAG_OK retrieval test | Fault-history results: 9 passed, 0 failed
+exit=0     tests/test_fault_integration.c  :: PASS: Critical fault cleared; count preserved | PASS: All five diagnostic events retained | Fault integration results: 12 passed, 0 failed
+exit=0     tests/test_fault_manager.c  :: PASS: Speed sensor failure initializes as critical | PASS: Speed sensor failure activates | Fault-manager results: 22 passed, 0 failed
+exit=0     tests/test_sensor_acquisition.c  :: PASS: Speed sensor rejects NULL output pointer | PASS: Temperature sensor rejects NULL output pointer | Sensor acquisition results: 8 passed, 0 failed
+exit=0     watchdog_health_monitoring/test_system_health.c  :: Passed: 19 | Failed: 0 | Total : 19 | RESULT: ALL SYSTEM HEALTH TESTS PASSED
+exit=0     watchdog_health_monitoring/test_system_health_ecu.c  :: ===== RESULTS ===== | Tests run: 21 | Passed:    21 | Failed:    0
+exit=0     watchdog_health_monitoring/test_watchdog.c  :: Passed: 17 | Failed: 0 | Total : 17 | RESULT: ALL WATCHDOG TESTS PASSED
+exit=0     coverage/issue11_fresh_20261201/warning_branch/test_warning_recovery.c  :: PASS: Recovery is accepted with active warning only | PASS: Application enters RECOVERY mode | Warning recovery branch test: 10 passed, 0 failed
+exit=0     coverage/issue11_fresh_20261201/fault_injection/test_sensor_fault_injection.c  :: PASS: Temperature fault can be explicitly cleared | PASS: Speed fault can be explicitly cleared | Sensor fault-injection campaign: 20 passed, 0 failed
+exit=0     coverage/issue11_fresh_20261201/boundary_tests/test_diagnostic_boundaries.c  :: PASS: Speed above maximum (301 km/h) | PASS: Temperature invalidity takes precedence over speed invalidity | Diagnostic boundary tests: 16 passed, 0 failed

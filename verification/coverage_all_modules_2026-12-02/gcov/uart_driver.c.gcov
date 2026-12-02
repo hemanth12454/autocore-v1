@@ -1,0 +1,4 @@
+        -:    0:Source:communication_interface/uart_driver.c
+        -:    0:Graph:/home/claude/covall/_cov_obj/communication_interface__uart_driver.gcno
+        -:    0:Data:/home/claude/covall/_cov_obj/communication_interface__uart_driver.gcda
+        -:    0:Runs:2

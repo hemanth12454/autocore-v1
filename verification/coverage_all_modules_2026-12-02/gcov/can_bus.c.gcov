@@ -1,0 +1,4 @@
+        -:    0:Source:communication_interface/can_bus.c
+        -:    0:Graph:/home/claude/covall/_cov_obj/communication_interface__can_bus.gcno
+        -:    0:Data:/home/claude/covall/_cov_obj/communication_interface__can_bus.gcda
+        -:    0:Runs:7
